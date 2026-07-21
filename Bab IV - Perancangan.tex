@@ -1,0 +1,240 @@
+% ==========================================
+% BAB IV PERANCANGAN
+% ==========================================
+\cleardoublepage
+\chapter{PERANCANGAN}
+\label{chap:perancangan}
+Bagian ini menjelaskan proses perancangan solusi berdasarkan hasil analisis permasalahan dan penetapan solusi yang telah dilakukan pada BAB III. Perancangan dilakukan melalui berbagai tahap, dimulai dari analisis kebutuhan yang telah dirumuskan hingga menghasilkan rancangan antarmuka yang tervalidasi oleh pengguna. 
+ 
+% --- Pendekatan dan Tahapan Perancangan ---
+\section{Pendekatan dan Tahapan Perancangan}
+Berdasarkan hasil analisis pada bagian sebelumnya, ditemukan bahwa akar permasalahan yang dihadapi pengguna adalah belum tersedianya fitur yang mampu menentukan titik pertemuan yang adil bagi beberapa pengguna sekaligus sehingga proses penentuan lokasi dan pengambilan keputusan masih dilakukan secara manual dan memakan waktu. Untuk menjawab permasalahan tersebut, solusi yang ditetapkan adalah Fitur Perencanaan Rute Kolaboratif Multi-Pengguna dengan Rekomendasi Titik Temu Optimal yang terintegrasi dalam Google Maps. Perancangan solusi akan difokuskan pada aspek desain interaksi dan antarmuka pengguna melalui pendekatan \textit{User-Centered Design} (UCD). 
+ 
+Proses perancangan terbagi menjadi enam tahapan yang mencakup perancangan proses bisnis \textit{to-be}, perancangan konsep solusi, perancangan tipe interaksi, identifikasi kebutuhan layar, pemetaan elemen dan navigasi antar layar, serta perancangan \textit{wireframe} dan validasi \textit{low-fidelity design} pada pengguna. Keenam tahapan tersebut dijabarkan secara berurutan pada bagian berikutnya dan hasilnya akan menjadi acuan untuk tahap implementasi.  
+ 
+% --- Perancangan Proses Bisnis To-Be ---
+\section{Perancangan Proses Bisnis \textit{To-Be}}
+Tahapan pertama perencanaan dimulai dengan penjabaran proses bisnis \textit{to-be} sebagai gambaran alur ideal interaksi pengguna dengan sistem usulan. Alur ini diturunkan langsung dari proses bisnis \textit{as-is} dan \textit{pain points} pada Bab III. Aspek pembeda yang diharapkan dalam tahapan ini adalah langkah-langkah manual yang tidak efisien dapat digantikan dengan langkah yang lebih terintegrasi dalam satu sistem. 
+ 
+Gambar IV.1 menggambarkan usulan proses bisnis \textit{to-be} dengan bantuan fitur perencanaan rute kolaboratif multi-pengguna dengan rekomendasi titik temu optimal. Proses bisnis dimulai dari B01 ketika pengguna membuka aplikasi. Selanjutnya terdapat percabangan ketika pengguna dapat memilih untuk B02A mengundang anggota perjalanan sebagai \textit{initiator}, atau B02B bergabung ke dalam \textit{group} yang dibuat. Kedua jalur tersebut akan bertemu pada B03, yaitu proses pengguna dalam mengisi titik awal perjalanannya. Berdasarkan informasi tersebut, sistem dapat menghasilkan rekomendasi titik temu dan tempat pertemuan yang akan diterima pengguna dalam B04 dan B05. Setelah itu, anggota akan melakukan \textit{voting} B06 untuk menentukan tujuan akhir secara kolektif. Pada tahap terakhir terdapat percabangan yang memberikan kebebasan pada pengguna untuk B07A memulai navigasi secara langsung menuju lokasi pertemuan, atau B07B menyimpan hasil diskusi untuk dilanjutkan pada kesempatan berikutnya. Melalui alur \textit{to-be}, seluruh aktivitas yang sebelumnya dilakukan secara terpisah, dapat dilakukan dalam satu rangkaian proses yang terintegrasi. Proses bisnis \textit{to-be} ini dirancang untuk menjawab permasalahan pengguna yang dijabarkan melalui Tabel IV.1.
+\begin{landscape}
+\begin{figure}[H]
+    \centering
+    \vspace*{\fill}
+    \includegraphics[width=1.3\textheight]{images/probis2.png}
+    \caption{Proses Bisnis \textit{To-Be}}
+    \label{fig:proses-bisnis-tobe}
+\end{figure}
+\end{landscape}
+ 
+\begin{table}[H]
+  \centering
+  \caption{Pemetaan Proses Bisnis \textit{To-Be} terhadap \textit{Pain Points}}
+  \label{tab:tobe-painpoints}
+  \begin{tabularx}{\textwidth}{| c | >{\raggedright\arraybackslash}p{2.8cm} | >{\centering\arraybackslash}p{2.2cm} | X |}
+    \hline
+    \textbf{Kode Proses} & \textbf{Nama Proses} & \textbf{\textit{Pain Points} yang diselesaikan} & \textbf{Penjelasan} \\
+    \hline
+    B01 & Membuka aplikasi & - & Titik masuk pengguna ke dalam sistem untuk memulai sesi perencanaan. \\
+    \hline
+    B02A/B02B & Mengundang anggota atau bergabung dalam \textit{group} & PP01 & Seluruh anggota berkumpul dalam satu sesi sehingga tidak perlu mencari dan memberikan referensi secara manual dari berbagai sumber. \\
+    \hline
+    B03 & Mengisi titik awal perjalanan & PP01 & Lokasi awal setiap anggota dikumpulkan langsung dalam satu sistem sebagai dasar penentuan titik temu. \\
+    \hline
+    B04 & Menerima rekomendasi titik temu & PP02 & Sistem menghitung titik temu kolektif sehingga anggota tidak perlu membandingkan jarak dan waktu tempuh secara manual. \\
+    \hline
+    B05 & Menerima rekomendasi tempat & PP04 & Sistem menyediakan kandidat tempat beserta informasi detail yang lengkap sehingga anggota tidak perlu mencari informasi dari berbagai sumber. \\
+    \hline
+    B06 & \textit{Voting} & PP03 & Pengambilan keputusan dilakukan secara terstruktur di dalam sistem. \\
+    \hline
+    B07A/B07B & Memulai navigasi atau menyimpan hasil & - & Menyediakan arahan rute menuju lokasi terpilih atau menyimpan hasil untuk dilanjutkan. \\
+    \hline
+  \end{tabularx}
+\end{table}
+ 
+% --- Perancangan Konsep Solusi ---
+\section{Perancangan Konsep Solusi (\textit{Conceptual Model})}
+Konsep solusi yang dirancang pada penelitian ini mengadaptasi konsep perencanaan pertemuan secara kolaboratif yang sering dilakukan oleh suatu kelompok pengguna ketika ingin menentukan lokasi pertemuan. Proses tersebut umumnya melibatkan beberapa aktivitas seperti membagikan lokasi, membandingkan jarak tempuh masing-masing anggota, mendiskusikan kandidat tempat, dan melakukan pemungutan suara sebelum keputusan akhir ditentukan. Hingga saat ini, aktivitas tersebut masih dilakukan secara terpisah menggunakan beberapa aplikasi berbeda sehingga memerlukan waktu dan proses koordinasi yang cukup panjang. Konsep solusi yang dirancang dapat merepresentasikan seluruh aktivitas tersebut dalam satu alur terintegrasi dalam Google Maps. Dalam konsep ini, setiap anggota kelompok dapat berkontribusi dengan memberikan lokasi awal perjalanan dan sistem akan membantu menghasilkan rekomendasi titik pertemuan yang dianggap paling adil bagi seluruh anggota. Selanjutnya sistem juga akan memberikan pilihan tempat-tempat di sekitar titik pertemuan yang dianjurkan sebelumnya dan memberikan kebebasan bagi setiap anggota untuk memilih sebelum akhirnya dilanjutkan dengan proses navigasi. Konsep ini dirancang untuk membantu pengguna agar tidak lagi perlu mencari referensi dari berbagai sumber, membandingkan lokasi secara manual, maupun melakukan diskusi panjang melalui aplikasi pesan karena seluruh proses dapat dilakukan dalam satu alur terintegrasi di dalam Google Maps.
+ 
+Konsep fitur yang diusulkan tetap sejalan dengan fungsi utama Google Maps yaitu sebagai aplikasi navigasi dan pencarian lokasi. Fitur ini memanfaatkan informasi lokasi, rute perjalanan, dan data tempat yang telah tersedia pada Google Maps dan memperluas fungsinya untuk mendukung pengambilan keputusan secara kolaboratif. Pengguna diharapkan tetap berinteraksi melalui pola yang familiar tanpa perlu mempelajari mekanisme baru yang berbeda dari lingkungan layanan Google Maps saat ini. 
+ 
+% --- Perancangan Tipe Interaksi ---
+\section{Perancangan Tipe Interaksi}
+Dalam perancangan fitur perencanaan rute kolaboratif, interaksi antara pengguna dan sistem dirancang agar intuitif dan mendukung pengalaman pengguna secara menyeluruh. Berikut merupakan tipe interaksi utama yang terjadi dalam sistem.
+\begin{enumerate}
+\item \textbf{\textit{Instructing}}\\
+Interaksi \textit{instructing} terjadi ketika pengguna memberikan instruksi atau perintah kepada sistem seperti membuat \textit{group}, bergabung ke \textit{group}, memasukkan lokasi awal, memilih kandidat tempat, memberikan suara pada tahap \textit{voting}, serta menentukan preferensi perjalanan sebelum navigasi dimulai. 
+\item \textbf{\textit{Exploring}}\\
+Interaksi \textit{exploring} terjadi ketika pengguna menjelajahi berbagai rekomendasi lokasi yang disediakan oleh sistem. Pengguna dapat melihat beberapa opsi tempat, membandingkan informasi lokasi, melihat detail tempat, dan mengeksplorasi berbagai kandidat lokasi yang berada di sekitar titik yang direkomendasikan. 
+\item \textbf{\textit{Responding}}\\
+Interaksi \textit{responding} terjadi ketika sistem menanggapi tindakan pengguna dengan suatu respons seperti menghasilkan titik temu yang optimal, menampilkan rekomendasi tempat, menunjukkan hasil \textit{voting}, memberikan informasi ketersediaan tempat, serta menyesuaikan rekomendasi navigasi berdasarkan preferensi perjalanan pengguna.
+\end{enumerate}
+
+% --- Perancangan Antarmuka ---
+\section{Perancangan Antarmuka}
+Berdasarkan konsep dan pola interaksi yang telah ditetapkan sebelumnya, bagian ini akan mewujudkan konsep solusi menjadi antarmuka yang dapat digunakan. Tahap ini akan memetakan setiap kebutuhan fungsional, rincian elemen antarmuka, keterhubungan antar layar, dan rancangan \textit{wireframe}. 
+ 
+\subsection{Identifikasi Layar}
+Pada bagian ini setiap kebutuhan fungsionalitas akan dipetakan terhadap kebutuhan layar sebagai representasi antarmuka sistem agar setiap fungsi dapat terakomodasi dengan baik. Berikut merupakan tabel pemetaan fungsionalitas dan layar yang diusulkan.
+
+\begin{longtable}{| c | >{\raggedright\arraybackslash}p{5cm} | c | >{\raggedright\arraybackslash}p{3.8cm} |}
+  \caption{Pemetaan Fungsionalitas dan Layar} \label{tab:pemetaan-layar} \\
+  \hline
+  \textbf{ID} & \textbf{Kebutuhan Fungsional} & \textbf{ID Layar} & \textbf{Keterangan Layar} \\
+  \hline
+  \endfirsthead
+  \multicolumn{4}{c}{\tablename\ \thetable\ Pemetaan Fungsionalitas dan Layar (\textit{lanjutan})} \\
+  \hline
+  \textbf{ID} & \textbf{Kebutuhan Fungsional} & \textbf{ID Layar} & \textbf{Keterangan Layar} \\
+  \hline
+  \endhead
+  \hline
+  \endfoot
+  \hline
+  \endlastfoot
+
+  FR01 & Sistem mampu menyediakan fitur untuk mengundang pengguna lain ke dalam satu \textit{group} rencana perjalanan. & L1 & \textit{Start Page} \\
+  \cline{3-4}
+   & & L2 & \textit{Group Invitation Page} \\
+  \cline{3-4}
+   & & L3 & \textit{Join Group Page} \\
+  \hline
+  FR02 & Sistem mampu menerima \textit{input} lokasi awal dari setiap anggota kelompok sebagai dasar penentuan titik pertemuan. & L4 & \textit{Location Input Page} \\
+  \hline
+  FR03 & Sistem mampu menentukan dan menampilkan rekomendasi titik pertemuan yang paling adil bagi seluruh anggota berdasarkan lokasi masing-masing pengguna. & L5 & \textit{Meeting Point Recommendation Page} \\
+  \hline
+  FR04 & Sistem mampu menampilkan rekomendasi tempat yang berada di sekitar titik pertemuan yang dihasilkan sistem. & L6 & \textit{Meeting Place Recommendation List Page} \\
+  \cline{3-4}
+   & & L7 & \textit{Meeting Place Information Details Page} \\
+  \hline
+  FR05 & Sistem mampu menyediakan fitur penyaringan \textit{filter} tempat berdasarkan kriteria tertentu seperti rentang biaya dan \textit{rating}. & L6 & \textit{Meeting Place Recommendation List Page} \\
+  \hline
+  FR06 & Sistem mampu menyediakan informasi ketersediaan tempat \textit{availability} pada lokasi yang direkomendasikan. & L8 & \textit{Place Availability Page} \\
+  \hline
+  FR07 & Sistem mampu menyediakan alternatif tempat lain di sekitar area titik pertemuan. & L6 & \textit{Meeting Place Recommendation List Page} \\
+  \hline
+  FR08 & Sistem mampu menyediakan fitur \textit{voting} yang memungkinkan anggota kelompok memberikan suara terhadap kandidat lokasi secara langsung dalam sistem. & L9 & \textit{Voting Page} \\
+  \cline{3-4}
+   & & L10 & \textit{Voting Result Page} \\
+  \hline
+  FR09 & Sistem mampu menampilkan rekomendasi navigasi perjalanan yang disesuaikan dengan konteks perjalanan masing-masing anggota. & L11 & \textit{Navigation Page} \\
+  \hline
+\end{longtable}
+ 
+\subsection{Identifikasi Elemen Antarmuka Layar}
+Berikut merupakan pemetaan layar dengan elemen yang bertujuan untuk menggambarkan setiap komponen yang akan ditampilkan pada masing-masing layar.
+
+\begin{longtable}{| c | >{\raggedright\arraybackslash}p{5cm} | c | >{\raggedright\arraybackslash}p{3.8cm} |}
+  \caption{Pemetaan Fungsionalitas dan Layar} \label{tab:pemetaan-elemen} \\
+  \hline
+  \textbf{ID} & \textbf{Kebutuhan Fungsional} & \textbf{ID Layar} & \textbf{Keterangan Layar} \\
+  \hline
+  \endfirsthead
+  \multicolumn{4}{c}{\tablename\ \thetable\ Pemetaan Fungsionalitas dan Layar (\textit{lanjutan})} \\
+  \hline
+  \textbf{ID} & \textbf{Kebutuhan Fungsional} & \textbf{ID Layar} & \textbf{Keterangan Layar} \\
+  \hline
+  \endhead
+  \hline
+  \endfoot
+  \hline
+  \endlastfoot
+
+  FR01 & Sistem mampu menyediakan fitur untuk mengundang pengguna lain ke dalam satu \textit{group} rencana perjalanan. & L1 & \textit{Start Page} \\
+  \cline{3-4}
+   & & L2 & \textit{Group Invitation Page} \\
+  \cline{3-4}
+   & & L3 & \textit{Join Group Page} \\
+  \hline
+  FR02 & Sistem mampu menerima \textit{input} lokasi awal dari setiap anggota kelompok sebagai dasar penentuan titik pertemuan. & L4 & \textit{Location Input Page} \\
+  \hline
+  FR03 & Sistem mampu menentukan dan menampilkan rekomendasi titik pertemuan yang paling adil bagi seluruh anggota berdasarkan lokasi masing-masing pengguna. & L5 & \textit{Meeting Point Recommendation Page} \\
+  \hline
+  FR04 & Sistem mampu menampilkan rekomendasi tempat yang berada di sekitar titik pertemuan yang dihasilkan sistem. & L6 & \textit{Meeting Place Recommendation List Page} \\
+  \cline{3-4}
+   & & L7 & \textit{Meeting Place Information Details Page} \\
+  \hline
+  FR05 & Sistem mampu menyediakan fitur penyaringan \textit{filter} tempat berdasarkan kriteria tertentu seperti rentang biaya dan \textit{rating}. & L6 & \textit{Meeting Place Recommendation List Page} \\
+  \hline
+  FR06 & Sistem mampu menyediakan informasi ketersediaan tempat \textit{availability} pada lokasi yang direkomendasikan. & L8 & \textit{Place Availability Page} \\
+  \hline
+  FR07 & Sistem mampu menyediakan alternatif tempat lain di sekitar area titik pertemuan. & L6 & \textit{Meeting Place Recommendation List Page} \\
+  \hline
+  FR08 & Sistem mampu menyediakan fitur \textit{voting} yang memungkinkan anggota kelompok memberikan suara terhadap kandidat lokasi secara langsung dalam sistem. & L9 & \textit{Voting Page} \\
+  \cline{3-4}
+   & & L10 & \textit{Voting Result Page} \\
+  \hline
+  FR09 & Sistem mampu menampilkan rekomendasi navigasi perjalanan yang disesuaikan dengan konteks perjalanan masing-masing anggota. & L11 & \textit{Navigation Page} \\
+  \hline
+\end{longtable}
+ 
+\subsection{Diagram Navigasi Layar}
+Bagian ini menunjukkan keterhubungan antar layar melalui diagram navigasi yang menggambarkan alur perpindahan pengguna dari satu layar ke layar lain. 
+\begin{landscape}
+\begin{figure}[H]
+    \centering
+    \vspace*{\fill}
+    \includegraphics[width=1.3\textheight]{images/navigasilayar.png}
+    \caption{Diagram Navigasi Layar}
+    \label{fig:navigasilayar}
+\end{figure}
+\end{landscape}
+Diagram navigasi layar pada gambar IV.2 menunjukkan alur perpindahan pengguna antar layar pada fitur penentuan lokasi pertemuan dan rute kolaboratif. Proses dimulai dari \textit{Start Page} (L1) sebagai halaman awal yang menyediakan berbagai fitur utama Google Maps termasuk \textit{Plan A Meetup}. Pengguna akan diberikan pilihan untuk \textit{Create Group} yaitu membuat \textit{group} perjalanan baru atau bergabung ke \textit{group} yang sudah ada melalui opsi \textit{Join Group}. Jika pengguna memilih \textit{Join Group} maka sistem akan mengarahkan menuju layar \textit{Join Group Page} (L3). Namun apabila pengguna memilih \textit{Create Group}, sistem akan mengarahkan pengguna ke layar {Group Invitation Page} (L2). Pada halaman ini pengguna dapat membagikan undangan kepada anggota perjalanan lain serta memeriksa status seluruh anggota. Setelah \textit{group} siap, pengguna dapat melanjutkan ke halaman berikutnya yaitu \textit{Location Input Page} (L4). Pada layar ini, setiap anggota diminta untuk memasukkan lokasi awal atau menggunakan lokasi saat ini sebagai dasar perhitungan titik temu. Setelah lokasi dikonfirmasi, sistem akan memproses dan menampilkan hasil rekomendasi titik temu yang dianggap paling adil berdasarkan rata-rata jarak dan estimasi waktu tempuh seluruh anggota perjalanan pada \textit{Meeting Point Recommendation Page} (L5). Selanjutnya, pengguna akan diberikan beberapa rekomendasi tempat di sekitar titik temu yang telah direkomendasikan sebelumnya melalui layar \textit{Meeting Place Recommendation List Page} (L6). Pada halaman ini, akan ditampilkan beberapa kandidat lokasi lengkap dengan informasi singkat seperti \textit{rating}, kategori tempat, serta estimasi jarak dari titik temu. Dari halaman ini, pengguna dapat memilih salah satu kandidat tempat untuk melihat informasi lebih terperinci pada \textit{Meeting Place Information Details Page} (L7). Informasi yang terperinci tersebut termasuk foto tempat, deskripsi singkat, alamat, jam operasional, dan fasilitas yang tersedia. Selain itu, pengguna juga dapat mengakses informasi yang lebih spesifik seperti kapasitas ruangan, ketersediaan fasilitas, maupun ketersediaan menu tertentu pada halaman \textit{Place Availability Page} (L8). Setelah mempertimbangkan kandidat lokasi, pengguna dapat melanjutkan ke \textit{Voting Page} (L9). Pada halaman ini, sistem akan menampilkan beberapa kandidat tempat yang sebelumnya direkomendasikan sehingga anggota perjalanan dapat memberikan suara secara langsung terhadap lokasi yang diinginkan. Setelah pilihan ditentukan, sistem akan menampilkan hasil \textit{voting} secara keseluruhan melalui halaman \textit{Voting Result Page} (L10). Berikutnya, untuk tahapan terakhir sebelum proses navigasi dimulai, sistem akan mengarahkan pengguna menuju \textit{Travel Preference Page} (L11). Pada halaman ini, pengguna diminta untuk memilih jenis transportasi yang akan digunakan untuk perjalanan menuju lokasi pertemuan. Apabila pengguna memilih kendaraan mobil, sistem akan menampilkan \textit{modal} tambahan untuk menentukan kategori nomor kendaraan termasuk ganjil atau genap sebagai penyesuaian terhadap kondisi lalu lintas dan aturan jalan tertentu. Informasi preferensi perjalanan tersebut kemudian digunakan sistem untuk membantu menyesuaikan rekomendasi rute yang paling efektif agar proses menuju lokasi tujuan dapat dilakukan secara lebih optimal.
+
+\begin{longtable}{| c | >{\centering\arraybackslash}m{4.3cm} | >{\raggedright\arraybackslash}m{3.7cm} | >{\raggedright\arraybackslash}m{4cm} |}
+  \caption{\textit{Wireframe}} \label{tab:wireframe} \\
+  \hline
+  \textbf{ID} & \textbf{\textit{Wireframe}} & \textbf{Deskripsi} & \textbf{\textit{Usability Heuristics}} \\
+  \hline
+  \endfirsthead
+  \multicolumn{4}{c}{\tablename\ \thetable\ \textit{Wireframe} (\textit{lanjutan})} \\
+  \hline
+  \textbf{ID} & \textbf{\textit{Wireframe}} & \textbf{Deskripsi} & \textbf{\textit{Usability Heuristics}} \\
+  \hline
+  \endhead
+  \hline
+  \endfoot
+  \hline
+  \endlastfoot
+
+  L1 & \includegraphics[width=4cm]{images/L1.png} &
+  Halaman awal menampilkan pilihan fitur utama Google Maps termasuk \textit{Plan A Meetup} yang memungkinkan pengguna untuk membuat \textit{group perjalanan} baru atau bergabung melalui pilihan \textit{Join Group}. &
+  \textit{Consistency and Standards}: Tata letak fitur dan tampilan awal mengikuti pola antarmuka aplikasi peta Google Maps saat ini.
+  \newline\newline
+  \textit{Flexibility and Efficiency of Use}: Pengguna dapat menjadi \textit{initiator} atau menjadi \textit{regular member} dengan kedua pilihan yang tersedia. \\
+  \hline
+
+  L2 & \includegraphics[width=4cm]{images/L2.png} &
+  Halaman untuk mengelola \textit{group} pertemuan, membagikan kode undangan atau tautan, serta melihat status anggota seperti \textit{waiting} atau \textit{joined}. &
+  \textit{User Control and Freedom}: Pengguna dapat memilih untuk menyalin kode atau menggunakan tautan undangan dengan mudah.
+  \newline\newline
+  \textit{Visibility of System Status}: Status anggota ditampilkan secara \textit{real-time} sehingga pengguna dapat mengetahui apakah \\
+  \hline
+
+  L3 & \includegraphics[width=4cm]{images/L3.png} &
+  Halaman untuk bergabung ke dalam grup yang sudah dibuat menggunakan kode undangan. Jika kode yang dimasukkan tidak valid, sistem akan menampilkan pesan kesalahan kepada pengguna dan jika berhasil akan diberikan \textit{success message}. &
+  \textit{Help Users Recognize, Diagnose, and Recover from Errors}: Pesan \textit{error} ditampilkan secara langsung sehingga pengguna dapat mengetahui penyebab kegagalan dan memperbaiki kode undangan yang dimasukkan. \\
+  \hline
+
+  L4 & \includegraphics[width=4cm]{images/L4.png} &
+  Halaman untuk memasukkan lokasi awal pengguna menggunakan \textit{manual input} atau lokasi saat ini sebelum sistem menghitung titik temu yang adil untuk seluruh anggota. &
+  \textit{User Control and Freedom}: Pengguna dapat memilih lokasi secara manual maupun otomatis menggunakan \textit{current position}.
+  \newline\newline
+  \textit{Match Between System and Real World}: Tampilan peta bertujuan untuk memudahkan pengguna memahami lokasi secara visual yang sesuai dengan dunia nyata. \\
+  \hline
+
+\end{longtable}
+ 
+% --- Validasi Low-Fidelity Design ---
+\section{Validasi \textit{Low-Fidelity Design}}
+Bagian ini bertujuan untuk memastikan rancangan dapat menjawab kebutuhan pengguna sebelum dilanjutkan ke tahap implementasi \textit{high-fidelity} dan \textit{prototyping} melalui pengujian kepada lima orang pengguna yang mewakili karakteristik \textit{user persona} pada Bab III. Pengujian dilakukan dengan membiarkan pengguna menelusuri alur \textit{wireframe} dari awal hingga akhir dan memberikan \textit{feedback} terhadap kejelasan alur, kelengkapan informasi, dan tingkat kemudahan interaksi. Berdasarkan hasil pengujian, diperoleh beberapa temuan sebagai berikut. 
+ 
+Temuan pertama berkaitan dengan titik masuk fitur. Pengguna menilai bahwa penempatan fitur \textit{Plan Meet} sebagai fitur baru pada \textit{navbar} terasa berlebihan karena membuat tampilan menjadi padat, sementara Google Maps dikenal dengan antarmuka yang sederhana dan mudah dimengerti. Pengguna menyarankan agar titik masuk fitur ditempatkan pada komponen \textit{drag} dari \textit{bottom sheet} yang dapat ditarik agar lebih menonjol sekaligus tidak membebani tampilan utama. Pengguna juga menginginkan elemen visual berupa gambar pada komponen tersebut agar lebih menarik dan mudah diingat.
+ 
+Temuan kedua berkaitan dengan transisi antar keadaan sistem atau \textit{state}. Pengguna merasa interaksi masih kurang memadai karena sistem berpindah keadaan secara tiba-tiba tanpa adanya transisi atau umpan balik peralihan seperti keadaan \textit{loading} atau \textit{calculating} ketika sistem sedang memproses titik temu. Bagi pengguna, keterangan peralihan sangat penting untuk memberikan kejelasan terutama ketika sistem sedang bekerja. 
+ 
+Temuan ketiga berkaitan dengan penyederhanaan tampilan. Pengguna menyarankan agar halaman \textit{filter} tidak dibuat sebagai halaman terpisah, melainkan cukup ditampilkan melalui komponen \textit{drag} pada halaman yang sama. Pengguna juga merasa dengan adanya \textit{icon} dan gambar pada halaman \textit{filter} justru meningkatkan beban pada halaman tersebut. Selain itu, pengguna juga menyarankan bahwa \textit{navbar} tidak perlu ditampilkan pada setiap halaman karena meningkatkan kepadatan. Pada halaman \textit{availability}, secara lebih spesifik pada bagian \textit{availability snapshot} dinilai memiliki makna yang rancu sehingga disarankan untuk menggunakan kata yang lebih familiar dengan pengguna. 
+ 
+Temuan keempat berkaitan dengan kelengkapan informasi tempat. Pengguna menilai bahwa informasi terkait \textit{menu} dan \textit{review} sangat krusial dan seharusnya ditampilkan dan tidak hanya melalui foto di \textit{overview}, agar pengguna dapat memperoleh gambaran yang lebih utuh sebelum menentukan pilihan lokasi. 
+ 
+Secara keseluruhan, hasil pengujian menunjukkan bahwa konsep dan alur utama sistem telah dapat diterima oleh pengguna dan masukan yang diperoleh lebih berfokus pada penyempurnaan detail antarmuka dan interaksi. 

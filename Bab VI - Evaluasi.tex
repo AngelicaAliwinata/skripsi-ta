@@ -1,0 +1,683 @@
+% ==========================================
+% BAB VI EVALUASI
+% ==========================================
+\cleardoublepage
+\chapter{EVALUASI}
+\label{chap:evaluasi}
+% --- Evaluasi Desain ---
+\section{Evaluasi Desain}
+Bagian ini akan membahas hasil evaluasi desain yang dilakukan pada lingkungan nyata untuk mengukur tingkat kemampuan fitur dalam memenuhi kebutuhan pengguna. Pengujian akan  dilakukan terhadap beberapa aspek utama seperti kemudahan penggunaan, efektivitas alur interaksi, kenyamanan pengguna, kejelasan informasi, dan pengalaman pengguna secara keseluruhan. Hasil evaluasi ini akan membuktikan tingkat ketercapaian fitur terhadap \textit{usability goals} dan \textit{UX Goals} yang telah ditetapkan sebelumnya. Hasil pengujian juga akan digunakan sebagai dasar dalam mengidentifikasi kekurangan dan aspek yang perlu diperbaiki sebagai acuan untuk menyempurnakan rancangan agar lebih sesuai dengan kebutuhan, karakteristik, dan harapan pengguna. 
+ 
+\subsection{\textit{Usability Testing Plan}}
+Berikut ini merupakan rencana pengujian yang ditetapkan untuk seluruh iterasi perancangan fitur. 
+ 
+\begin{enumerate}[label=\alph*.]
+\item \textbf{Objektif Evaluasi}\\
+Evaluasi desain akan mengukur tingkat peningkatan efektivitas serta efisiensi penggunaan yang ditandai dengan berkurangnya waktu penyelesaian tugas, berkurangnya tingkat kesalahan, serta meningkatnya kemudahan interaksi pengguna dalam menyelesaikan setiap proses. Selain itu, terdapat aspek seperti kemudahan dan kenyamanan yang juga diuji agar desain tidak hanya dapat digunakan, tetapi juga mampu memberikan pengalaman yang lebih optimal dan minim hambatan dibandingkan kondisi sebelumnya. 
+ 
+\item \textbf{Strategi Evaluasi}\\
+Evaluasi akan melibatkan lima partisipan yang merepresentasikan target pengguna dengan tujuan memperoleh data yang lebih konsisten dan bebas bias. Sebelum pengujian dilakukan, telah dilaksanakan tahap validasi permasalahan melalui pengukuran \textit{baseline} dengan menghitung rata-rata waktu yang dibutuhkan oleh pengguna dalam menyelesaikan tugas yang sama dengan menggunakan metode yang ada saat ini dengan \textit{platform} Google Maps dan \textit{Messenger App}. Hasil pengukuran waktu pada kondisi tersebut dijadikan parameter pembanding utama untuk mengevaluasi kemampuan desain baru dalam meningkatkan efisiensi dengan mengurangi waktu penyelesaian tugas. 
+ 
+Selama pengujian, partisipan akan membagikan aktivitas layar atau \textit{share screen} sehingga setiap interaksi sehingga setiap interaksi dapat diamati secara langsung. Waktu penyelesaian setiap tugas (\textit{Time on Task}) tercatat sebagai parameter penentu utama efisiensi, sementara jumlah kesalahan (\textit{Number of Errors}) tercatat sebagai penentu nilai hambatan dalam proses interaksi. Setelah setiap tugas selesai, partisipan akan diminta untuk mengisi \textit{post-task questionnaire} menggunakan SEQ dengan skala 1-7 untuk mengukur persepsi kemudahan. Pada tahap akhir, partisipan akan mengisi SUS dengan skala Likert 1-5 untuk mengukur persepsi kegunaan sistem dan USS untuk menilai tingkat kepuasan pengguna terhadap pengalaman penggunaan sistem. 
+ 
+\item \textbf{Daftar Task Evaluasi Iterasi}\\
+Pada tahap evaluasi desain, pengujian akan dilakukan menggunakan pendekatan \textit{task-based testing} dengan total 6 \textit{tasks} sesuai dengan Tabel VI.1 yang disesuaikan dengan karakteristik kedua \textit{user persona} yaitu Dio sebagai seorang pekerja dan Rika sebagai seorang mahasiswi. Dari total 5 partisipan, sebanyak 2 partisipan mewakili persona Dio dan 3 partisipan mewakili persona Rika. Berikut merupakan skenario yang akan digunakan dalam \textit{Usability Testing}.
+
+\begin{enumerate}
+\item Skenario 1 (Persona Dio Pratama): Pengguna berperan sebagai seorang pekerja yang memiliki kebutuhan menentukan titik pertemuan dengan rekan kerja yang berada di lokasi berbeda di Jakarta. Pengguna harus menyelesaikan proses dengan cepat, efisien, dan praktis tanpa proses koordinasi yang panjang.
+
+\item Skenario 2 (Persona Rika Putri): Pengguna berperan sebagai mahasiswi yang sering mengatur pertemuan bersama teman-temannya yang tersebar di berbagai wilayah. Pengguna harus mempertimbangkan lokasi keberangkatan setiap anggota serta preferensi tempat yang berbeda dalam menghasilkan keputusan akhir yang adil.
+\end{enumerate}
+ 
+\begin{table}[H]
+  \centering
+  \caption{Daftar \textit{Tasks}}
+  \label{tab:daftar-tasks}
+  \begin{tabularx}{\textwidth}{| c | X |}
+    \hline
+    \textbf{No Task} & \textbf{\textit{Task}} \\
+    \hline
+    T1 & Membuat \textit{group} dan bergabung dalam \textit{group} \\
+    \hline
+    T2 & Menemukan titik lokasi strategis untuk pertemuan \\
+    \hline
+    T3 & Melihat ketersediaan tempat dan kecocokan dengan preferensi \\
+    \hline
+    T4 & Menyaring dan memilih tempat terbaik untuk pertemuan \\
+    \hline
+    T5 & Melihat hasil akhir pemungutan suara \\
+    \hline
+    T6 & Memulai perjalanan dengan jenis kendaraan mobil \\
+    \hline
+  \end{tabularx}
+\end{table}
+\pagebreak
+\item \textbf{Metrik Evaluasi Iterasi (goal, metrik, justifikasi)}
+\begin{table}[H]
+  \centering
+  \caption{Metrik Evaluasi}
+  \label{tab:metrik-evaluasi}
+  \begin{tabularx}{\textwidth}{| >{\raggedright\arraybackslash}p{3cm} | >{\raggedright\arraybackslash}p{3.5cm} | X |}
+    \hline
+    \textbf{\textit{Goal}} & \textbf{Metrik} & \textbf{Penjelasan} \\
+    \hline
+    \multicolumn{3}{|l|}{\textbf{\textit{Usability Goals}}} \\
+    \hline
+    \textit{Effective to Use} & \textit{Task Completion Rate} & Digunakan untuk mengukur tingkat keberhasilan pengguna dalam menyelesaikan tugas. \\
+    \cline{2-3}
+     & \textit{Time on Task} & Digunakan untuk mengukur waktu yang diperlukan serta efisiensi pengerjaan setiap tugas. \\
+    \cline{2-3}
+     & \textit{Single Ease Question} & Digunakan untuk mengukur tingkat kemudahan pengguna dalam menyelesaikan setiap tugas. \\
+    \cline{2-3}
+     & \textit{System Usability Scale} & Digunakan untuk mengukur persepsi pengguna terhadap kegunaan sistem. \\
+    \cline{2-3}
+     & \textit{Number of Errors} & Digunakan untuk mengukur tingkat kesalahan yang dilakukan dalam menyelesaikan tugas. \\
+    \hline
+    \textit{Efficient to Use} & \textit{Task Completion Rate} & Digunakan untuk mengukur tingkat keberhasilan pengguna dalam menyelesaikan tugas. \\
+    \cline{2-3}
+     & \textit{Time on Task} & Digunakan untuk mengukur waktu yang diperlukan serta efisiensi pengerjaan setiap tugas. \\
+    \hline
+    \multicolumn{3}{|l|}{\textbf{\textit{User Experience Goals}}} \\
+    \hline
+    \textit{Helpful} & \textit{User Satisfaction Score} & Digunakan untuk mengukur tingkat kepuasan pengguna terhadap sistem. \\
+    \hline
+  \end{tabularx}
+\end{table}
+\end{enumerate}
+
+\subsection{Evaluasi Iterasi Pertama}
+Bagian ini menunjukkan hasil evaluasi iterasi pertama terhadap rancangan antarmuka sistem perencanaan rute kolaboratif dalam aplikasi navigasi digital. Evaluasi ini bertujuan untuk mengukur tingkat \textit{usability} sistem berdasarkan kelompok responden yang sesuai dengan \textit{user persona} yang telah ditetapkan sebelumnya. Pengujian ini dilakukan menggunakan pendekatan \textit{task-based usability testing} dengan metrik evaluasi yang mencakup \textit{Task Completion Rate, Time on Task, Single Ease Question (SEQ), System Usability Scale (SUS)}, serta \textit{User Satisfaction Score}. Berikut merupakan penjabaran hasil dari setiap metrik tersebut.
+ 
+\subsubsection{\textit{Usability Testing Result}}
+Pengukuran Metrik Evaluasi Iterasi Pertama
+ 
+\begin{enumerate}[label=\alph*.]
+\item \textbf{\textit{Task Completion Rate}}
+\begin{table}[H]
+  \centering
+  \caption{Hasil \textit{Testing Task Completion Rate} Iterasi Pertama}
+  \label{tab:tcr-iter1}
+  \begin{tabular}{| l | c |}
+    \hline
+    \textbf{Partisipan} & \textbf{\textit{Task Completion Rate}} \\
+    \hline
+    Partisipan 1 & 100\% \\
+    \hline
+    Partisipan 2 & 100\% \\
+    \hline
+    Partisipan 3 & 100\% \\
+    \hline
+    Partisipan 4 & 100\% \\
+    \hline
+    Partisipan 5 & 100\% \\
+    \hline
+  \end{tabular}
+\end{table}
+ 
+Berdasarkan hasil yang ditampilkan pada Tabel \ref{tab:tcr-iter1}, seluruh partisipan berhasil menyelesaikan keenam \textit{tasks} yang diberikan.
+ 
+\item \textbf{\textit{Time on Task}}\\
+Pengujian \textit{Time on Task} dilakukan terhadap lima partisipan yang menyelesaikan enam \textit{task} pada iterasi pertama. Data waktu penyelesaian masing-masing partisipan secara lengkap disajikan pada bagian lampiran. Ringkasan hasil perhitungan rata-rata waktu penyelesaian setiap \textit{task} disajikan pada Tabel \ref{tab:tot-iter1}.
+ 
+\begin{table}[H]
+  \centering
+  \caption{Ringkasan Hasil \textit{Testing Time on Task} Iterasi Pertama}
+  \label{tab:tot-iter1}
+  \begin{tabular}{| l | c |}
+    \hline
+    \textbf{No \textit{Task}} & \textbf{Rata-rata Waktu Penyelesaian} \\
+    \hline
+    T1 & 19,0 detik \\
+    \hline
+    T2 & 37,6 detik \\
+    \hline
+    T3 & 29,0 detik \\
+    \hline
+    T4 & 21,6 detik \\
+    \hline
+    T5 & 13,8 detik \\
+    \hline
+    T6 & 21,8 detik \\
+    \hline
+    Rata-rata keseluruhan & 23,8 detik \\
+    \hline
+  \end{tabular}
+\end{table}
+ 
+Berdasarkan Tabel \ref{tab:tot-iter1}, rata-rata waktu yang dibutuhkan partisipan untuk menyelesaikan satu \textit{task} adalah 23,8 detik. \textit{Task} dengan waktu penyelesaian tercepat adalah \textit{Task} 5 yaitu melihat hasil akhir pemungutan suara. Sementara itu, \textit{task} yang membutuhkan waktu penyelesaian paling lama adalah \textit{Task} 2 yaitu menemukan titik strategis untuk pertemuan. Tingginya rata-rata waktu pada \textit{Task} kedua dipengaruhi oleh kebingungan yang dialami oleh partisipan ketiga sehingga menyebabkan \textit{delay} selama 1 menit 20 detik dan partisipan keempat selama 45 detik. Hal ini mengindikasikan adanya kebutuhan analisis lebih lanjut terhadap alur serta elemen antarmuka pada \textit{Task} 2 sebagai acuan untuk perbaikan.
+ 
+\item \textbf{\textit{Number of Errors}}\\
+Pengujian \textit{Number of Errors} dilakukan untuk mengidentifikasi jumlah kesalahan yang dilakukan oleh kelima partisipan selama menyelesaikan \textit{tasks}. Berdasarkan hasil pengujian iterasi pertama, ditemukan sebanyak tiga kesalahan dari total 30 pelaksanaan \textit{tasks}. Kesalahan terjadi pada \textit{Task} 2 sebanyak satu kali dan \textit{Task} 4 sebanyak dua kali. Kesalahan pada \textit{task} 2 terjadi akibat ambiguitas yang dialami oleh partisipan ketiga karena ketidakjelasan informasi pada saat melakukan \textit{location input}. Sementara itu, kesalahan yang dialami pada \textit{task} 4 terjadi akibat tombol \textit{reset} pada fitur \textit{filter} yang tidak bekerja dengan baik dan merusak \textit{flow}. Data lengkap mengenai jumlah kesalahan setiap partisipan pada masing-masing \textit{task} disajikan pada bagian lampiran.
+ 
+\item \textbf{\textit{Single Ease Question} (SEQ)}\\
+Pengujian SEQ dilakukan untuk mengukur tingkat kemudahan dalam pengerjaan setiap \textit{task} yang dirasakan oleh partisipan pada iterasi pertama. Penilaian yang diberikan menggunakan skala 1 hingga 7, dengan skor semakin tinggi menunjukkan bahwa \textit{task} semakin mudah untuk diselesaikan. Ringkasan rata-rata skor SEQ setiap \textit{task} disajikan pada Tabel \ref{tab:seq-iter1}.
+ 
+\begin{table}[H]
+  \centering
+  \caption{Ringkasan Rata-Rata \textit{Single Ease Question} Iterasi Pertama}
+  \label{tab:seq-iter1}
+  \begin{tabular}{| l | c |}
+    \hline
+    \textbf{No \textit{Task}} & \textbf{Rata-Rata Skor SEQ} \\
+    \hline
+    T1 & 6,60 \\
+    \hline
+    T2 & 5,4 \\
+    \hline
+    T3 & 6,8 \\
+    \hline
+    T4 & 6,4 \\
+    \hline
+    T5 & 7,0 \\
+    \hline
+    T6 & 7,0 \\
+    \hline
+    Keseluruhan & 6,53 \\
+    \hline
+  \end{tabular}
+\end{table}
+ 
+Berdasarkan Tabel \ref{tab:seq-iter1}, rata-rata keseluruhan skor SEQ mencapai 6,53 dari skala maksimum 7. Hasil tersebut menunjukkan bahwa seluruh \textit{task} dinilai mudah untuk diselesaikan oleh partisipan. \textit{task} 2 memperoleh rata-rata SEQ terendah yaitu 5,4. Rendahnya skor pada \textit{task} 2 dipengaruhi oleh penilaian partisipan ketiga yang memberikan skor 1. Hasil temuan ini berkaitan dengan pengujian \textit{Time on Task} dan \textit{Number of Errors} sebelumnya. Beberapa partisipan terutama partisipan ketiga mengalami kebingungan dan merasakan kesulitan pada \textit{task} kedua.
+ 
+\item \textbf{\textit{System Usability Scale} (SUS)}\\
+Pengujian SUS dilakukan untuk mengukur persepsi partisipan terhadap tingkat kebergunaan sistem setelah menyelesaikan seluruh \textit{task} yang diberikan pada iterasi pertama. Perhitungan skor SUS dilakukan berdasarkan prosedur yang telah dijelaskan pada Bab II, khususnya Subbab II.9.1 mengenai \textit{System Usability Scale}. Hasil perhitungan skor SUS setiap partisipan kemudian dirangkum untuk memperoleh nilai rata-rata yang ditampilkan pada Tabel \ref{tab:sus-iter1}.
+ 
+\begin{table}[H]
+  \centering
+  \caption{Ringkasan Hasil \textit{System Usability Scale} Iterasi Pertama}
+  \label{tab:sus-iter1}
+  \begin{tabular}{| l | c |}
+    \hline
+    \textbf{Partisipan} & \textbf{Skor SUS} \\
+    \hline
+    Partisipan 1 & 100,0 \\
+    \hline
+    Partisipan 2 & 87,5 \\
+    \hline
+    Partisipan 3 & 75,0 \\
+    \hline
+    Partisipan 4 & 87,5 \\
+    \hline
+    Partisipan 5 & 92,5 \\
+    \hline
+    Rata-rata & 88,5 \\
+    \hline
+  \end{tabular}
+\end{table}
+ 
+Berdasarkan Tabel \ref{tab:sus-iter1}, diperoleh rata-rata skor SUS sebesar 88,5 dari skala 0-100. Skor tertinggi diperoleh partisipan 1 sebesar 100, sedangkan skor terendah diperoleh partisipan 3 sebesar 75. Walaupun demikian, seluruh skor partisipan berada di atas pembanding umum SUS yaitu sebesar 68. Sehingga dapat disimpulkan bahwa sistem pada iterasi pertama secara keseluruhan dinilai memiliki tingkat kebergunaan yang sangat baik, mudah digunakan, dan dapat diterima oleh partisipan. Data lengkap terkait hasil SUS setiap partisipan disajikan pada bagian lampiran.
+ 
+\item \textbf{\textit{User Satisfaction Score} (USS)}\\
+Pengujian USS dilakukan untuk mengukur tingkat kepuasan partisipan terhadap sistem setelah menyelesaikan seluruh \textit{task} yang diberikan. Pengujian dilakukan terhadap seluruh partisipan melalui tujuh butir pertanyaan dengan skala penilaian 1 sampai 5. Hasil penilaian dari setiap partisipan dirangkum dengan menghitung rata-rata pada setiap butir pertanyaan yang ditampilkan pada Tabel \ref{tab:uss-iter1}.
+ 
+\begin{table}[H]
+  \centering
+  \caption{Ringkasan Hasil \textit{User Satisfaction Score} Iterasi Pertama}
+  \label{tab:uss-iter1}
+  \begin{tabular}{| l | c |}
+    \hline
+    \textbf{Butir Pertanyaan} & \textbf{Rata-Rata Skor} \\
+    \hline
+    SQ1 & 5,00 \\
+    \hline
+    SQ2 & 5,00 \\
+    \hline
+    SQ3 & 4,60 \\
+    \hline
+    SQ4 & 4,40 \\
+    \hline
+    SQ5 & 4,60 \\
+    \hline
+    SQ6 & 4,00 \\
+    \hline
+    SQ7 & 5,00 \\
+    \hline
+    Rata-rata keseluruhan & 4,66 \\
+    \hline
+  \end{tabular}
+\end{table}
+ 
+Berdasarkan Tabel \ref{tab:uss-iter1}, diperoleh rata-rata keseluruhan USS sebesar 4,66 dari skala 1-5. Nilai tertinggi terdapat pada SQ1, SQ2, SQ7, yaitu sebesar 5,00. Hasil tersebut mengindikasikan bahwa seluruh partisipan merasa sangat puas terhadap pengalaman penggunaan fitur secara keseluruhan pada SQ1, menilai fitur telah sesuai dengan harapan pada SQ2, dan memiliki kemungkinan yang sangat tinggi untuk menggunakan aplikasi kembali pada SQ7. Sementara itu, SQ3 dan SQ5 masing-masing memperoleh rata-rata sebesar 4,60. Nilai tersebut mencerminkan bahwa aktivitas utama yang dilakukan dalam sistem tergolong relatif mudah, namun masih terdapat celah untuk perbaikan. SQ4 memperoleh skor 4,40 yang menunjukkan bahwa alur penggunaan fitur sudah cukup jelas, namun masih dapat ditingkatkan karena masih terdapat kebingungan pada beberapa fitur tertentu. Nilai terendah terdapat pada SQ6 dengan rata-rata skor 4,00. Hal ini menunjukkan bahwa aspek tampilan antarmuka dan kenyamanan interaksi perlu menjadi bahan perhatian dalam proses evaluasi dan perbaikan pada iterasi berikutnya. Data lengkap terkait penilaian USS setiap partisipan disajikan pada bagian lampiran.
+ 
+\item \textbf{Efektivitas dan Efisiensi}\\
+Efektivitas dihitung menggunakan rumus \textit{Effectiveness} yang diperoleh dari perbandingan jumlah \textit{task} yang berhasil diselesaikan terhadap \textit{total task} yang dikerjakan oleh seluruh partisipan. Pada iterasi pertama, pengujian melibatkan lima partisipan dan setiap partisipan mengerjakan jumlah \textit{task} yang sama yaitu sebanyak enam \textit{tasks} sehingga \textit{total task} yang dikerjakan berjumlah 30 \textit{tasks}. Hasil pengujian menunjukkan bahwa seluruh \textit{tasks} berhasil diselesaikan tanpa kegagalan. Perhitungan efektivitas beserta hasilnya ditunjukkan sebagai berikut.
+ 
+\begin{equation}
+    \textit{Effectiveness} = \frac{30}{30} \times 100\% = 100\%
+\end{equation}
+ 
+Berdasarkan perhitungan tersebut, dapat disimpulkan bahwa nilai efektivitas mencapai 100\% dan seluruh partisipan mampu menyelesaikan setiap \textit{task} yang diberikan dengan berhasil. Sedangkan perhitungan efisiensi akan menggunakan rumus \textit{Overall Relative Efficiency} yang mengukur perbandingan antara total waktu yang digunakan pada \textit{task} yang berhasil diselesaikan terhadap total keseluruhan waktu yang dibutuhkan seluruh partisipan. Karena seluruh \textit{task} berhasil diselesaikan tanpa kegagalan, maka nilai $n_{ij}$ untuk setiap \textit{task} bernilai 1. Hal ini sekaligus menyatakan bahwa waktu pada \textit{task} berhasil sama dengan total keseluruhan waktu, yaitu 714 detik. Perhitungan efisiensi beserta hasilnya ditunjukkan sebagai berikut.
+ 
+\begin{equation}
+    \textit{Overall Relative Efficiency} = \frac{714}{714} \times 100\% = 100\%
+\end{equation}
+ 
+Berdasarkan perhitungan tersebut, dapat disimpulkan bahwa nilai efisiensi mencapai 100\%. Hal ini mengindikasikan bahwa seluruh partisipan berhasil menyelesaikan \textit{task} tanpa adanya waktu yang terbuang oleh \textit{task} yang gagal. Apabila ditinjau dari sisi waktu, total waktu penyelesaian seluruh \textit{task} adalah 714 detik dengan rata-rata sekitar 23,8 detik per \textit{task}. Meskipun angka efisiensi mencapai 100\%, rancangan pada iterasi pertama masih memiliki celah perbaikan. Hal ini terlihat dari sisi kecepatan penyelesaian \textit{task} yang mengalami \textit{delay} dan beberapa \textit{errors} yang tercatat akibat kebingungan pada interaksi tertentu. Kedua hal tersebut menjadi acuan utama dalam melakukan perbaikan pada iterasi kedua.
+\end{enumerate}
+ 
+\subsubsection{Rencana Perbaikan}
+\begin{enumerate}[label=\alph*.]
+\item \textbf{Ringkasan Hasil Temuan}\\
+Berikut merupakan ringkasan temuan yang diperoleh beserta \textit{task} yang terkait.
+
+\begin{table}[H]
+  \centering
+  \caption{Ringkasan Hasil Temuan}
+  \label{tab:ringkasan-temuan-iter1}
+  \begin{tabularx}{\textwidth}{| c | c | X |}
+    \hline
+    \textbf{No Temuan} & \textbf{No Task} & \textbf{Ringkasan} \\
+    \hline
+    TP1 & 2 & Pengguna merasa ambigu dengan pewarnaan \textit{Button} yang putih dan hanya \textit{outline}. \\
+    \hline
+    TP2 & 2 & Pengguna merasa bingung karena kurang adanya petunjuk dari setiap \textit{action} yang dituju. \\
+    \hline
+    TP3 & 2 & Pengguna merasa \textit{button} bertulisan \textit{location input} masih cukup membingungkan. \\
+    \hline
+    TP4 & 4 & Pengguna mengalami kendala karena tombol \textit{reset} pada fitur \textit{filter} dan merasa terbebani dengan \textit{double action reset}. \\
+    \hline
+    TP5 & 4 & Pengguna merasa terbebani dengan adanya halaman terpisah untuk alternatif dan merasa lebih terbiasa dengan satu layar. \\
+    \hline
+    TP6 & 6 & Pengguna merasa membutuhkan informasi tambahan terkait lokasi teman perjalanan. \\
+    \hline
+  \end{tabularx}
+\end{table}
+ 
+\item \textbf{Rencana Perbaikan}\\
+Berikut merupakan rincian rencana perbaikan beserta temuan yang menjadi dasarnya.
+
+\begin{table}[H]
+  \centering
+  \caption{Rencana Perbaikan}
+  \label{tab:rencana-perbaikan-iter1}
+  \begin{tabularx}{\textwidth}{| c | c | X |}
+    \hline
+    \textbf{No Perbaikan} & \textbf{No Temuan} & \textbf{Perbaikan} \\
+    \hline
+    RP1 & TP1 & Mengganti pewarnaan \textit{button} ke warna biru sebagai \textit{primary action button}. \\
+    \hline
+    RP2 & TP2 & Memberi petunjuk yang jelas pada penggunaan \textit{button}. \\
+    \hline
+    RP3 & TP3 & Mengganti tulisan pada \textit{button location input}. \\
+    \hline
+    RP4 & TP4 & Menghilangkan \textit{button reset} dan mengganti \textit{settings} dari \textit{prototype} untuk \textit{undo} dengan cara \textit{double tap}. \\
+    \hline
+    RP5 & TP5 & Menghilangkan pilihan \textit{see more recommendation} dan memfokuskan hanya pada rekomendasi dengan menawarkan kebebasan eksplorasi alternatif pada \textit{maps}. \\
+    \hline
+    RP6 & TP6 & Menambahkan informasi perjalanan anggota kelompok perjalanan. \\
+    \hline
+  \end{tabularx}
+\end{table}
+\end{enumerate}
+
+\subsubsection{Hasil Perbaikan}
+Bagian ini menjelaskan hasil perbaikan yang dilakukan berdasarkan temuan dan masukan yang didapatkan dari evaluasi iterasi pertama. Perbaikan difokuskan pada aspek-aspek yang berkaitan dengan peningkatan efisiensi, kejelasan informasi dan interaksi, serta pengalaman pengguna dalam menyelesaikan setiap \textit{task}. Berikut merupakan penjabaran halaman sebelum dan setelah perbaikan.
+
+\begin{longtable}{| >{\centering\arraybackslash}m{1.5cm} | >{\centering\arraybackslash}m{5.5cm} | >{\centering\arraybackslash}m{5.5cm} |}
+  \caption{Hasil Perbaikan Iterasi Pertama} \label{tab:hasil-perbaikan-iter1} \\
+  \hline
+  \textbf{No} & \textbf{Sebelum} & \textbf{Setelah} \\
+  \hline
+  \endfirsthead
+  \multicolumn{3}{c}{\tablename\ \thetable\ Hasil Perbaikan Iterasi Pertama (\textit{lanjutan})} \\
+  \hline
+  \textbf{No} & \textbf{Sebelum} & \textbf{Setelah} \\
+  \hline
+  \endhead
+  \hline
+  \endfoot
+  \hline
+  \endlastfoot
+
+  RP1, RP2, RP3 &
+  \includegraphics[width=4cm]{images/rp1sebelum.png} &
+  \includegraphics[width=4cm]{images/rp1setelah.png} \\
+  \hline
+  RP4 &
+  \includegraphics[width=4cm]{images/rp4sebelum.png} &
+  \includegraphics[width=4cm]{images/rp4setelah.png} \\
+  \hline
+  RP5 &
+  \includegraphics[width=4cm]{images/rp5sebelum.png} &
+  \includegraphics[width=4cm]{images/rp5setelah.png} \\
+  \hline
+  RP7 &
+  \includegraphics[width=4cm]{images/rp7sebelum.png} &
+  \includegraphics[width=4cm]{images/rp7setelah.png} \\
+  \hline
+\end{longtable}
+
+\subsection{Evaluasi Iterasi Kedua}
+Bagian ini menunjukkan hasil evaluasi iterasi kedua dari perbaikan rancangan antarmuka sistem perencanaan rute kolaboratif. Evaluasi dilakukan untuk menilai peningkatan performa desain setelah dilakukan perbaikan berdasarkan hasil temuan pada iterasi sebelumnya. Pengukuran akan dilakukan melalui pendekatan serta metode yang sama dengan iterasi sebelumnya.
+ 
+\subsubsection{\textit{Usability Testing Result}}
+Pengukuran Metrik Evaluasi Iterasi Kedua
+ 
+\begin{enumerate}[label=\alph*.]
+\item \textbf{\textit{Task Completion Rate}}
+\begin{table}[H]
+  \centering
+  \caption{Hasil \textit{Testing Task Completion Rate} Iterasi Kedua}
+  \label{tab:tcr-iter2}
+  \begin{tabular}{| l | c |}
+    \hline
+    \textbf{Partisipan} & \textbf{\textit{Task Completion Rate}} \\
+    \hline
+    Partisipan 1 & 100\% \\
+    \hline
+    Partisipan 2 & 100\% \\
+    \hline
+    Partisipan 3 & 100\% \\
+    \hline
+    Partisipan 4 & 100\% \\
+    \hline
+    Partisipan 5 & 100\% \\
+    \hline
+  \end{tabular}
+\end{table}
+ 
+Berdasarkan hasil yang ditampilkan pada Tabel \ref{tab:tcr-iter2}, seluruh partisipan berhasil menyelesaikan keenam \textit{tasks} yang diberikan. 
+ 
+\item \textbf{\textit{Time on Task}}\\
+Pengujian \textit{Time on Task} pada iterasi kedua dilakukan untuk mengukur waktu yang dibutuhkan partisipan dalam menyelesaikan setiap \textit{task} setelah perbaikan sistem. Ringkasan rata-rata waktu penyelesaian setiap \textit{task} ditampilkan pada Tabel \ref{tab:tot-iter2}. 
+ 
+\begin{table}[H]
+  \centering
+  \caption{Ringkasan Hasil \textit{Testing Time on Task} Iterasi Kedua}
+  \label{tab:tot-iter2}
+  \begin{tabular}{| l | c |}
+    \hline
+    \textbf{No \textit{Task}} & \textbf{Rata-rata Waktu Penyelesaian} \\
+    \hline
+    T1 & 10,4 detik \\
+    \hline
+    T2 & 16,8 detik \\
+    \hline
+    T3 & 22,8 detik \\
+    \hline
+    T4 & 16,2 detik \\
+    \hline
+    T5 & 12,4 detik \\
+    \hline
+    T6 & 15,8 detik \\
+    \hline
+    Rata-rata keseluruhan & 15,7 detik \\
+    \hline
+  \end{tabular}
+\end{table}
+ 
+Berdasarkan Tabel \ref{tab:tot-iter2}, rata-rata waktu yang dibutuhkan partisipan untuk menyelesaikan satu \textit{task} pada iterasi kedua adalah 15,7 detik dengan waktu penyelesaian tercepat adalah TI, yaitu 10,4 detik. Sementara waktu penyelesaian terlama terdapat pada T3, yaitu 22,8 detik. Secara keseluruhan, rata-rata waktu yang dibutuhkan seseorang partisipan untuk menyelesaikan seluruh enam \textit{task} adalah 94,4 detik atau sekitar 1 menit 34 detik. Data lengkap mengenai waktu penyelesaian setiap partisipan pada masing-masing \textit{task} disajikan pada bagian lampiran. 
+ 
+\item \textbf{\textit{Number of Errors}}\\
+Pada iterasi kedua, tidak ditemukan kesalahan dalam penyelesaian \textit{task}. Hasil ini menunjukkan bahwa perbaikan pada informasi \textit{location input} dan fungsi tombol \textit{reset} pada fitur \textit{filter} telah berhasil mengurangi ambiguitas dan memperbaiki alur penggunaan sistem. Dengan demikian, seluruh \textit{task} berhasil diselesaikan tanpa kesalahan. Data lengkap mengenai hasil pengujian \textit{Number of Errors} disajikan pada bagian lampiran. 
+ 
+\item \textbf{\textit{Single Ease Question} (SEQ)}\\
+Hasil pengujian SEQ pada iterasi kedua dirangkum dari rata-rata skor yang diberikan oleh seluruh partisipan. Ringkasan rata-rata SEQ iterasi kedua ditampilkan pada Tabel \ref{tab:seq-iter2}
+ 
+\begin{table}[H]
+  \centering
+  \caption{Ringkasan Rata-Rata \textit{Single Ease Question} Iterasi Kedua}
+  \label{tab:seq-iter2}
+  \begin{tabular}{| l | c |}
+    \hline
+    \textbf{No \textit{Task}} & \textbf{Rata-Rata Skor SEQ} \\
+    \hline
+    T1 & 7,00 \\
+    \hline
+    T2 & 7,00 \\
+    \hline
+    T3 & 6,80 \\
+    \hline
+    T4 & 7,00 \\
+    \hline
+    T5 & 7,00 \\
+    \hline
+    T6 & 7,00 \\
+    \hline
+    Keseluruhan & 6,97 \\
+    \hline
+  \end{tabular}
+\end{table}
+ 
+Berdasarkan Tabel \ref{tab:seq-iter2}, diperoleh rata-rata keseluruhan skor SEQ sebesar 6,97 dari skala maksimum 7. T1,T2,T4,T5,dan T6 memperoleh rata-rata skor maksimal sebesar 7,00. Hasil tersebut menunjukkan bahwa seluruh partisipan menilai kelima \textit{task} tersebut sangat mudah untuk diselesaikan. Sementara itu, T3 memperoleh rata-rata 6,80 karena terdapat satu partisipan yang memberikan skor 6. Meskipun demikian, nilai tersebut tetap menunjukkan bahwa T3 dinilai sangat mudah oleh partisipan. Jika dibandingkan dengan iterasi sebelumnya, skor SEQ pada iterasi kedua mengalami peningkatan sebesar 0,44. Hal ini menunjukkan bahwa perbaikan yang dilakukan telah berhasil meningkatkan persepsi kemudahan partisipan. Data lengkap mengenai skor SEQ iterasi kedua disajikan pada bagian lampiran. 
+ 
+\item \textbf{\textit{System Usability Scale} (SUS)}\\
+Hasil pengujian SUS pada iterasi kedua dihitung menggunakan rumus yang sama dengan iterasi sebelumnya. Skor SUS setiap partisipan kemudian dirangkum untuk memperoleh nilai rata-rata tingkat kebergunaan sistem yang ditampilkan pada Tabel \ref{tab:sus-iter2}
+ 
+\begin{table}[H]
+  \centering
+  \caption{Ringkasan Hasil \textit{System Usability Scale} Iterasi Kedua}
+  \label{tab:sus-iter2}
+  \begin{tabular}{| l | c |}
+    \hline
+    \textbf{Partisipan} & \textbf{Skor SUS} \\
+    \hline
+    Partisipan 1 & 100,0 \\
+    \hline
+    Partisipan 2 & 97,5 \\
+    \hline
+    Partisipan 3 & 95,0 \\
+    \hline
+    Partisipan 4 & 97,5 \\
+    \hline
+    Partisipan 5 & 97,5 \\
+    \hline
+    Rata-rata & 97,5 \\
+    \hline
+  \end{tabular}
+\end{table}
+ 
+Berdasarkan Tabel \ref{tab:sus-iter2}, skor rata-rata SUS iterasi kedua mencapai 97,5 dari skala 0-100. Angka tersebut mengindikasikan bahwa seluruh partisipan memberikan penilaian yang sangat tinggi terhadap tingkat kebergunaan sistem pada iterasi kedua. Jika dibandingkan dengan iterasi pertama, skor SUS pada iterasi kedua mengalami peningkatan sebesar 9 poin. Data lengkap terkait penilaian SUS setiap partisipan disajikan pada bagian lampiran. 
+ 
+\item \textbf{\textit{User Satisfaction Score} (USS)}\\
+Hasil pengujian USS pada iterasi kedua dirangkum berdasarkan rata-rata skor yang diberikan oleh lima partisipan pada setiap butuh pertanyaan dan ditampilkan pada Tabel \ref{tab:uss-iter2}. 
+ 
+\begin{table}[H]
+  \centering
+  \caption{Ringkasan Hasil \textit{User Satisfaction Score} Iterasi Kedua}
+  \label{tab:uss-iter2}
+  \begin{tabular}{| l | c |}
+    \hline
+    \textbf{Butir Pertanyaan} & \textbf{Rata-Rata Skor} \\
+    \hline
+    SQ1 & 5,00 \\
+    \hline
+    SQ2 & 5,00 \\
+    \hline
+    SQ3 & 5,00 \\
+    \hline
+    SQ4 & 4,80 \\
+    \hline
+    SQ5 & 5,00 \\
+    \hline
+    SQ6 & 4,60 \\
+    \hline
+    SQ7 & 5,00 \\
+    \hline
+    Rata-rata keseluruhan & 4,91 \\
+    \hline
+  \end{tabular}
+\end{table}
+ 
+Berdasarkan Tabel \ref{tab:uss-iter2}, diperoleh rata-rata keseluruhan USS sebesar 4,91 dari skala maksimum 5. SQ1,SQ2,SQ3,SQ5, dan SQ7 memperoleh rata-rata tertinggi sebesar 5,00. Hasil tersebut menunjukkan bahwa seluruh partisipan merasa sangat puas terhadap pengalaman penggunaan fitur, menilai fitur telah sesuai dengan harapan, mudah digunakan untuk melakukan aktivitas utama, membantu memenuhi kebutuhan, serta memiliki kemungkinan yang sangat tinggi untuk menggunakan aplikasi kembali. 
+ 
+SQ4 memperoleh rata-rata sebesar 4,80 yang menunjukkan bahwa alur penggunaan fitur dinilai sangat jelas oleh partisipan tetapi masih ada ruang untuk perbaikan, dan begitu juga dengan SQ6 yang memperoleh skor 4,60. Jika dibandingkan dengan iterasi pertama, hasil USS pada iterasi kedua mengalami peningkatan sebesar 0,25 poin. Peningkatan tersebut menunjukkan bahwa perbaikan sistem pada iterasi kedua mampu meningkatkan kepuasan partisipan secara keseluruhan. Data lengkap terkait penilaian USS setiap partisipan disajikan pada bagian lampiran. 
+ 
+\item \textbf{Efektivitas dan Efisiensi}\\
+Efektivitas dihitung menggunakan rumus yang sama seperti iterasi pertama. Pada iterasi kedua, pengujian tetap melibatkan lima partisipan dengan \textit{total task} sebanyak enam \textit{tasks} sehingga \textit{total tasks} yang dikerjakan berjumlah 30 \textit{tasks}. Hasil pengujian iterasi kedua juga menunjukkan bahwa seluruh \textit{task} berhasil diselesaikan tanpa kegagalan sehingga perhitungan efektivitas masih berada pada angka 100\%. Hal serupa juga terjadi pada perhitungan efisiensi yang masih berada pada angka 100\%. Tetapi yang membedakan iterasi kedua dengan yang pertama adalah dari segi waktu atau \textit{Time on Task} yang dibutuhkan oleh partisipan. Pada iterasi kedua, terdapat penurunan total waktu penyelesaian dari 714 detik pada iterasi pertama menjadi 472 detik pada iterasi kedua, atau dengan rata-rata yang menurun dari 23,8 detik menjadi sekitar 15,7 detik per \textit{task}, yaitu sekitar 34\% lebih cepat. Hal ini menunjukkan bahwa \textit{delay} yang sebelumnya dialami sebagian peserta terbukti mengalami pengurangan sehingga proses penyelesaian dapat dinyatakan lebih efisien. Selain itu, tidak ditemukan lagi \textit{error} pada iterasi kedua. Hal ini membuktikan bahwa perbaikan yang dilakukan berhasil menghilangkan kebingungan pengguna pada interaksi tertentu sehingga proses penyelesaian menjadi lebih lancar. 
+\end{enumerate}
+ 
+\subsubsection{Rencana Perbaikan}
+\begin{enumerate}[label=\alph*.]
+\item \textbf{Ringkasan Hasil Temuan}\\
+Berdasarkan hasil evaluasi iterasi kedua, ditemukan sejumlah permasalahan yang perlu diperbaiki pada rancangan. Berikut merupakan ringkasan temuan yang diperoleh beserta \textit{task} yang terkait.
+
+\begin{table}[H]
+  \centering
+  \caption{Ringkasan Hasil Temuan Iterasi Kedua}
+  \label{tab:ringkasan-temuan-iter2}
+  \begin{tabularx}{\textwidth}{| c | c | X |}
+    \hline
+    \textbf{No Temuan} & \textbf{No Task} & \textbf{Ringkasan} \\
+    \hline
+    TP2-1 & T2 & Pengguna merasa penanda tempat pada rekomendasi titik temu membingungkan karena tidak memiliki keterangan dan warna yang digunakan cukup ambigu. \\
+    \hline
+    TP2-2 & T5 & Pengguna menilai ikon \textit{confetti} pada modal \textit{All Votes Completed} kurang konsisten dengan Google Maps yang cenderung sederhana. \\
+    \hline
+    TP2-3 & T5 & Pengguna merasa konfirmasi \textit{successfully saved} dalam bentuk \textit{pop-up modal} terlalu mengganggu karena menutupi layar dan menghentikan alur. \\
+    \hline
+    TP2-4 & T4 & Pengguna merasa jumlah \textit{place recommendation} terlalu banyak sehingga membebani pertimbangan, serta belum terdapat petunjuk yang jelas terkait aksi yang dilakukan. \\
+    \hline
+  \end{tabularx}
+\end{table}
+ 
+\item \textbf{Rencana Perbaikan}\\
+Berdasarkan temuan yang telah diringkas sebelumnya, disusun rencana perbaikan sebagai acuan penyempurnaan rancangan pada iterasi berikutnya. Berikut merupakan rincian rencana perbaikan beserta temuan yang menjadi dasarnya.
+
+\begin{table}[H]
+  \centering
+  \caption{Rencana Perbaikan Iterasi Kedua}
+  \label{tab:rencana-perbaikan-iter2}
+  \begin{tabularx}{\textwidth}{| c | c | X |}
+    \hline
+    \textbf{No Perbaikan} & \textbf{No Temuan} & \textbf{Perbaikan} \\
+    \hline
+    RP2-1 & TP2-1 & Mengubah warna atau menambah keterangan warna pada rekomendasi titik temu dan menambah \textit{member profile} di bagian atas layar. \\
+    \hline
+    RP2-2 & TP2-2 & Mengganti ikon \textit{confetti} pada modal \textit{All Votes Completed} menjadi ikon centang agar lebih konsisten dengan gaya visual aplikasi. \\
+    \hline
+    RP2-3 & TP2-3 & Mengubah tampilan konfirmasi \textit{successfully saved} dari \textit{pop-up modal} menjadi notifikasi sederhana. \\
+    \hline
+    RP2-4 & TP2-4 & Membatasi jumlah \textit{place recommendation} menjadi tiga tempat serta menambahkan kalimat petunjuk. \\
+    \hline
+  \end{tabularx}
+\end{table}
+\end{enumerate}
+
+\subsubsection{Hasil Perbaikan}
+Bagian ini menjelaskan hasil perbaikan berdasarkan temuan dari evaluasi iterasi kedua. Berbeda dengan hasil evaluasi iterasi pertama, perbaikan pada iterasi kedua berfokus pada penyempurnaan detail antarmuka seperti pewarnaan dan kelengkapan informasi tanpa mengganggu atau mengubah alur penggunaan fitur. Penjabaran halaman sebelum dan setelah perbaikan dipaparkan melalui Tabel \ref{tab:hasil-perbaikan-iter2} sebagai berikut.
+
+\begin{longtable}{| >{\centering\arraybackslash}m{1.5cm} | >{\centering\arraybackslash}m{5.5cm} | >{\centering\arraybackslash}m{5.5cm} |}
+  \caption{Hasil Perbaikan Iterasi Kedua} \label{tab:hasil-perbaikan-iter2} \\
+  \hline
+  \textbf{No} & \textbf{Sebelum} & \textbf{Setelah} \\
+  \hline
+  \endfirsthead
+  \multicolumn{3}{c}{\tablename\ \thetable\ Hasil Perbaikan Iterasi Kedua (\textit{lanjutan})} \\
+  \hline
+  \textbf{No} & \textbf{Sebelum} & \textbf{Setelah} \\
+  \hline
+  \endhead
+  \hline
+  \endfoot
+  \hline
+  \endlastfoot
+
+  RP2-1 &
+  \includegraphics[width=5cm]{images/rp21sebelum.png} &
+  \includegraphics[width=5cm]{images/rp21setelah.png} \\
+  \hline
+  RP2-2 &
+  \includegraphics[width=4cm]{images/rp22sebelum.png} &
+  \includegraphics[width=4cm]{images/rp22setelah.png} \\
+  \hline
+  RP2-3 &
+  \includegraphics[width=4cm]{images/rp23sebelum.png} &
+  \includegraphics[width=4cm]{images/rp23setelah.png} \\
+  \hline
+  RP2-4 &
+  \includegraphics[width=6cm]{images/rp24sebelum.png} &
+  \includegraphics[width=6cm]{images/rp24setelah.png} \\
+  \hline
+\end{longtable}
+
+\section{Perbandingan Evaluasi Iterasi Pertama dan Kedua}
+Bagian ini membandingkan hasil pengukuran seluruh aspek evaluasi antara iterasi pertama dan iterasi kedua untuk melihat dampak dari perbaikan yang telah dilakukan. Perbandingan dilakukan pada enam aspek utama yaitu \textit{Task Completion Rate, Time on Task, Number of Errors, Single Ease Question, System Usability Scale} dan \textit{User Satisfaction Score}.
+ 
+\subsection{Perbandingan \textit{Task Completion Rate} Iterasi Pertama dan Kedua}
+\textit{Task Completion Rate} pada iterasi pertama dan kedua sama-sama mencapai 100\%. Seluruh partisipan berhasil menyelesaikan keenam \textit{task} yang diberikan pada kedua iterasi. Hal ini mengindikasikan bahwa rancangan sistem iterasi pertama dan kedua telah mampu memfasilitasi pengguna untuk menyelesaikan seluruh \textit{task} hingga tuntas. 
+ 
+\subsection{Perbandingan \textit{Time on Task} Iterasi Pertama dan Kedua}
+Berdasarkan Gambar \ref{fig:banding-tot}, terjadi penurunan waktu penyelesaian pada seluruh \textit{task} pada iterasi kedua. Rata-rata \textit{Time on Task} menurun dari 23,8 detik menjadi 15,7 detik pada iterasi kedua, atau sekitar 34\% lebih cepat. Penurunan paling signifikan terjadi pada T2 yang sebelumnya membutuhkan 37,6 detik menjadi 16,8 detik. Hal ini menunjukkan bahwa perbaikan yang dilakukan dengan menambahkan penjelasan pada setiap layar dan mengganti \textit{action button} terbukti berhasil mengurangi \textit{delay} dan hambatan yang sebelumnya dialami partisipan sehingga proses menyelesaikan \textit{task} menjadi lebih efisien. 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{images/timeontask.png}
+    \caption{Perbandingan \textit{Time on Task}}
+    \label{fig:banding-tot}
+\end{figure}
+ 
+\subsection{Perbandingan \textit{Number of Errors} Iterasi Pertama dan Kedua}
+Jumlah kesalahan pada iterasi kedua menurun dari tiga kesalahan pada iterasi pertama menjadi tidak ada kesalahan sama sekali pada iterasi kedua. Kesalahan pada iterasi pertama sebelumnya terjadi pada T2 dan T4 yang berkaitan dengan ambiguitas informasi dan tombol \textit{reset} yang bermasalah. Hilangnya kesalahan pada iterasi kedua membuktikan bahwa perbaikan yang dilakukan berhasil menghilangkan kebingungan pengguna pada interaksi tertentu. 
+ 
+\subsection{Perbandingan Skor \textit{Single Ease Question} (SEQ) Iterasi Pertama dan Kedua}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{images/seq.png}
+    \caption{Perbandingan Skor SEQ}
+    \label{fig:banding-seq}
+\end{figure}
+ Berdasarkan Gambar \ref{fig:banding-seq}, rata-rata keseluruhan SEQ mengalami peningkatan sebesar 0,44 poin dari 6,53 pada iterasi pertama menjadi 6,97 pada iterasi kedua. Peningkatan paling signifikan terlihat pada T2 yang sebelumnya hanya memperoleh skor 5,4 pada iterasi pertama menjadi 7,0 pada iterasi kedua. T2 sebelumnya menimbulkan \textit{error} dan kebingungan pada partisipan 3 saat melakukan \textit{location input}, tetapi setelah perbaikan, tugas tersebut berhasil mencapai skor maksimal. Selain T2, peningkatan juga terjadi pada T1 dari 6,6 menjadi 7,0 dan T4 dari 6,4 menjadi 7,0. Terdapat 1 \textit{task} yang tidak mencapai skor maksimal yaitu T3, karena terdapat partisipan yang merasa keterangan pewarnaan pada halaman rekomendasi masih cukup ambigu. Temuan tersebut dijadikan acuan perbaikan pada iterasi kedua. Secara keseluruhan, peningkatan skor SEQ pada seluruh \textit{task} menunjukkan bahwa perbaikan yang dilakukan berhasil meningkatkan persepsi kemudahan partisipan dalam menyelesaikan setiap \textit{task}. 
+ 
+\subsection{Perbandingan Skor \textit{System Usability Scale} (SUS) Iterasi Pertama dan Kedua}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{images/sus.png}
+    \caption{Perbandingan Skor SUS}
+    \label{fig:banding-sus}
+\end{figure}
+ Berdasarkan Gambar \ref{fig:banding-sus}, rata-rata skor SUS mengalami peningkatan sebesar 9 poin dari 88,5 pada iterasi pertama menjadi 97,5 pada iterasi kedua. Peningkatan terjadi pada empat dari lima partisipan, sementara partisipan pertama tetap konsisten memberikan skor maksimal 100,0 pada kedua iterasi. Peningkatan paling signifikan terlihat pada partisipan ketiga yang sebelumnya memberi skor terendah sebesar 75,0 pada iterasi pertama menjadi 95,0 pada iterasi kedua diikuti dengan peningkatan dari tiga partisipan lainnya. Pada iterasi pertama, rata-rata skor SUS partisipan sudah berada di atas pembanding umum SUS sebesar 68 yang menunjukkan bahwa sistem dapat diterima dengan baik oleh pengguna. Namun setelah melaksanakan rencana perbaikan yang didasari oleh temuan dan masukan pada iterasi sebelumnya, seluruh partisipan memberikan skor di atas 90 dengan skor terendah 95,0 sehingga seluruhnya berada pada kategori \textit{Excellent}. Hal ini menunjukkan bahwa perbaikan yang dilakukan berhasil membuat persepsi partisipan terhadap tingkat kebergunaan sistem menjadi semakin tinggi dan konsisten di seluruh partisipan. 
+ 
+\subsection{Perbandingan skor \textit{User Satisfaction Score} Iterasi Pertama dan Kedua}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{images/uss.png}
+    \caption{Perbandingan Skor USS}
+    \label{fig:banding-uss}
+\end{figure}
+ Berdasarkan Gambar \ref{fig:banding-uss}, rata-rata keseluruhan skor USS mengalami peningkatan sebesar 0,25 poin dari 4,66 pada iterasi pertama menjadi 4,91 pada iterasi kedua. Peningkatan terjadi pada empat butir pertanyaan yaitu SQ3, SQ4, SQ5, dan SQ6, sementara SQ1, SQ2, dan SQ7 tetap konsisten memperoleh skor maksimal 5,00 pada kedua iterasi. Nilai maksimal pada SQ1,SQ2, dan SQ7 menunjukkan bahwa partisipan merasa sangat puas terhadap pengalaman pengguna secara keseluruhan, menilai fitur telah sesuai dengan harapan, dan memiliki kemungkinan yang sangat tinggi untuk kembali menggunakan fitur ini. Peningkatan paling signifikan terlihat pada SQ6 yang berkaitan dengan kenyamanan tampilan dan interaksi, yaitu 4,00 pada iterasi pertama menjadi 4,60 pada iterasi kedua. Selain itu, SQ4 yang berkaitan dengan kejelasan alur juga mengalami peningkatan dari 4,40 menjadi 4,80. Meskipun demikian, skor yang diberikan belum mencapai skor maksimal. Hal ini disebabkan karena partisipan menilai bahwa terdapat elemen visual yang kurang diperlukan dan kurang sesuai dengan lingkungan Google Maps seperti ikon \textit{confetti} yang terkesan terlalu mencolok serta konfirmasi \textit{successfully saved} yang ditampilkan dalam bentuk \textit{pop-up}. Temuan yang didapatkan pada iterasi ini digunakan untuk perbaikan desain iterasi berikutnya. Nilai rata-rata pada USS mencerminkan bahwa perbaikan sistem yang dilakukan sebelumnya terbukti meningkatkan kepuasan partisipan secara keseluruhan, tetapi masih terdapat celah untuk perbaikan. 
+ 
+\subsection{Perbandingan Efektivitas dan Efisiensi}
+Peningkatan efektivitas dan efisiensi pada iterasi kedua ditinjau dari dua aspek utama, yaitu waktu penyelesaian tugas atau \textit{Time on Task} dan jumlah kesalahan atau \textit{Number of Errors} yang dilakukan partisipan. Kedua aspek ini mencerminkan seberapa cepat dan lancar pengguna dalam menyelesaikan setiap \textit{task} tanpa hambatan. Dari sisi efektivitas, iterasi pertama dan kedua sama-sama mencapai 100\%. Seluruh partisipan berhasil menyelesaikan keenam tugas tanpa ada yang gagal. Namun, perbedaan timbul dari segi \textit{Number of Errors}. Pada iterasi pertama, tercatat sebanyak tiga kesalahan selama proses pengujian, sedangkan pada iterasi kedua tidak ditemukan adanya kesalahan. Hal ini mengindikasikan bahwa perbaikan yang dilakukan berhasil menghilangkan kebingungan pengguna pada interaksi tertentu, terutama pada bagian yang sempat menimbulkan ambiguitas. Sementara itu, dari sisi efisiensi, peningkatan paling terlihat pada waktu yang dibutuhkan untuk menyelesaikan tugas. Jika dihitung dari rata-rata, waktu penyelesaian per tugas mengalami penurunan sekitar 34\% dari 23,8 detik menjadi 15,7 detik. Secara keseluruhan, efektivitas dan efisiensi sama-sama mencapai 100\% pada kedua iterasi, namun peningkatan kualitas interaksi tetap dapat dibuktikan melalui berkurangnya waktu penyelesaian dan hilangnya kesalahan pada iterasi kedua. 
+ 
+\section{Evaluasi Ketercapaian \textit{Usability Goals} dan UX Goals}
+Bagian ini membahas ketercapaian tujuan perancangan yang telah ditetapkan sebelumnya. Ketercapaian masing-masing tujuan atau \textit{goals} diukur melalui metrik-metrik yang telah dipetakan sebelumnya. Saat ini, fitur perencanaan rute kolaboratif dengan rekomendasi titik temu ini belum tersedia pada aplikasi Google Maps, sehingga tidak terdapat fitur pembanding yang setara untuk dijadikan acuan langsung. Oleh karena itu, pengukuran efisiensi tidak dilakukan dengan membandingkan sistem baru terhadap fitur yang sudah ada, melainkan dengan menghitung rentang total waktu yang dibutuhkan pengguna dalam menyelesaikan keseluruhan proses. Pada tahap validasi awal pengujian, dilakukan pengukuran \textit{baseline} untuk mengetahui rata-rata waktu yang dibutuhkan pengguna dalam menentukan titik pertemuan menggunakan metode yang ada saat ini, yaitu kombinasi Google Maps dan aplikasi pesan. Pengukuran ini diperoleh melalui hasil survei dan wawancara lebih lanjut terhadap partisipan, yang menunjukkan bahwa proses penentuan titik pertemuan saat ini membutuhkan waktu lebih dari 20 menit. Bagian yang paling menghabiskan waktu dan memiliki beban tinggi menurut partisipan adalah mencari titik paling adil secara jarak dan waktu serta menyaring pilihan tempat yang banyak. Setelah sistem diterapkan, pada iterasi kedua, total waktu yang dibutuhkan partisipan untuk menyelesaikan keenam tugas secara keseluruhan adalah sekitar 1 menit 34 detik per orang. Jika dibandingkan dengan waktu yang dibutuhkan tanpa bantuan sistem, dapat terlihat bahwa sistem yang dirancang mampu memangkas waktu dan meningkatkan efisiensi dalam proses penentuan titik pertemuan. 
+ 
+Ketercapaian \textit{Usability Goals} dievaluasi melalui dua \textit{goals} utama, yaitu \textit{Effective to Use} dan \textit{Efficient to Use}. \textit{Effective to Use} diukur melalui \textit{Task Completion Rate, Time on Task, SEQ, SUS} dan \textit{Number of Errors}. Pada iterasi kedua, seluruh partisipan berhasil menyelesaikan keenam tugas dengan \textit{Task Completion Rate} 100\%, mencapai skor SEQ 6,97 dari 7, skor SUS 97,5 dari 100, dan 0 \textit{error}. Berdasarkan hasil tersebut, \textit{goals Effective to Use} dapat dinyatakan tercapai. Sementara itu, \textit{Efficient to Use} diukur melalui \textit{Task Completion Rate} dan \textit{Time on Task}. Seluruh tugas berhasil diselesaikan dengan waktu yang jauh lebih singkat dibandingkan kondisi saat ini atau \textit{As-Is Condition}. Peningkatan efisiensi tersebut dapat dihitung dari perbandingan waktu antara kondisi awal dan sistem yang dirancang. Pada kondisi awal pengguna membutuhkan waktu lebih dari 20 menit atau setara dengan 1200 detik untuk menyelesaikan keseluruhan proses secara manual, sementara dengan sistem yang dirancang, pengguna hanya memerlukan waktu sekitar 94,4 detik. Perhitungan pengurangan atau penghematan waktu ditunjukkan sebagai berikut. 
+ 
+\begin{equation}
+    \textit{Penghematan Waktu} = \frac{1200 - 94{,}4}{1200} \times 100\% \approx 92\%
+\end{equation}
+ 
+Berdasarkan perhitungan tersebut, didapatkan bahwa sistem yang dirancang mampu mengurangi waktu yang dibutuhkan pengguna sebanyak 92\% atau sekitar dua belas kali lebih cepat dibandingkan kondisi awal. Berdasarkan hasil tersebut, \textit{goal Efficient to Use} dapat dinyatakan tercapai. 
+ 
+Ketercapaian \textit{User Experience Goals} dievaluasi melalui \textit{goal Helpful} yang diukur melalui \textit{User Satisfaction Score} (USS). Pada pengujian ini, seluruh partisipan menjawab tujuh butir pertanyaan USS dengan SQ5 yang secara langsung merepresentasikan tujuan ini karena menanyakan seberapa besar fitur ini membantu pengguna menyelesaikan kebutuhannya. Pada iterasi kedua, SQ5 memperoleh skor maksimal yaitu 5,00 yang menunjukkan bahwa seluruh partisipan merasa sistem benar-benar membantu memenuhi kebutuhan mereka dalam menentukan titik pertemuan. Selain itu terdapat SQ7 yang menanyakan kemungkinan pengguna menggunakan fitur kembali di masa yang akan datang dan pertanyaan tersebut juga memperoleh skor 5,00. Hal ini menunjukkan bahwa partisipan secara langsung merasakan manfaat nyata dari fitur yang dirancang sehingga tingkat kesediaan untuk menggunakan fitur di masa depan menjadi tinggi. Dengan rata-rata keseluruhan skor USS sebesar 4,91 dari skor maksimal 5,00 dan skor maksimal pada butir yang merepresentasikan aspek manfaat, tujuan atau \textit{goal Helpful} dapat dinyatakan tercapai. 
+
+\section{Analisis Kelayakan Implementasi}
+Bagian ini bertujuan untuk mengevaluasi kemampuan rancangan fitur perencanaan rute kolaboratif dengan rekomendasi titik temu untuk diwujudkan secara teknis menggunakan teknologi yang tersedia saat ini. Berdasarkan hasil perancangan fitur, sebagian besar komponen utama yang dibutuhkan bukan merupakan teknologi yang seutuhnya baru, tetapi justru pengembangan dan integrasi dari beberapa kemampuan yang telah tersedia pada sistem navigasi digital saat ini. Fitur dirancang dengan memanfaatkan konsep yang sudah umum seperti informasi lokasi, pencarian tempat, perhitungan jarak, estimasi waktu perjalanan, dan sistem rekomendasi berdasarkan kriteria tertentu. Oleh karena itu, implementasi fitur ini tidak memerlukan penciptaan teknologi navigasi yang baru, tetapi justru menggabungkan beberapa fungsionalitas yang sebelumnya berdiri secara terpisah menjadi sebuah pengalaman pengguna yang lebih terintegrasi untuk mendukung proses penentuan titik temu secara kolaboratif. Berdasarkan kebutuhan fungsional tersebut, implementasi fitur membutuhkan dukungan dari sejumlah komponen teknologi yang berperan dalam pengelolaan data lokasi, penyajian informasi geografis, pengolahan data pengguna, dan pembangunan antarmuka interaksi. Komponen teknologi tersebut merupakan teknologi yang sudah umum dan dapat dimanfaatkan secara langsung dalam merealisasikan fitur yang diusulkan. Rincian komponen sistem, teknologi pendukung, serta perannya dalam implementasi fitur ditunjukkan pada Tabel \ref{tab:komponen-teknologi}.
+ 
+\begin{table}[H]
+  \centering
+  \caption{Komponen Teknologi Pendukung Implementasi Fitur}
+  \label{tab:komponen-teknologi}
+  \begin{tabularx}{\textwidth}{| c | >{\raggedright\arraybackslash}p{3cm} | >{\raggedright\arraybackslash}p{3.3cm} | X |}
+    \hline
+    \textbf{No} & \textbf{Komponen Sistem} & \textbf{Teknologi Pendukung} & \textbf{Keterangan} \\
+    \hline
+    1 & Antarmuka aplikasi & React Native, Flutter, Swift & Membangun tampilan dan interaksi pengguna \\
+    \hline
+    2 & Layanan lokasi & GPS, Location Service API & Mengambil koordinat pengguna secara \textit{real-time} \\
+    \hline
+    3 & Peta digital & Google Maps, Platform API & Menampilkan peta, marker, dan informasi geografis \\
+    \hline
+    4 & Pencarian tempat & Places API & Menyediakan daftar lokasi yang relevan sesuai kebutuhan pengguna \\
+    \hline
+    5 & Pengolahan jarak & Algoritma geospasial & Menghitung jarak antar lokasi \\
+    \hline
+    6 & Rekomendasi titik temu & Ranking algorithm, weighted scoring & Menentukan kandidat lokasi terbaik \\
+    \hline
+    7 & Penyimpanan data & Firebase, PostgreSQL, MongoDB & Menyimpan data pengguna \\
+    \hline
+  \end{tabularx}
+\end{table}
+ 
+Berdasarkan Tabel \ref{tab:komponen-teknologi}, komponen teknologi yang dibutuhkan untuk mengimplementasikan fitur perencanaan rute kolaboratif dengan rekomendasi titik temu telah tersedia dan secara umum digunakan pada pengembangan aplikasi berbasis lokasi. Oleh karena itu, implementasi fitur akan terbantu dengan infrastruktur dan layanan yang telah tersedia tanpa memerlukan pengembangan teknologi dasar dari awal. Selain ditinjau dari aspek teknologi, kelayakan implementasi juga didukung oleh hasil evaluasi pengguna. Hasil pengujian dan validasi menunjukkan bahwa kebutuhan pengguna sebagai dasar perancangan telah tervalidasi dan solusi yang dikembangkan memiliki potensi untuk diterapkan pada sistem navigasi digital Google Maps. Dengan mempertimbangkan ketersediaan teknologi pendukung, kesesuaian kebutuhan fungsional, serta hasil validasi kebutuhan pada pengguna, maka rancangan fitur perencanaan rute kolaboratif dengan rekomendasi titik temu dinilai layak untuk diimplementasikan secara teknis.

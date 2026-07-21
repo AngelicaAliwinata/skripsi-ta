@@ -1,0 +1,112 @@
+% ==========================================
+% BAB V IMPLEMENTASI
+% ==========================================
+\cleardoublepage
+\chapter{IMPLEMENTASI}
+\label{chap:implementasi}
+\section{\textit{High-Fidelity Design}}
+Bagian ini menjelaskan perwujudan rancangan yang telah divalidasi pada tahap \textit{low-fidelity} ke dalam bentuk \textit{high-fidelity design} sebagai representasi antarmuka yang memiliki tingkat kedetailan lebih tinggi dan menyerupai produk akhir dari segi kelengkapan informasi, elemen visual, tata letak, dan interaksi. Bagian ini mencakup penjabaran elemen visual yang menjadi dasar perancangan antarmuka, penerapan prinsip \textit{usability heuristics} pada setiap layar, dan hasil implementasi akhir yang dikelompokkan berdasarkan alur penggunaan fitur. 
+ 
+\section{Elemen Visual}
+Elemen visual adalah dasar penyusunan antarmuka \textit{high-fidelity} agar tampilan tetap konsisten dan selaras dengan identitas visual Google Maps. Elemen visual yang digunakan mencakup warna, ikon, dan tipografi yang digunakan secara konsisten pada seluruh layar. 
+ 
+\subsection{Warna}
+\textit{Color palette} atau palet warna disusun mengikuti identitas visual yang dimiliki Google Maps dengan warna primer biru sebagai warna utama. Palet warna yang digunakan ditampilkan pada Gambar \ref{fig:color-palette} berikut. 
+Warna primer yaitu warna biru digunakan untuk elemen aksi utama seperti tombol dan ikon utama, sementara warna hitam, putih, dan abu digunakan sebagai warna netral untuk teks, latar, dan garis pembatas. Warna semantik yaitu hijau digunakan untuk mengindikasikan keberhasilan atau ketersediaan, merah untuk \textit{danger} atau \textit{full}, dan kuning untuk \textit{warning} atau status tertentu seperti ketersediaan tempat. 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/colorpalette.png}
+    \caption{\textit{Color Palette}}
+    \label{fig:color-palette}
+\end{figure}
+ 
+\subsection{Ikon}
+Ikon berfungsi sebagai penanda visual yang membantu pengguna mengenali fungsi tertentu secara cepat tanpa membaca teks. Penggunaan ikon pada perancangan ini mengadosi gaya \textit{outline} yang selaras dengan ikon pada Google Maps agar tetap konsisten dengan lingkungan aplikasi yang lebih familiar bagi pengguna. Daftar ikon yang digunakan beserta fungsinya ditampilkan pada Gambar \ref{fig:ikon} berikut. 
+ 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.4\textwidth]{images/ikon.png}
+    \caption{Ikon}
+    \label{fig:ikon}
+\end{figure}
+ 
+\subsection{Tipografi}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{images/tipografi.png}
+    \caption{Tipografi}
+    \label{fig:tipografi}
+\end{figure}
+Tipografi menentukan keterbacaan dan kejelasan tingkatan informasi pada antarmuka. Perancangan ini menggunakan jenis huruf Roboto sebagai \textit{font} utama dengan mengikuti tipografi yang digunakan pada Google Maps sehingga tetap konsisten dengan lingkungan aplikasi yang familiar bagi pengguna.
+ 
+\section{Hasil Implementasi}
+Bagian ini memaparkan hasil implementasi antarmuka \textit{high-fidelity} yang dikelompokkan berdasarkan alur penggunaan fitur. Setiap bagian menampilkan tampilan layar beserta penjelasan terkait tujuan dan fungsinya bagi pengguna. 
+\subsection{Pembentukan \textit{Group}}
+Fitur pembentukan \textit{group} membantu pengguna dalam membuat kelompok perjalanan yang terdiri dari 3 hingga 7 anggota. Alur dimulai dari halaman utama peta melalui \textit{``Plan a Meetup''}, kemudian pengguna diarahkan menuju layar \textit{Create Group}. Pada layar ini, pengguna dapat mengundang anggota lain melalui kode undangan atau menyalin tautan dengan sekali ketuk. Daftar anggota akan ditampilkan pada bagian \textit{Members} lengkap dengan status masing-masing yaitu \textit{Joined} bagi yang sudah berhasil bergabung, \textit{Waiting} bagi yang sudah membuka tautan tetapi tidak langsung bergabung, dan penanda \textit{Admin} untuk pembuat \textit{group}. Setelah anggota bergabung, tombol \textit{Set starting point} akan mengarahkan pengguna ke tahap penentuan titik awal untuk perhitungan titik temu. 
+ 
+Pada fitur ini, prinsip yang diutamakan adalah \textit{Visibility of System Status} dan \textit{User Control and Freedom}. Hal ini dicerminkan dari keterangan yang jelas terkait status keikutsertaan setiap anggota dan tautan undangan yang dapat disalin dengan dua metode sesuai preferensi pengguna. 
+ 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/lgroup.png}
+    \caption{Layar Pembentukan \textit{Group}}
+    \label{fig:layar-group}
+\end{figure}
+\pagebreak
+\subsection{Penentuan Titik Temu}
+Fitur penentuan titik temu membantu pengguna dalam menghitung titik pertemuan yang adil bagi seluruh anggota berdasarkan lokasi awal masing-masing. Pengguna terlebih dahulu menetapkan titik awal melalui pencarian lokasi, penggunaan \textit{Your Current Location}, maupun \textit{Choose on Map}, kemudian menekan \textit{Confirm Starting Point}. Setelah seluruh anggota menetapkan titik awalnya, sistem menampilkan layar \textit{Best Meeting Point} yang menunjukkan lokasi titik temu optimal pada peta. Layar ini juga menampilkan \textit{Fair Balance} yang mengindikasikan \textit{fairness} atau keadilan dari setiap anggota, rata-rata waktu tempuh, dan rata-rata jarak sehingga anggota dapat menilai kelayakan titik temu tersebut. Berikutnya, tersedia tombol \textit{See Nearby Places} yang mengarahkan pengguna untuk menjelajahi tempat-tempat di sekitar titik temu. 
+ 
+Pada fitur ini, prinsip yang diutamakan adalah \textit{Flexibility and Efficiency of Use} dan \textit{Match Between System and Real World}. Hal ini dicerminkan dari kebebasan yang diberikan pada pengguna dalam metode menentukan titik awal dan hasil titik temu yang disajikan pada peta beserta \textit{fairness indicator} yang mudah dipahami sesuai dengan kondisi nyata. 
+ 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/ltitiktemu.png}
+    \caption{Layar Penentuan Titik Temu}
+    \label{fig:layar-titik-temu}
+\end{figure}
+\pagebreak
+\subsection{Ketersediaan dan Kesesuaian Preferensi Tempat}
+Fitur ini membantu pengguna dalam menemukan pilihan rekomendasi di sekitar titik temu beserta informasi yang membantu pengguna menilai ketersediaan dan kesesuaiannya. Pada layar \textit{Place Recommendation}, setiap tempat ditampilkan dalam bentuk kartu yang memuat foto, nama, \textit{rating}, jumlah ulasan, kategori, status buka/tutup, serta estimasi waktu tempuh. Pengguna juga dapat mengakses detail informasi yang lebih lengkap seperti foto, \textit{tab} navigasi yang mencakup \textit{(Overview, Menu, Reviews, Photos, Updates)}. Pengguna juga dapat mengakses informasi ketersediaan tempat melalui opsi \textit{Check Availability}. Informasi ini bertujuan untuk memudahkan pengambilan keputusan yang lebih sesuai dengan kebutuhan setiap anggota perjalanan. 
+ 
+Pada fitur ini, prinsip yang diutamakan adalah \textit{Match Between System and Real World} dan \textit{Recognition Rather Than Recall} karena informasi \textit{real-time} dari tempat disajikan menyerupai tampilan Google Maps yang familiar sehingga pengguna dapat mengenali detail dengan mudah tanpa beban ingat yang berlebih. 
+ 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/lketersediaan.png}
+    \caption{Layar Ketersediaan dan Kesesuaian Preferensi Tempat}
+    \label{fig:layar-ketersediaan}
+\end{figure}
+\pagebreak
+\subsection{Menyaring dan Memilih Tempat}
+Fitur \textit{Filter} atau penyaringan membantu pengguna mengurutkan pilihan tempat sesuai kriteria yang diinginkan sebelum melakukan pemungutan suara. Fitur ini diharapkan dapat menyaring tempat berdasarkan kategori \textit{(Cafe, Restaurant, Mall, Others)}, rentang \textit{budget} bagi setiap anggota, fasilitas yang dibutuhkan, serta \textit{rating minimum}. Setelah melakukan penyaringan, pengguna dapat melanjutkan ke tahap pemungutan suara atau \textit{voting} melalui tombol \textit{Vote} yang tersedia. Halaman \textit{voting} juga dilengkapi dengan penghitung waktu \textit{``Voting ends in''} dan indikator jumlah anggota yang telah memberikan suara untuk mendorong partisipasi dalam batas waktu yang telah ditentukan.
+ 
+Pada fitur ini, prinsip yang diutamakan adalah \textit{User Control and Freedom} serta \textit{Aesthetic and Minimalist Design}. Hal ini dicerminkan melalui kendali penuh yang ditawarkan pada pengguna untuk mengatur preferensi tempat dan informasi yang ditampilkan secara ringkas agar tidak membebani pengguna.
+ 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/lfilter.png}
+    \caption{Layar Menyaring dan Memilih Tempat}
+    \label{fig:layar-filter}
+\end{figure}
+\pagebreak
+\subsection{Hasil Pemungutan Suara}
+Fitur ini menampilkan perolehan suara secara transparan kepada seluruh pengguna. Layar \textit{Voting Progress} menampilkan hasil sementara yang dilengkapi dengan persentase setiap kandidat dan daftar anggota yang belum melakukan \textit{voting}. Setelah pemungutan suara selesai, layar \textit{Voting Result} akan menampilkan tempat yang terpilih beserta jumlah dan persentase suaranya. Pada layar ini, pengguna dapat langsung memulai perjalanan melalui opsi tombol \textit{``Start Navigation''} atau menyimpannya untuk kemudian melalui tombol \textit{``Save for later''}. 
+Pada fitur ini, prinsip yang diutamakan adalah \textit{Visibility of System Status} dan \textit{Aesthetic and Minimalist Design}. Hal ini dibuktikan dengan keterangan yang jelas terkait partisipasi dari setiap anggota beserta transparansi hasil akhir yang diberikan. Penyajian informasi juga hanya berfokus pada lokasi yang terpilih beserta peringkatnya.
+ 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{images/lvoting.png}
+    \caption{Layar Pemungutan Suara}
+    \label{fig:layar-voting}
+\end{figure}
+\pagebreak
+\subsection{Navigasi}
+Fitur navigasi membantu mengarahkan seluruh anggota perjalanan menuju tempat pertemuan yang mendapat perolehan suara terbanyak. Setelah tempat terpilih dikonfirmasi, pengguna dapat memulai navigasi yang menampilkan rute, estimasi waktu tempuh, dan jarak menuju lokasi tujuan. Fitur ini memfasilitasi pengguna untuk memantau estimasi waktu kedatangan anggota lain secara bersamaan sehingga koordinasi kedatangan menjadi lebih mudah. 
+Pada fitur ini, prinsip yang diutamakan adalah \textit{Consistency and Standards}. Hal ini ditunjukkan melalui tata letak, ikon, dan komponen navigasi yang mengikuti standar Google Maps sehingga pengguna tidak perlu mempelajari dan membiasakan diri dengan pola interaksi baru. 
+ 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/lnavigasi.png}
+    \caption{Layar Navigasi}
+    \label{fig:layar-navigasi}
+\end{figure}

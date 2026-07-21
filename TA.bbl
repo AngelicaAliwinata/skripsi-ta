@@ -1,0 +1,1226 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{cms/global//global/global/global}
+    \entry{alben1996}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6aec42f05bb271e8aba6e48bdeb617f0}{%
+           family={Alben},
+           familyi={A\bibinitperiod},
+           given={Lauralee},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6aec42f05bb271e8aba6e48bdeb617f0}
+      \strng{fullhash}{6aec42f05bb271e8aba6e48bdeb617f0}
+      \strng{fullhashraw}{6aec42f05bb271e8aba6e48bdeb617f0}
+      \strng{bibnamehash}{6aec42f05bb271e8aba6e48bdeb617f0}
+      \strng{authorbibnamehash}{6aec42f05bb271e8aba6e48bdeb617f0}
+      \strng{authornamehash}{6aec42f05bb271e8aba6e48bdeb617f0}
+      \strng{authorfullhash}{6aec42f05bb271e8aba6e48bdeb617f0}
+      \strng{authorfullhashraw}{6aec42f05bb271e8aba6e48bdeb617f0}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{number}{3}
+      \field{title}{Quality of Experience: Defining the Criteria for Effective Interaction Design}
+      \field{volume}{3}
+      \field{year}{1996}
+      \field{pages}{11\bibrangedash 15}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1145/235008.235010
+      \endverb
+    \endentry
+    \entry{alsaeed2020}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a0a4dd28b33f29841941f0b36300301f}{%
+           family={AlSaeed},
+           familyi={A\bibinitperiod},
+           given={Duaa},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a0a4dd28b33f29841941f0b36300301f}
+      \strng{fullhash}{a0a4dd28b33f29841941f0b36300301f}
+      \strng{fullhashraw}{a0a4dd28b33f29841941f0b36300301f}
+      \strng{bibnamehash}{a0a4dd28b33f29841941f0b36300301f}
+      \strng{authorbibnamehash}{a0a4dd28b33f29841941f0b36300301f}
+      \strng{authornamehash}{a0a4dd28b33f29841941f0b36300301f}
+      \strng{authorfullhash}{a0a4dd28b33f29841941f0b36300301f}
+      \strng{authorfullhashraw}{a0a4dd28b33f29841941f0b36300301f}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Indian Journal of Science and Technology}
+      \field{number}{30}
+      \field{title}{Design and Implementation of Social Gathering Management Mobile Application}
+      \field{volume}{13}
+      \field{year}{2020}
+      \field{pages}{3072\bibrangedash 3081}
+      \range{pages}{10}
+      \verb{urlraw}
+      \verb https://indjst.org/articles/design-and-implementation-of-social-gathering-management-mobile-application
+      \endverb
+      \verb{url}
+      \verb https://indjst.org/articles/design-and-implementation-of-social-gathering-management-mobile-application
+      \endverb
+    \endentry
+    \entry{atmojo2024}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7e2f2ca2cfb48d46424da9d478687356}{%
+           family={Atmojo},
+           familyi={A\bibinitperiod},
+           given={Setiyo\bibnamedelima Hari},
+           giveni={S\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7e2f2ca2cfb48d46424da9d478687356}
+      \strng{fullhash}{7e2f2ca2cfb48d46424da9d478687356}
+      \strng{fullhashraw}{7e2f2ca2cfb48d46424da9d478687356}
+      \strng{bibnamehash}{7e2f2ca2cfb48d46424da9d478687356}
+      \strng{authorbibnamehash}{7e2f2ca2cfb48d46424da9d478687356}
+      \strng{authornamehash}{7e2f2ca2cfb48d46424da9d478687356}
+      \strng{authorfullhash}{7e2f2ca2cfb48d46424da9d478687356}
+      \strng{authorfullhashraw}{7e2f2ca2cfb48d46424da9d478687356}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://teknikelektro.ft.unesa.ac.id/post/teknologi-gps-memahami-teknologi-di-balik-navigasi}}
+      \field{note}{Accessed November 19, 2025}
+      \field{title}{Teknologi GPS: Memahami Teknologi di Balik Navigasi}
+      \field{year}{2024}
+    \endentry
+    \entry{bastien2008}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=c2b1ddc4140e3e56b950514e1f378456}{%
+           family={Bastien},
+           familyi={B\bibinitperiod},
+           given={Jean\bibnamedelimb Marc\bibnamedelima C.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9548fbcda799b925ab1523ac5e6b0e1a}{%
+           family={Scapin},
+           familyi={S\bibinitperiod},
+           given={Dominique\bibnamedelima L.},
+           giveni={D\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bc07cb5122bbf6d119b1934417d99f6d}
+      \strng{fullhash}{bc07cb5122bbf6d119b1934417d99f6d}
+      \strng{fullhashraw}{bc07cb5122bbf6d119b1934417d99f6d}
+      \strng{bibnamehash}{bc07cb5122bbf6d119b1934417d99f6d}
+      \strng{authorbibnamehash}{bc07cb5122bbf6d119b1934417d99f6d}
+      \strng{authornamehash}{bc07cb5122bbf6d119b1934417d99f6d}
+      \strng{authorfullhash}{bc07cb5122bbf6d119b1934417d99f6d}
+      \strng{authorfullhashraw}{bc07cb5122bbf6d119b1934417d99f6d}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{International Journal of Medical Informatics}
+      \field{number}{5}
+      \field{title}{Usability Testing: A Review of Some Methodological and Technical Aspects of the Method}
+      \field{volume}{78}
+      \field{year}{2008}
+      \field{pages}{340\bibrangedash 353}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1016/j.ijmedinf.2008.12.004
+      \endverb
+    \endentry
+    \entry{benyon2019}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5d479f8d228d69b874e7422b9462ec0b}{%
+           family={{Benyon, D.}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{5d479f8d228d69b874e7422b9462ec0b}
+      \strng{fullhash}{5d479f8d228d69b874e7422b9462ec0b}
+      \strng{fullhashraw}{5d479f8d228d69b874e7422b9462ec0b}
+      \strng{bibnamehash}{5d479f8d228d69b874e7422b9462ec0b}
+      \strng{authorbibnamehash}{5d479f8d228d69b874e7422b9462ec0b}
+      \strng{authornamehash}{5d479f8d228d69b874e7422b9462ec0b}
+      \strng{authorfullhash}{5d479f8d228d69b874e7422b9462ec0b}
+      \strng{authorfullhashraw}{5d479f8d228d69b874e7422b9462ec0b}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed October 29, 2025}
+      \field{title}{User Centered Design}
+      \field{year}{2019}
+      \verb{urlraw}
+      \verb https://www.interaction-design.org/literature/topics/user-centered-design
+      \endverb
+      \verb{url}
+      \verb https://www.interaction-design.org/literature/topics/user-centered-design
+      \endverb
+    \endentry
+    \entry{brin2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8d9fdeb6ce9bee62a3d73f60959a24aa}{%
+           family={{BRIN}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{8d9fdeb6ce9bee62a3d73f60959a24aa}
+      \strng{fullhash}{8d9fdeb6ce9bee62a3d73f60959a24aa}
+      \strng{fullhashraw}{8d9fdeb6ce9bee62a3d73f60959a24aa}
+      \strng{bibnamehash}{8d9fdeb6ce9bee62a3d73f60959a24aa}
+      \strng{authorbibnamehash}{8d9fdeb6ce9bee62a3d73f60959a24aa}
+      \strng{authornamehash}{8d9fdeb6ce9bee62a3d73f60959a24aa}
+      \strng{authorfullhash}{8d9fdeb6ce9bee62a3d73f60959a24aa}
+      \strng{authorfullhashraw}{8d9fdeb6ce9bee62a3d73f60959a24aa}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Memahami Teknologi Interaksi Manusia dan Komputer}
+      \field{urlday}{29}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.brin.go.id/news/113041/memahami-teknologi-interaksi-manusia-dan-komputer
+      \endverb
+      \verb{url}
+      \verb https://www.brin.go.id/news/113041/memahami-teknologi-interaksi-manusia-dan-komputer
+      \endverb
+    \endentry
+    \entry{campbell1998}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b671b35c65bc83497ac8eceda60a3c37}{%
+           family={{Campbell, John. L. and Carney, Cherie and Kantowitz, Barry H.}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Federal Highway Administration}%
+      }
+      \list{location}{1}{%
+        {Washington, D.C}%
+      }
+      \strng{namehash}{b671b35c65bc83497ac8eceda60a3c37}
+      \strng{fullhash}{b671b35c65bc83497ac8eceda60a3c37}
+      \strng{fullhashraw}{b671b35c65bc83497ac8eceda60a3c37}
+      \strng{bibnamehash}{b671b35c65bc83497ac8eceda60a3c37}
+      \strng{authorbibnamehash}{b671b35c65bc83497ac8eceda60a3c37}
+      \strng{authornamehash}{b671b35c65bc83497ac8eceda60a3c37}
+      \strng{authorfullhash}{b671b35c65bc83497ac8eceda60a3c37}
+      \strng{authorfullhashraw}{b671b35c65bc83497ac8eceda60a3c37}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Human Factors Design Guidelines for Advanced Traveler Information Systems (ATIS) and Commercial Vehicle Operations (CVO)}
+      \field{type}{techreport}
+      \field{year}{1998}
+      \verb{urlraw}
+      \verb https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-RD-98-057.pdf
+      \endverb
+      \verb{url}
+      \verb https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-RD-98-057.pdf
+      \endverb
+    \endentry
+    \entry{carroll1997}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=62bce1f43a4d44ad47df6c60353109dc}{%
+           family={Carroll},
+           familyi={C\bibinitperiod},
+           given={John\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{62bce1f43a4d44ad47df6c60353109dc}
+      \strng{fullhash}{62bce1f43a4d44ad47df6c60353109dc}
+      \strng{fullhashraw}{62bce1f43a4d44ad47df6c60353109dc}
+      \strng{bibnamehash}{62bce1f43a4d44ad47df6c60353109dc}
+      \strng{authorbibnamehash}{62bce1f43a4d44ad47df6c60353109dc}
+      \strng{authornamehash}{62bce1f43a4d44ad47df6c60353109dc}
+      \strng{authorfullhash}{62bce1f43a4d44ad47df6c60353109dc}
+      \strng{authorfullhashraw}{62bce1f43a4d44ad47df6c60353109dc}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Annual Review of Psychology}
+      \field{number}{1}
+      \field{title}{Human-computer interaction: Psychology as a science of design}
+      \field{volume}{48}
+      \field{year}{1997}
+      \field{pages}{61\bibrangedash 83}
+      \range{pages}{23}
+      \verb{urlraw}
+      \verb https://doi.org/10.1146/annurev.psych.48.1.61
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1146/annurev.psych.48.1.61
+      \endverb
+    \endentry
+    \entry{crassidis2022}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=48ea8afa3bafbcb32103577ab2c63700}{%
+           family={Crassidis},
+           familyi={C\bibinitperiod},
+           given={John\bibnamedelima L.},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{48ea8afa3bafbcb32103577ab2c63700}
+      \strng{fullhash}{48ea8afa3bafbcb32103577ab2c63700}
+      \strng{fullhashraw}{48ea8afa3bafbcb32103577ab2c63700}
+      \strng{bibnamehash}{48ea8afa3bafbcb32103577ab2c63700}
+      \strng{authorbibnamehash}{48ea8afa3bafbcb32103577ab2c63700}
+      \strng{authornamehash}{48ea8afa3bafbcb32103577ab2c63700}
+      \strng{authorfullhash}{48ea8afa3bafbcb32103577ab2c63700}
+      \strng{authorfullhashraw}{48ea8afa3bafbcb32103577ab2c63700}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Journal of Guidance, Control, and Dynamics}
+      \field{number}{5}
+      \field{title}{What Is Navigation?}
+      \field{volume}{45}
+      \field{year}{2022}
+      \field{pages}{792\bibrangedash 794}
+      \range{pages}{3}
+      \verb{doi}
+      \verb 10.2514/1.G006817
+      \endverb
+    \endentry
+    \entry{eisel2014}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=356bebe8a716b44209c32ed3758d5677}{%
+           family={Eisel},
+           familyi={E\bibinitperiod},
+           given={Matthias},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bfaacce1e9703804cf226a919b60443f}{%
+           family={Schmidt},
+           familyi={S\bibinitperiod},
+           given={Johannes},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Miami, FL, USA}%
+      }
+      \strng{namehash}{394d5bc5c863887e2e271425264ad7f7}
+      \strng{fullhash}{394d5bc5c863887e2e271425264ad7f7}
+      \strng{fullhashraw}{394d5bc5c863887e2e271425264ad7f7}
+      \strng{bibnamehash}{394d5bc5c863887e2e271425264ad7f7}
+      \strng{authorbibnamehash}{394d5bc5c863887e2e271425264ad7f7}
+      \strng{authornamehash}{394d5bc5c863887e2e271425264ad7f7}
+      \strng{authorfullhash}{394d5bc5c863887e2e271425264ad7f7}
+      \strng{authorfullhashraw}{394d5bc5c863887e2e271425264ad7f7}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 9th International Conference on Design Science Research in Information Systems and Technology (DESRIST)}
+      \field{title}{The Value of {IS} for Increasing the Acceptance of Electric Vehicles --- The Case of Range Anxiety}
+      \field{year}{2014}
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/275211230_The_Value_of_IS_for_Increasing_the_Acceptance_of_Electric_Vehicles_-_The_Case_of_Range_Anxiety
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/275211230_The_Value_of_IS_for_Increasing_the_Acceptance_of_Electric_Vehicles_-_The_Case_of_Range_Anxiety
+      \endverb
+    \endentry
+    \entry{giaccardi2007}{incollection}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=173a2ff214d18d5ac6a7cc1ee5e7d09d}{%
+           family={Giaccardi},
+           familyi={G\bibinitperiod},
+           given={Elisa},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{3}{}{%
+        {{hash=ce35a3763076755b810ed905a402edcf}{%
+           family={Kalay},
+           familyi={K\bibinitperiod},
+           given={Yehuda},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=54284b4949b94db320e1df232e0730b3}{%
+           family={Kvan},
+           familyi={K\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=db584ea8ee688c4602b9b39cdd509817}{%
+           family={Affleck},
+           familyi={A\bibinitperiod},
+           given={Janice},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Oxford,UK}%
+      }
+      \list{publisher}{1}{%
+        {Routledge}%
+      }
+      \strng{namehash}{173a2ff214d18d5ac6a7cc1ee5e7d09d}
+      \strng{fullhash}{173a2ff214d18d5ac6a7cc1ee5e7d09d}
+      \strng{fullhashraw}{173a2ff214d18d5ac6a7cc1ee5e7d09d}
+      \strng{bibnamehash}{173a2ff214d18d5ac6a7cc1ee5e7d09d}
+      \strng{authorbibnamehash}{173a2ff214d18d5ac6a7cc1ee5e7d09d}
+      \strng{authornamehash}{173a2ff214d18d5ac6a7cc1ee5e7d09d}
+      \strng{authorfullhash}{173a2ff214d18d5ac6a7cc1ee5e7d09d}
+      \strng{authorfullhashraw}{173a2ff214d18d5ac6a7cc1ee5e7d09d}
+      \strng{editorbibnamehash}{54b939b9da7e21ed0824c6f509ac3d86}
+      \strng{editornamehash}{54b939b9da7e21ed0824c6f509ac3d86}
+      \strng{editorfullhash}{54b939b9da7e21ed0824c6f509ac3d86}
+      \strng{editorfullhashraw}{54b939b9da7e21ed0824c6f509ac3d86}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{New Heritage: New Media and Cultural Heritage}
+      \field{title}{Cross-Media Interaction for the Virtual Museum: Reconnecting to Natural Heritage in Boulder, Colorado}
+      \field{year}{2007}
+      \field{pages}{112\bibrangedash 131}
+      \range{pages}{20}
+    \endentry
+    \entry{green1995}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=676f8b4ef7b47867109512305418d6c1}{%
+           family={{Greem Paul and Levison, William and Paelke, Gunnar and Serafin, Charles}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {US Department of Transportation}%
+      }
+      \list{location}{1}{%
+        {Washington,DC}%
+      }
+      \strng{namehash}{676f8b4ef7b47867109512305418d6c1}
+      \strng{fullhash}{676f8b4ef7b47867109512305418d6c1}
+      \strng{fullhashraw}{676f8b4ef7b47867109512305418d6c1}
+      \strng{bibnamehash}{676f8b4ef7b47867109512305418d6c1}
+      \strng{authorbibnamehash}{676f8b4ef7b47867109512305418d6c1}
+      \strng{authornamehash}{676f8b4ef7b47867109512305418d6c1}
+      \strng{authorfullhash}{676f8b4ef7b47867109512305418d6c1}
+      \strng{authorfullhashraw}{676f8b4ef7b47867109512305418d6c1}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Preliminary Human Factors Design Guidelines for Driver Information Systems}
+      \field{type}{techreport}
+      \field{year}{1995}
+      \verb{urlraw}
+      \verb https://backend.production.deepblue-documents.lib.umich.edu/server/api/core/bitstreams/10485489-8a29-4d62-bc26-b844db0601ae/content
+      \endverb
+      \verb{url}
+      \verb https://backend.production.deepblue-documents.lib.umich.edu/server/api/core/bitstreams/10485489-8a29-4d62-bc26-b844db0601ae/content
+      \endverb
+    \endentry
+    \entry{hidayat2016}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7aae50432c638e91a368cc314c5e7baa}{%
+           family={Hidayat},
+           familyi={H\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Indonesia}%
+      }
+      \list{publisher}{1}{%
+        {Jurnal Komunikologi}%
+      }
+      \strng{namehash}{7aae50432c638e91a368cc314c5e7baa}
+      \strng{fullhash}{7aae50432c638e91a368cc314c5e7baa}
+      \strng{fullhashraw}{7aae50432c638e91a368cc314c5e7baa}
+      \strng{bibnamehash}{7aae50432c638e91a368cc314c5e7baa}
+      \strng{authorbibnamehash}{7aae50432c638e91a368cc314c5e7baa}
+      \strng{authornamehash}{7aae50432c638e91a368cc314c5e7baa}
+      \strng{authorfullhash}{7aae50432c638e91a368cc314c5e7baa}
+      \strng{authorfullhashraw}{7aae50432c638e91a368cc314c5e7baa}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Dampak Teknologi Digital Terhadap Perubahan Konsumsi Media Masyarakat}
+      \field{year}{2016}
+    \endentry
+    \entry{ISO9241-11}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7058e4bd76f877c52b621c942b30613c}{%
+           family={{International Organization for Standardization}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {International Organization for Standardization}%
+      }
+      \list{location}{1}{%
+        {Geneva, Switzerland}%
+      }
+      \strng{namehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhashraw}{7058e4bd76f877c52b621c942b30613c}
+      \strng{bibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorbibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhashraw}{7058e4bd76f877c52b621c942b30613c}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{ISO 9241-11: Ergonomic requirements for office work with visual display terminals (VDTs) --- Part 11: Guidance on usability}
+      \field{type}{techreport}
+      \field{year}{1998}
+      \verb{urlraw}
+      \verb https://scholar.google.com/scholar?q=International%20Organisation%20for%20Standardization%2C%20ISO%209241-11%2C%20Ergonomic%20requirements%20for%20office%20work%20with%20visual%20display%20terminals%20(VDTs)—Part%2011%3A%20Guidance%20on%20usability%2C%201998.
+      \endverb
+      \verb{url}
+      \verb https://scholar.google.com/scholar?q=International%20Organisation%20for%20Standardization%2C%20ISO%209241-11%2C%20Ergonomic%20requirements%20for%20office%20work%20with%20visual%20display%20terminals%20(VDTs)%E2%80%94Part%2011%3A%20Guidance%20on%20usability%2C%201998.
+      \endverb
+    \endentry
+    \entry{istiqomah2024}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e924a38e4a5598442de09f815695d997}{%
+           family={Istiqomah},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{e924a38e4a5598442de09f815695d997}
+      \strng{fullhash}{e924a38e4a5598442de09f815695d997}
+      \strng{fullhashraw}{e924a38e4a5598442de09f815695d997}
+      \strng{bibnamehash}{e924a38e4a5598442de09f815695d997}
+      \strng{authorbibnamehash}{e924a38e4a5598442de09f815695d997}
+      \strng{authornamehash}{e924a38e4a5598442de09f815695d997}
+      \strng{authorfullhash}{e924a38e4a5598442de09f815695d997}
+      \strng{authorfullhashraw}{e924a38e4a5598442de09f815695d997}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Apa Itu User Interface? Pengertian, Manfaat, dan Contohnya}
+      \field{urlday}{29}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://bee.telkomuniversity.ac.id/apa-itu-user-interface-pengertian-manfaat-dan-contohnya/
+      \endverb
+      \verb{url}
+      \verb https://bee.telkomuniversity.ac.id/apa-itu-user-interface-pengertian-manfaat-dan-contohnya/
+      \endverb
+    \endentry
+    \entry{khadijah2022}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=203c14c614c6ea031975a10d68f89ec1}{%
+           family={Khadijah},
+           familyi={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{203c14c614c6ea031975a10d68f89ec1}
+      \strng{fullhash}{203c14c614c6ea031975a10d68f89ec1}
+      \strng{fullhashraw}{203c14c614c6ea031975a10d68f89ec1}
+      \strng{bibnamehash}{203c14c614c6ea031975a10d68f89ec1}
+      \strng{authorbibnamehash}{203c14c614c6ea031975a10d68f89ec1}
+      \strng{authornamehash}{203c14c614c6ea031975a10d68f89ec1}
+      \strng{authorfullhash}{203c14c614c6ea031975a10d68f89ec1}
+      \strng{authorfullhashraw}{203c14c614c6ea031975a10d68f89ec1}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{KNOWLEDGE: Jurnal Inovasi Hasil Penelitian dan Pengembangan}
+      \field{number}{4}
+      \field{title}{Studi Perbandingan Metodologi UI/UX (Studi Kasus: Prototype Aplikasi PDBI Academic Information System)}
+      \field{volume}{2}
+      \field{year}{2022}
+      \field{pages}{1\bibrangedash 10}
+      \range{pages}{10}
+      \verb{urlraw}
+      \verb https://ejurnal.politeknikdigitalboash.id/index.php/knowledge/article/view/xxx
+      \endverb
+      \verb{url}
+      \verb https://ejurnal.politeknikdigitalboash.id/index.php/knowledge/article/view/xxx
+      \endverb
+    \endentry
+    \entry{komdigi2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=cdd2ec9491e397ab379d28dee843219b}{%
+           family={Komdigi},
+           familyi={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{cdd2ec9491e397ab379d28dee843219b}
+      \strng{fullhash}{cdd2ec9491e397ab379d28dee843219b}
+      \strng{fullhashraw}{cdd2ec9491e397ab379d28dee843219b}
+      \strng{bibnamehash}{cdd2ec9491e397ab379d28dee843219b}
+      \strng{authorbibnamehash}{cdd2ec9491e397ab379d28dee843219b}
+      \strng{authornamehash}{cdd2ec9491e397ab379d28dee843219b}
+      \strng{authorfullhash}{cdd2ec9491e397ab379d28dee843219b}
+      \strng{authorfullhashraw}{cdd2ec9491e397ab379d28dee843219b}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Komitmen {Pemerintah} {Melindungi} {Anak} di {Ruang} {Digital}}
+      \field{urlday}{29}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.komdigi.go.id/berita/artikel/detail/komitmen-pemerintah-melindungi-anak-di-ruang-digital
+      \endverb
+      \verb{url}
+      \verb https://www.komdigi.go.id/berita/artikel/detail/komitmen-pemerintah-melindungi-anak-di-ruang-digital
+      \endverb
+    \endentry
+    \entry{law2009}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=2a08c7d85b8cfca1c9e4834cc84395fc}{%
+           family={Law},
+           familyi={L\bibinitperiod},
+           given={Effie},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=19fe1ca2b731f81a82216e07cb5581d2}{%
+           family={Roto},
+           familyi={R\bibinitperiod},
+           given={Virpi},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=db17d37ecdd86876546d10459c33e1a4}{%
+           family={Hassenzahl},
+           familyi={H\bibinitperiod},
+           given={Marc},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c5c8bbb48f74195d245d4c230d90f5dd}{%
+           family={Vermeeren},
+           familyi={V\bibinitperiod},
+           given={Arnold\bibnamedelimb P.\bibnamedelimi O.\bibnamedelimi S.},
+           giveni={A\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim O\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bbf3f3bd6641801e9bee0196d41ce3fe}{%
+           family={Kort},
+           familyi={K\bibinitperiod},
+           given={Joke},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Boston, MA, USA}%
+      }
+      \list{publisher}{1}{%
+        {ACM}%
+      }
+      \strng{namehash}{5e68d85b46553f659a0fbdcf2128928a}
+      \strng{fullhash}{0b3e9ad5965765db580d8ff08966f4d8}
+      \strng{fullhashraw}{0b3e9ad5965765db580d8ff08966f4d8}
+      \strng{bibnamehash}{0b3e9ad5965765db580d8ff08966f4d8}
+      \strng{authorbibnamehash}{0b3e9ad5965765db580d8ff08966f4d8}
+      \strng{authornamehash}{5e68d85b46553f659a0fbdcf2128928a}
+      \strng{authorfullhash}{0b3e9ad5965765db580d8ff08966f4d8}
+      \strng{authorfullhashraw}{0b3e9ad5965765db580d8ff08966f4d8}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '09)}
+      \field{title}{Understanding, Scoping and Defining User Experience: A Survey Approach}
+      \field{year}{2009}
+      \field{pages}{719\bibrangedash 728}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1145/1518701.1518813
+      \endverb
+    \endentry
+    \entry{lowdermilk2013}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=25cd7f28b0a8f2320d38c866091f4968}{%
+           family={Lowdermilk},
+           familyi={L\bibinitperiod},
+           given={Travis},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Sebastopol, CA}%
+      }
+      \list{publisher}{1}{%
+        {O'Reilly Media}%
+      }
+      \strng{namehash}{25cd7f28b0a8f2320d38c866091f4968}
+      \strng{fullhash}{25cd7f28b0a8f2320d38c866091f4968}
+      \strng{fullhashraw}{25cd7f28b0a8f2320d38c866091f4968}
+      \strng{bibnamehash}{25cd7f28b0a8f2320d38c866091f4968}
+      \strng{authorbibnamehash}{25cd7f28b0a8f2320d38c866091f4968}
+      \strng{authornamehash}{25cd7f28b0a8f2320d38c866091f4968}
+      \strng{authorfullhash}{25cd7f28b0a8f2320d38c866091f4968}
+      \strng{authorfullhashraw}{25cd7f28b0a8f2320d38c866091f4968}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Updated edition}
+      \field{title}{User-Centered Design: A Developer's Guide to Building User-Friendly Applications}
+      \field{year}{2013}
+    \endentry
+    \entry{sqmagazine2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=be4f5503aac8c9ffe8d4b964e7ae5c65}{%
+           family={Magazine},
+           familyi={M\bibinitperiod},
+           given={SQ},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{be4f5503aac8c9ffe8d4b964e7ae5c65}
+      \strng{fullhash}{be4f5503aac8c9ffe8d4b964e7ae5c65}
+      \strng{fullhashraw}{be4f5503aac8c9ffe8d4b964e7ae5c65}
+      \strng{bibnamehash}{be4f5503aac8c9ffe8d4b964e7ae5c65}
+      \strng{authorbibnamehash}{be4f5503aac8c9ffe8d4b964e7ae5c65}
+      \strng{authornamehash}{be4f5503aac8c9ffe8d4b964e7ae5c65}
+      \strng{authorfullhash}{be4f5503aac8c9ffe8d4b964e7ae5c65}
+      \strng{authorfullhashraw}{be4f5503aac8c9ffe8d4b964e7ae5c65}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Google Maps Statistics 2025: Navigation, Business Integration, and More}
+      \field{urlday}{31}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://sqmagazine.co.uk/google-maps-statistics/
+      \endverb
+      \verb{url}
+      \verb https://sqmagazine.co.uk/google-maps-statistics/
+      \endverb
+    \endentry
+    \entry{mehta2019}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2672435fa11d6f061cd84d1d1a830411}{%
+           family={Mehta},
+           familyi={M\bibinitperiod},
+           given={Heeket},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b175637230253319bf6e1181de18e30b}{%
+           family={Kanani},
+           familyi={K\bibinitperiod},
+           given={Pratik},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3f125591487d5c40bdb883c30bec4618}{%
+           family={Lande},
+           familyi={L\bibinitperiod},
+           given={Priya},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0c0436f0e971e33d092c3204ca6e3a58}
+      \strng{fullhash}{0c0436f0e971e33d092c3204ca6e3a58}
+      \strng{fullhashraw}{0c0436f0e971e33d092c3204ca6e3a58}
+      \strng{bibnamehash}{0c0436f0e971e33d092c3204ca6e3a58}
+      \strng{authorbibnamehash}{0c0436f0e971e33d092c3204ca6e3a58}
+      \strng{authornamehash}{0c0436f0e971e33d092c3204ca6e3a58}
+      \strng{authorfullhash}{0c0436f0e971e33d092c3204ca6e3a58}
+      \strng{authorfullhashraw}{0c0436f0e971e33d092c3204ca6e3a58}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{International Journal of Computer Applications}
+      \field{number}{8}
+      \field{title}{Google Maps}
+      \field{volume}{178}
+      \field{year}{2019}
+      \field{pages}{1\bibrangedash 5}
+      \range{pages}{5}
+      \verb{urlraw}
+      \verb https://www.ijcaonline.org/archives/volume178/number8/mehta-2019-ijca-919684.html
+      \endverb
+      \verb{url}
+      \verb https://www.ijcaonline.org/archives/volume178/number8/mehta-2019-ijca-919684.html
+      \endverb
+    \endentry
+    \entry{myers1996}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=7f3139b9d8c689d2ae47ba9be98a69f0}{%
+           family={Myers},
+           familyi={M\bibinitperiod},
+           given={Brad\bibnamedelima A.},
+           giveni={B\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b28f8185ffb9792697f052d0b9064ae0}{%
+           family={Hollan},
+           familyi={H\bibinitperiod},
+           given={Jim},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a38501ad60e41785fa2be3a72cc46dc4}{%
+           family={Cruz},
+           familyi={C\bibinitperiod},
+           given={Isabel\bibnamedelima F.},
+           giveni={I\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{43019a44516205e1794a56639a5007c3}
+      \strng{fullhash}{43019a44516205e1794a56639a5007c3}
+      \strng{fullhashraw}{43019a44516205e1794a56639a5007c3}
+      \strng{bibnamehash}{43019a44516205e1794a56639a5007c3}
+      \strng{authorbibnamehash}{43019a44516205e1794a56639a5007c3}
+      \strng{authornamehash}{43019a44516205e1794a56639a5007c3}
+      \strng{authorfullhash}{43019a44516205e1794a56639a5007c3}
+      \strng{authorfullhashraw}{43019a44516205e1794a56639a5007c3}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{ACM Computing Surveys}
+      \field{number}{4}
+      \field{title}{Strategic Directions in Human-Computer Interaction}
+      \field{volume}{28}
+      \field{year}{1996}
+      \field{pages}{794\bibrangedash 809}
+      \range{pages}{16}
+      \verb{urlraw}
+      \verb https://dl.acm.org/doi/10.1145/242223.246855
+      \endverb
+      \verb{url}
+      \verb https://dl.acm.org/doi/10.1145/242223.246855
+      \endverb
+    \endentry
+    \entry{nielsen2001}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=753054f71283d85f82cda8e35daf6bac}{%
+           family={Nielsen},
+           familyi={N\bibinitperiod},
+           given={Jakob},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {San Fransisco}%
+      }
+      \list{publisher}{1}{%
+        {Morgan Kaufmann}%
+      }
+      \strng{namehash}{753054f71283d85f82cda8e35daf6bac}
+      \strng{fullhash}{753054f71283d85f82cda8e35daf6bac}
+      \strng{fullhashraw}{753054f71283d85f82cda8e35daf6bac}
+      \strng{bibnamehash}{753054f71283d85f82cda8e35daf6bac}
+      \strng{authorbibnamehash}{753054f71283d85f82cda8e35daf6bac}
+      \strng{authornamehash}{753054f71283d85f82cda8e35daf6bac}
+      \strng{authorfullhash}{753054f71283d85f82cda8e35daf6bac}
+      \strng{authorfullhashraw}{753054f71283d85f82cda8e35daf6bac}
+      \field{extraname}{1}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Usability Engineering}
+      \field{year}{1994}
+    \endentry
+    \entry{nielsen1994}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=753054f71283d85f82cda8e35daf6bac}{%
+           family={Nielsen},
+           familyi={N\bibinitperiod},
+           given={Jakob},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {San Fransisco}%
+      }
+      \list{publisher}{1}{%
+        {Morgan Kaufmann}%
+      }
+      \strng{namehash}{753054f71283d85f82cda8e35daf6bac}
+      \strng{fullhash}{753054f71283d85f82cda8e35daf6bac}
+      \strng{fullhashraw}{753054f71283d85f82cda8e35daf6bac}
+      \strng{bibnamehash}{753054f71283d85f82cda8e35daf6bac}
+      \strng{authorbibnamehash}{753054f71283d85f82cda8e35daf6bac}
+      \strng{authornamehash}{753054f71283d85f82cda8e35daf6bac}
+      \strng{authorfullhash}{753054f71283d85f82cda8e35daf6bac}
+      \strng{authorfullhashraw}{753054f71283d85f82cda8e35daf6bac}
+      \field{extraname}{2}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Usability Engineering}
+      \field{year}{1994}
+    \endentry
+    \entry{nouvan2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d0722e9cb79ed6f5f0dfe3881e73fc11}{%
+           family={Nouvan},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{d0722e9cb79ed6f5f0dfe3881e73fc11}
+      \strng{fullhash}{d0722e9cb79ed6f5f0dfe3881e73fc11}
+      \strng{fullhashraw}{d0722e9cb79ed6f5f0dfe3881e73fc11}
+      \strng{bibnamehash}{d0722e9cb79ed6f5f0dfe3881e73fc11}
+      \strng{authorbibnamehash}{d0722e9cb79ed6f5f0dfe3881e73fc11}
+      \strng{authornamehash}{d0722e9cb79ed6f5f0dfe3881e73fc11}
+      \strng{authorfullhash}{d0722e9cb79ed6f5f0dfe3881e73fc11}
+      \strng{authorfullhashraw}{d0722e9cb79ed6f5f0dfe3881e73fc11}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Jumlah Penduduk Jakarta 2025 Berdasarkan Kabupaten Kota}
+      \field{urlday}{31}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://dataloka.id/humaniora/4899/jumlah-penduduk-jakarta-2025-berdasarkan-kabupaten-kota/
+      \endverb
+      \verb{url}
+      \verb https://dataloka.id/humaniora/4899/jumlah-penduduk-jakarta-2025-berdasarkan-kabupaten-kota/
+      \endverb
+    \endentry
+    \entry{sanders1993}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=bbf2ba128151596b56413bd1aa77f12a}{%
+           family={Sanders},
+           familyi={S\bibinitperiod},
+           given={Mark\bibnamedelima S.},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fd00549a9a59a677a3587e837b39b977}{%
+           family={McCormick},
+           familyi={M\bibinitperiod},
+           given={Ernest\bibnamedelima J.},
+           giveni={E\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {McGraw-Hill}%
+      }
+      \strng{namehash}{d5726ab451172debfe632153c4495271}
+      \strng{fullhash}{d5726ab451172debfe632153c4495271}
+      \strng{fullhashraw}{d5726ab451172debfe632153c4495271}
+      \strng{bibnamehash}{d5726ab451172debfe632153c4495271}
+      \strng{authorbibnamehash}{d5726ab451172debfe632153c4495271}
+      \strng{authornamehash}{d5726ab451172debfe632153c4495271}
+      \strng{authorfullhash}{d5726ab451172debfe632153c4495271}
+      \strng{authorfullhashraw}{d5726ab451172debfe632153c4495271}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Human Factors in Engineering and Design}
+      \field{year}{1993}
+    \endentry
+    \entry{sauro2011}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f24e1723133e0393dfd185716f640bed}{%
+           family={Sauro},
+           familyi={S\bibinitperiod},
+           given={Jeff},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {MeasuringU}%
+      }
+      \strng{namehash}{f24e1723133e0393dfd185716f640bed}
+      \strng{fullhash}{f24e1723133e0393dfd185716f640bed}
+      \strng{fullhashraw}{f24e1723133e0393dfd185716f640bed}
+      \strng{bibnamehash}{f24e1723133e0393dfd185716f640bed}
+      \strng{authorbibnamehash}{f24e1723133e0393dfd185716f640bed}
+      \strng{authornamehash}{f24e1723133e0393dfd185716f640bed}
+      \strng{authorfullhash}{f24e1723133e0393dfd185716f640bed}
+      \strng{authorfullhashraw}{f24e1723133e0393dfd185716f640bed}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{2}
+      \field{title}{Measuring Usability with the System Usability Scale (SUS)}
+      \field{urlday}{14}
+      \field{urlmonth}{7}
+      \field{urlyear}{2026}
+      \field{year}{2011}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://measuringu.com/sus/
+      \endverb
+      \verb{url}
+      \verb https://measuringu.com/sus/
+      \endverb
+    \endentry
+    \entry{seah2020}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=de112c2819e5c2d43e37ee971c7b5283}{%
+           family={Seah},
+           familyi={S\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{de112c2819e5c2d43e37ee971c7b5283}
+      \strng{fullhash}{de112c2819e5c2d43e37ee971c7b5283}
+      \strng{fullhashraw}{de112c2819e5c2d43e37ee971c7b5283}
+      \strng{bibnamehash}{de112c2819e5c2d43e37ee971c7b5283}
+      \strng{authorbibnamehash}{de112c2819e5c2d43e37ee971c7b5283}
+      \strng{authornamehash}{de112c2819e5c2d43e37ee971c7b5283}
+      \strng{authorfullhash}{de112c2819e5c2d43e37ee971c7b5283}
+      \strng{authorfullhashraw}{de112c2819e5c2d43e37ee971c7b5283}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Jurnal Comasie}
+      \field{title}{Perancangan Sistem Informasi Persediaan Suku Cadang untuk Alat Berat berbasis Desktop pada CV. Batam Jaya}
+      \field{volume}{3}
+      \field{year}{2020}
+      \field{pages}{45\bibrangedash 52}
+      \range{pages}{8}
+    \endentry
+    \entry{stevens2002}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7169674b641803f3a0e64daa41d8abf5}{%
+           family={{Stevens, A. and Quimby, A. and Board, A. and Kersloot, T. and Burns, P.}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {Department of Transport, Local Government}%
+        {the Regions}%
+      }
+      \list{location}{1}{%
+        {United Kingdom}%
+      }
+      \strng{namehash}{7169674b641803f3a0e64daa41d8abf5}
+      \strng{fullhash}{7169674b641803f3a0e64daa41d8abf5}
+      \strng{fullhashraw}{7169674b641803f3a0e64daa41d8abf5}
+      \strng{bibnamehash}{7169674b641803f3a0e64daa41d8abf5}
+      \strng{authorbibnamehash}{7169674b641803f3a0e64daa41d8abf5}
+      \strng{authornamehash}{7169674b641803f3a0e64daa41d8abf5}
+      \strng{authorfullhash}{7169674b641803f3a0e64daa41d8abf5}
+      \strng{authorfullhashraw}{7169674b641803f3a0e64daa41d8abf5}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Design Guidelines for Safety of In-Vehicle Information Systems}
+      \field{type}{techreport}
+      \field{year}{2002}
+      \verb{urlraw}
+      \verb https://www.transportresearch.info/Upload/Documents/200607/20060728_165141_88073_UG340_Final_Report.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.transportresearch.info/Upload/Documents/200607/20060728_165141_88073_UG340_Final_Report.pdf
+      \endverb
+    \endentry
+    \entry{utama2016}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=730ec41874135c7749c68d69ee9acd34}{%
+           family={Utama},
+           familyi={U\bibinitperiod},
+           given={Andika\bibnamedelima Putranta},
+           giveni={A\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=91ec1da5e6a4161b56a128ae12089f27}{%
+           family={Wahyono},
+           familyi={W\bibinitperiod},
+           given={Hari},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=032848ba84498fae3dd66ae75d8ab0ab}{%
+           family={Witjaksono},
+           familyi={W\bibinitperiod},
+           given={Mit},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e9cb14edb4ce8a739026af47ecf32cc8}
+      \strng{fullhash}{e9cb14edb4ce8a739026af47ecf32cc8}
+      \strng{fullhashraw}{e9cb14edb4ce8a739026af47ecf32cc8}
+      \strng{bibnamehash}{e9cb14edb4ce8a739026af47ecf32cc8}
+      \strng{authorbibnamehash}{e9cb14edb4ce8a739026af47ecf32cc8}
+      \strng{authornamehash}{e9cb14edb4ce8a739026af47ecf32cc8}
+      \strng{authorfullhash}{e9cb14edb4ce8a739026af47ecf32cc8}
+      \strng{authorfullhashraw}{e9cb14edb4ce8a739026af47ecf32cc8}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Jurnal Pendidikan: Teori, Penelitian, dan Pengembangan}
+      \field{number}{4}
+      \field{title}{Efisiensi Pengambilan Keputusan Sumber Daya Ekonomi Konsumsi Produksi Mahasiswa}
+      \field{volume}{1}
+      \field{year}{2016}
+      \field{pages}{712\bibrangedash 716}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.17977/jp.v1i4.6230
+      \endverb
+    \endentry
+    \entry{wahab2011}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=81d95d5294468e2ade59a7f22cecfae9}{%
+           family={Wahab},
+           familyi={W\bibinitperiod},
+           given={M.\bibnamedelimi S.\bibnamedelimi A.},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Institut Teknologi Sepuluh Nopember Surabaya}%
+      }
+      \list{location}{1}{%
+        {Surabaya, Indonesia}%
+      }
+      \strng{namehash}{81d95d5294468e2ade59a7f22cecfae9}
+      \strng{fullhash}{81d95d5294468e2ade59a7f22cecfae9}
+      \strng{fullhashraw}{81d95d5294468e2ade59a7f22cecfae9}
+      \strng{bibnamehash}{81d95d5294468e2ade59a7f22cecfae9}
+      \strng{authorbibnamehash}{81d95d5294468e2ade59a7f22cecfae9}
+      \strng{authornamehash}{81d95d5294468e2ade59a7f22cecfae9}
+      \strng{authorfullhash}{81d95d5294468e2ade59a7f22cecfae9}
+      \strng{authorfullhashraw}{81d95d5294468e2ade59a7f22cecfae9}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Membangun Sistem Navigasi di Surabaya Menggunakan Google Maps API}
+      \field{type}{PhD dissertation}
+      \field{year}{2011}
+    \endentry
+    \entry{wulandari2011}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1bf12ef948c696438b3ec1d9930ba788}{%
+           family={Wulandari},
+           familyi={W\bibinitperiod},
+           given={Sari},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1bf12ef948c696438b3ec1d9930ba788}
+      \strng{fullhash}{1bf12ef948c696438b3ec1d9930ba788}
+      \strng{fullhashraw}{1bf12ef948c696438b3ec1d9930ba788}
+      \strng{bibnamehash}{1bf12ef948c696438b3ec1d9930ba788}
+      \strng{authorbibnamehash}{1bf12ef948c696438b3ec1d9930ba788}
+      \strng{authornamehash}{1bf12ef948c696438b3ec1d9930ba788}
+      \strng{authorfullhash}{1bf12ef948c696438b3ec1d9930ba788}
+      \strng{authorfullhashraw}{1bf12ef948c696438b3ec1d9930ba788}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Humaniora}
+      \field{number}{1}
+      \field{title}{Tinjauan Format Ideal, Fungsi dan Estetika Buletin BINUS University}
+      \field{volume}{2}
+      \field{year}{2011}
+      \field{pages}{620\bibrangedash 633}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.21512/humaniora.v2i1.3076
+      \endverb
+    \endentry
+  \enddatalist
+  \missing{burnett2005}
+\endrefsection
+\endinput
+

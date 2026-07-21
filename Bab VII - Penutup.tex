@@ -1,0 +1,37 @@
+% ==========================================
+% BAB VII PENUTUP
+% ==========================================
+\cleardoublepage
+\chapter{PENUTUP}
+\label{chap:penutup}
+\section{Kesimpulan}
+Penelitian ini berangkat dari permasalahan yang sering dialami pengguna dalam merencanakan pertemuan kelompok, terutama ketika setiap anggota memiliki kondisi berbeda seperti lokasi awal serta keterbatasan waktu dan jarak. Perbedaan tersebut membuat proses penentuan lokasi pertemuan sekaligus rute menuju titik tersebut menjadi kompleks dan memakan waktu, terutama karena aplikasi navigasi yang tersedia saat ini belum mendukung proses tersebut secara kolaboratif dan terintegrasi. Untuk menjawab permasalahan tersebut, penelitian ini merancang antarmuka fitur perencanaan rute kolaboratif dengan rekomendasi titik temu menggunakan pendekatan \textit{User Centered Design} (UCD) yang dilakukan melalui dua iterasi perancangan dan evaluasi. Kesimpulan yang didapatkan dari penelitian ini adalah sebagai berikut. 
+ 
+\begin{enumerate}
+\item Desain interaksi pada antarmuka aplikasi navigasi berhasil dirancang untuk mendukung proses penentuan lokasi pertemuan secara kolaboratif. Hal ini diwujudkan melalui fitur penentuan titik temu yang mendukung perhitungan titik paling adil secara jarak dan waktu tempuh setiap anggota, rekomendasi tempat pertemuan sesuai dengan preferensi pengguna, serta mekanisme pengambilan keputusan bersama. 
+ 
+\item \textit{Prototype} yang dikembangkan terbukti dapat mengurangi jumlah waktu sekaligus meningkatkan efisiensi dari proses penentuan lokasi pertemuan. Proses yang sebelumnya membutuhkan waktu lebih dari 20 menit secara manual dapat dipersingkat menjadi sekitar 1 menit 34 detik per orang, atau berkurang sekitar 92\% dibandingkan kondisi awal. 
+ 
+\item Seluruh \textit{Usability Goals} dan \textit{User Experience Goals} yang ditetapkan pada penelitian ini berhasil tercapai. Hal ini terbukti melalui hasil evaluasi iterasi kedua dengan \textit{Task Completion Rate} sebesar 100\%, skor SEQ 6,97 dari 7, skor SUS 97,5 dari 100 yang termasuk dalam kategori \textit{Excellent}, dan skor \textit{User Satisfaction Score} 4,91 dari 5. 
+ 
+\item Dari sisi kesiapan teknologi, fitur ini dinilai layak untuk diimplementasikan karena sebagian besar komponen pendukung seperti layanan lokasi, peta digital, pencarian tempat, dan pengolahan jarak telah tersedia dan secara umum digunakan pada aplikasi navigasi digital sehingga tidak memerlukan pengembangan teknologi dasar dari awal.
+\end{enumerate}
+ 
+Sebagai tindak lanjut dari hasil penelitian ini, terdapat rencana serta risiko dan mitigasinya. Langkah berikutnya adalah mengembangkan \textit{high-fidelity prototype} yang telah tervalidasi menjadi fitur fungsional yang terintegrasi dengan aplikasi navigasi digital Google Maps. Rencana beserta risiko dan mitigasi dalam mewujudkan fitur fungsional tersebut diuraikan sebagai berikut. 
+ 
+\begin{enumerate}
+\item Akurasi rekomendasi titik temu sangat bergantung pada kualitas data lokasi dan layanan peta. Dari segi teknis, terdapat risiko hasil perhitungan yang kurang tepat apabila data tidak akurat atau kurang lengkap. Mitigasi yang dapat diterapkan adalah menggunakan penyedia layanan peta yang konsisten dan terpercaya serta memvalidasi hasil melalui pengujian dengan data nyata. 
+ 
+\item Kolaborasi multi-pengguna secara \textit{real-time} membutuhkan koneksi internet yang stabil. Dari segi teknis, risiko yang mungkin muncul adalah terganggunya proses sinkronisasi antar pengguna ketika koneksi tidak stabil. Mitigasi yang dapat diterapkan adalah menyediakan mekanisme penyimpanan \textit{progress} sementara dan sinkronisasi ulang sehingga seluruh data tetap tersimpan dengan baik. 
+ 
+\item Terdapat risiko tingkat adopsi pengguna rendah apabila fitur dinilai terlalu rumit dan berbeda dari pola umum penggunaan Google Maps. Mitigasi yang dapat dilakukan adalah dengan mempertahankan konsistensi tampilan dan interaksi dengan standar Google Maps. 
+\end{enumerate}
+ 
+\section{Saran}
+Berdasarkan hasil penelitian yang telah dilakukan, terdapat beberapa saran yang dapat dijadikan acuan untuk pengembangan dan penelitian selanjutnya.
+ 
+\begin{enumerate}
+\item Penelitian ini masih berhenti pada tahap perancangan \textit{high-fidelity prototype} yang sudah tervalidasi melalui \textit{usability testing}, tetapi belum diimplementasikan hingga menjadi fitur atau aplikasi fungsional secara utuh. Oleh sebab itu, penelitian selanjutnya diharapkan dapat mengembangkan rancangan ini menjadi fitur nyata yang dapat diuji langsung dalam kondisi penggunaan sebenarnya agar hasil evaluasi dapat mencerminkan pengalaman pengguna secara lebih menyeluruh. 
+ 
+\item Evaluasi ini hanya berfokus pada aspek efektivitas, efisiensi, kemudahan, dan kepuasan pengguna. Oleh sebab itu, penelitian selanjutnya disarankan untuk mengkaji aspek beban kognitif menggunakan metrik seperti \textit{NASA-TLX} agar dapat mengetahui seberapa besar usaha mental yang dibutuhkan seseorang dan suatu kelompok dalam menyelesaikan proses penentuan titik pertemuan dan rute perjalanan secara kolaboratif. Selain itu, dapat dilakukan analisis lebih lanjut terkait korelasi antara beban kognitif dengan metrik performa yang telah diukur seperti waktu penyelesaian tugas dan tingkat kesalahan agar mengetahui bagaimana beban kognitif dapat mempengaruhi efisiensi penyelesaian proses secara kolaboratif. 
+\end{enumerate}

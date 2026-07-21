@@ -1,0 +1,377 @@
+% ============================================================================================
+% BAB III ANALISIS MASALAH
+% Pembagian subbab tidak rigid dan dapat bervariasi. Bab ini minimal berisi analisis kebutuhan
+% fungsional dan nonfungsional, analisis berbagai alternatif solusi yang dapat ditawarkan, dan
+% metode pemilihan solusi yang diusulkan.
+% ============================================================================================
+\cleardoublepage
+\chapter{ANALISIS MASALAH}
+\label{chap:analisis-masalah}
+\section{Analisis Masalah Pengguna}
+Bagian ini menjelaskan analisis terhadap permasalahan yang dialami pengguna dalam menentukan titik pertemuan. Analisis diawali dengan penetapan lingkup kajian, kemudian dilanjutkan dengan pemetaan kondisi saat ini, identifikasi karakteristik pengguna, dan penelusuran akar permasalahan sebagai pertimbangan dalam merumuskan solusi. 
+\subsection{Lingkup Kajian}
+Penelitian ini berfokus pada permasalahan dalam menentukan titik pertemuan yang efisien bagi beberapa pengguna yang berasal dari lokasi berbeda khususnya di wilayah dengan tingkat mobilitas tinggi. Agar fokus pembahasan tetap terjaga, lingkup kajian dalam penelitian ini akan dibatasi ke dalam beberapa aspek sebagai berikut. 
+\begin{enumerate}
+    \item \textbf{Lingkup Pengguna} \\
+    Kajian ini akan difokuskan pada pengguna aktif aplikasi navigasi yang berada pada usia produktif seperti individu yang bekerja atau memiliki intensitas perjalanan harian yang tinggi. Kelompok pengguna yang menjadi fokus kajian adalah mereka yang beraktivitas di wilayah dengan tingkat mobilitas tinggi seperti DKI Jakarta. Selain itu, kajian ini juga secara spesifik tertuju pada pengguna yang terbiasa memanfaatkan aplikasi digital untuk merencanakan perjalanan dan menentukan titik pertemuan dengan orang lain.
+
+    \item \textbf{Lingkup \textit{Platform}} \\
+    Kajian ini menggunakan Google Maps sebagai \textit{platform} navigasi utama yang menjadi dasar dalam analisis. Pemilihan \textit{platform} didasarkan pada hasil survei yang dilakukan terhadap 106 responden. Hasil survei menunjukkan bahwa sebanyak 94,3\% responden merupakan pengguna aktif Google Maps sebagai aplikasi navigasi yang paling sering digunakan untuk jenis kebutuhan yang berbeda-beda.
+\pagebreak
+
+    \item \textbf{Lingkup Konteks Penggunaan} \\
+    Kajian ini berfokus pada situasi ketika beberapa pengguna ingin menentukan titik pertemuan di suatu lokasi. Pemilihan titik pertemuan sering kali tidak efisien dalam kondisi mobilitas tinggi seperti di wilayah perkotaan karena harus mempertimbangkan jarak, waktu tempuh, serta kondisi lalu lintas dari masing-masing pengguna.
+
+    \item \textbf{Lingkup Permasalahan} \\
+    Kajian ini berfokus pada permasalahan efisiensi dalam menentukan titik pertemuan, khususnya dari segi waktu tempuh, jarak perjalanan, serta proses penentuan lokasi bagi pengguna yang berasal dari lokasi berbeda.
+\end{enumerate}
+
+\subsection{Analisis Aplikasi Navigasi \textit{(As-Is)}}
+Google Maps merupakan salah satu inovasi dari perusahaan teknologi Google Inc yang paling diminati dengan total pengguna mencapai 2,2 miliar individu di dunia \parencite{sqmagazine2025}. Aplikasi ini digunakan masyarakat untuk berbagai kepentingan seperti merencanakan perjalanan dan menemukan rute menuju suatu lokasi. Aplikasi ini menyediakan berbagai fitur seperti perencanaan rute, informasi kondisi lalu lintas, panduan navigasi, serta informasi berbagai tempat \parencite{mehta2019}. Dengan berbagai fitur tersebut, Google Maps tidak hanya berfungsi sebagai alat navigasi, tetapi juga sebagai \textit{platform} informasi yang komprehensif bagi penggunanya. Dalam konteks penentuan titik pertemuan, pengguna biasanya memanfaatkan fitur pencarian lokasi atau informasi tempat pada Google Maps untuk melihat posisi serta memperkirakan jarak perjalanan. Alur penggunaan aplikasi dalam proses penentuan titik temu pada kondisi saat ini \textit{(As-Is)} akan digambarkan lebih lanjut melalui proses bisnis pada Gambar III.1.
+
+Berdasarkan hasil pemetaan proses bisnis pada kondisi yang berjalan saat ini \textit{As-Is}, terlihat bahwa terdapat banyak tahapan dalam proses perencanaan rute kolaboratif yang masih dilakukan secara manual seperti pencarian referensi lokasi oleh masing-masing anggota, proses membandingkan kandidat lokasi, pemilihan lokasi melalui diskusi atau \textit{voting} yang dilakukan secara manual melalui aplikasi pesan, pengecekan rute perjalanan masing-masing individu, dan pencarian informasi tambahan. Kondisi tersebut menyebabkan proses penentuan titik pertemuan menjadi kurang efisien karena melibatkan langkah yang repetitif. Selain itu, proses yang tidak terintegrasi juga berpotensi menimbulkan miskomunikasi serta memperlambat pengambilan keputusan. Berdasarkan kondisi tersebut, beberapa permasalahan utama yang dialami pengguna kemudian diidentifikasi dan dipetakan ke dalam Tabel III.1.
+\begin{landscape}
+\begin{figure}[H]
+    \centering
+    \vspace*{\fill}
+    \includegraphics[width=1.3\textheight]{images/probis1.png}
+    \caption{Proses Bisnis Perencanaan Pertemuan Kelompok \textit{As-Is}}
+    \label{fig:proses-bisnis}
+    \vspace*{\fill}
+\end{figure}
+\end{landscape}
+
+\begin{table}[H]
+\centering
+\caption{Pemetaan Kode Proses dan \textit{Pain Points}}
+\label{tab:pemetaan_pain_points}
+\begin{tabularx}{\textwidth}{|c|c|X|X|}
+\hline
+\textbf{Kode Proses} & 
+\textbf{Kode \textit{Pain Points}} & 
+\textbf{Penjelasan} & 
+\textbf{Kata Kunci} \\ 
+\hline
+
+B02 & 
+PP01 & 
+Pengguna harus mencari referensi lokasi secara manual dari berbagai sumber yang berbeda sebelum menentukan kandidat lokasi pertemuan. & 
+Pencarian manual, referensi terpisah, sumber berbeda \\ 
+\hline
+
+B04 & 
+PP02 & 
+Pengguna perlu membandingkan beberapa kandidat lokasi secara manual dengan membuka aplikasi navigasi secara terpisah untuk melihat jarak dan estimasi waktu tempuh. & 
+Perbandingan manual, aplikasi terpisah \\ 
+\hline
+
+B05 & 
+PP03 & 
+Pengguna masih melakukan proses diskusi atau \textit{voting} secara manual di aplikasi pesan sehingga proses pengambilan keputusan menjadi tidak terstruktur dan memakan waktu. & 
+\textit{voting} manual, keputusan tidak terstruktur, memakan waktu \\ 
+\hline
+
+B07 & 
+PP04 & 
+Pengguna menghadapi keterbatasan informasi mengenai kandidat lokasi pertemuan sehingga perlu mencari informasi tambahan dari berbagai sumber sebelum menentukan lokasi yang sesuai. & 
+Keterbatasan informasi, sumber terpisah \\ 
+\hline
+
+\end{tabularx}
+\end{table}
+
+\subsection{\textit{User Persona}}
+\textit{User Persona} merupakan representasi karakteristik pengguna yang menjadi fokus dalam penelitian ini. Berikut merupakan dua \textit{user persona} yang menggambarkan kebutuhan serta permasalahan yang dialami pengguna yang berbeda dalam konteks menentukan titik pertemuan dengan memanfaatkan aplikasi navigasi.
+
+\begin{enumerate}
+\item \textbf{Dio Pratama (pekerja, 25 tahun)}\\
+Dio Pratama merupakan seorang pekerja berusia 25 tahun yang berdomisili di Jakarta Selatan. Dalam pekerjaannya, Dio cukup sering melakukan koordinasi dengan berbagai rekan kerja, mitra kerja, maupun klien untuk membahas berbagai kepentingan. Aktivitas tersebut mengharuskan Dio untuk mengatur pertemuan di berbagai lokasi di Jakarta. Untuk mobilitasnya, Dio terbiasa menggunakan Google Maps untuk mencari lokasi pertemuan serta memperkirakan jarak dan waktu tempuh. Ketika harus menentukan titik pertemuan dengan beberapa pihak yang berasal dari lokasi berbeda, Dio biasanya mencari beberapa kandidat lokasi terlebih dahulu melalui Google Maps kemudian membagikan kepada pihak lainnya melalui aplikasi pesan. Proses ini sering kali memakan waktu karena setiap pihak perlu mempertimbangkan jarak perjalanan masing-masing serta akses jalan menuju tempat tersebut. Akibatnya, penentuan titik pertemuan sering menjadi kurang efisien dan memerlukan koordinasi yang cukup panjang sebelum keputusan akhir dapat diambil.
+
+\item \textbf{Rika Putri (mahasiswi, 21 tahun)}\\
+Rika Putri merupakan seorang mahasiswi berusia 21 tahun yang menempuh studi di perguruan tinggi di Jakarta Pusat. Rika memiliki banyak teman yang tersebar di beberapa wilayah seperti Jakarta Barat, Jakarta Selatan, dan Tangerang. Ia cukup sering menginisiasi kegiatan berkumpul bersama teman-temannya. Dalam satu pertemuan, biasanya terdapat empat hingga enam orang teman yang berasal dari lokasi yang berbeda. Dalam merencanakan pertemuan, Rika biasanya mencari rekomendasi tempat melalui media sosial seperti TikTok dan Instagram untuk tempat-tempat yang sedang viral, kemudian mendiskusikan beberapa pilihan lokasi melalui aplikasi pesan bersama teman-temannya. Namun, proses tersebut sering kali menjadi rumit karena setiap teman memiliki lokasi keberangkatan yang berbeda dan preferensi tempat yang tidak selalu sama. Rika perlu membandingkan beberapa kandidat lokasi di Google Maps untuk mempertimbangkan jarak dan estimasi waktu tempuh agar adil dan mudah dijangkau untuk seluruh anggota. Selain itu, ia juga sering harus mencari informasi tambahan mengenai tempat tersebut seperti ulasan, fasilitas, dan tingkat keramaian. Kondisi ini membuat proses menentukan titik pertemuan menjadi cukup lama karena melibatkan banyak pertimbangan dan koordinasi dengan beberapa orang sekaligus.
+\end{enumerate}
+ 
+\begin{table}[H]
+  \centering
+  \caption{Pemetaan \textit{User Persona} terhadap \textit{Pain Points}}
+  \label{tab:persona-painpoints}
+  \begin{tabular}{| c | l | l |}
+    \hline
+    \textbf{ID} & \textbf{\textit{User Persona}} & \textbf{\textit{User Pain Points}} \\
+    \hline
+    UP01 & Dio Pratama & PP01, PP02, PP03 \\
+    \hline
+    UP02 & Rika Putri & PP01, PP02, PP03, PP04 \\
+    \hline
+  \end{tabular}
+\end{table}
+ 
+\subsection{\textit{User Scenario}}
+\textit{User Scenario} merupakan gambaran naratif mengenai situasi nyata yang dialami oleh kedua \textit{user persona} yang telah ditetapkan sebelumnya. Berikut merupakan rincian \textit{User Scenario} yang dihadapi pengguna dalam menentukan titik pertemuan serta kebutuhan yang mendasarinya.
+
+\begin{enumerate}
+\item Dio Pratama adalah seorang pekerja yang sering melakukan koordinasi dengan rekan kerja maupun mitra kerja untuk kebutuhan pekerjaan. Pada suatu kesempatan, Dio perlu mengatur pertemuan dengan beberapa pihak berbeda untuk membahas suatu proyek. Setiap pihak berasal dari lokasi yang berbeda di Jakarta. Dio memulai dengan mencari beberapa tempat yang cocok untuk kebutuhan pertemuan ini. Setelah menemukan beberapa pilihan, Dio membagikan lokasi tersebut kepada pihak lain melalui aplikasi pesan agar mereka dapat mempertimbangkan lokasi yang paling memungkinkan untuk didatangi. Namun, proses ini sering menjadi cukup lama karena setiap pihak perlu mengecek jarak dan waktu tempuh dari lokasi masing-masing menggunakan aplikasi navigasi. Proses diskusi menjadi lebih panjang dan terkadang memerlukan beberapa kali pertukaran pendapat sebelum keputusan diambil. Bagaimana Dio dapat menentukan lokasi pertemuan yang paling sesuai dan mudah dijangkau oleh semua pihak tanpa harus membandingkan lokasi secara manual dan melakukan diskusi panjang melalui aplikasi pesan?
+
+\item Rika Putri adalah seorang mahasiswi yang sering menginisiasi kegiatan berkumpul bersama teman-teman di Jakarta. Pada suatu kesempatan, Rika perlu mengatur pertemuan bersama 4 orang teman yang berasal dari berbagai wilayah berbeda seperti Jakarta Barat, Jakarta Selatan, dan Tangerang. Rika memulai dengan mencari rekomendasi tempat viral di sosial media seperti TikTok dan Instagram. Ternyata, Rika menemukan sangat banyak tempat viral dari lokasi yang berbeda-beda. Rika kemudian mengirimkan beberapa kandidat tersebut kepada teman-temannya melalui aplikasi pesan. Namun, karena setiap teman memiliki lokasi keberangkatan yang berbeda, Rika perlu membuka Google Maps untuk membandingkan kandidat lokasi dan memperkirakan jarak tempuh masing-masing teman agar lokasi yang dipilih tetap adil dan mudah dijangkau oleh semua temannya. Selain itu, Rika juga sering harus mencari informasi tambahan seperti ulasan, fasilitas, ketersediaan tempat parkir, atau tingkat keramaian. Proses ini sering kali memakan waktu karena Rika harus berpindah-pindah antara media sosial, aplikasi pesan, dan aplikasi navigasi untuk mengumpulkan informasi. Bagaimana Rika dapat menemukan dan membandingkan informasi mengenai beberapa kandidat lokasi pertemuan secara lebih terintegrasi sehingga proses penentuan tempat menjadi lebih praktis dan efisien?
+\end{enumerate}
+
+\subsection{Analisis 5 \textit{Whys}}
+Analisis 5 \textit{Whys} akan digunakan untuk mengidentifikasi akar permasalahan yang telah ditemukan sebelumnya menggunakan pendekatan pertanyaan berulang hingga ditemukan penyebab utama yang mendasari permasalahan tersebut. Hasil analisis ini diharapkan dapat menjadi dasar dalam merumuskan kebutuhan dan solusi yang lebih tepat sasaran. Hasil dari analisis 5 \textit{Whys} yang telah dilakukan ditampilkan pada Gambar III.2.
+ 
+Menentukan suatu titik temu yang adil bagi setiap pihak masih menjadi tantangan, terutama ketika perjalanan direncanakan secara bersamaan oleh beberapa orang. Hal tersebut dikarenakan aplikasi navigasi Google Maps yang saat ini masih berfokus pada kebutuhan individu dan belum mendukung perencanaan rute secara kolaboratif dari beberapa pengguna sekaligus. Sistem hanya memberikan rekomendasi rute berdasarkan posisi dan tujuan masing-masing individu secara terpisah, tanpa mempertimbangkan jarak atau waktu tempuh antara satu individu dengan yang lainnya. Kedua aspek ini mendasari analisis untuk \textit{Why} yang pertama dan kedua. Sebagaimana dicantumkan pada analisis \textit{Why} yang ketiga, keterbatasan tersebut disebabkan karena sistem belum mengintegrasikan aspek perhitungan efisiensi dari segi jarak, waktu tempuh, dan biaya secara akurat dan menyeluruh untuk beberapa pengguna sekaligus sehingga sistem belum mampu menyesuaikan rekomendasi secara kolektif. Selain itu, proses penentuan titik temu juga belum dapat terimplementasikan karena tidak adanya sistem atau fitur kolaboratif yang memungkinkan partisipasi berbagai pihak sebagaimana dijelaskan pada \textit{Why} yang keempat dan dilanjutkan dengan \textit{Why} kelima yang menegaskan bahwa akar permasalahan mengarah pada belum tersedianya \textit{platform} yang benar-benar adaptif dan terintegrasi untuk perencanaan perjalanan multi-pengguna. 
+\begin{landscape}
+\begin{figure}[H]
+    \centering
+    \vspace*{\fill}
+    \includegraphics[width=1.3\textheight]{images/5whys.png}
+    \caption{Analisis 5 \textit{Whys}}
+    \label{fig:5-whys}
+\end{figure}
+\end{landscape}
+ 
+% --- Analisis Masalah Desain Interaksi ---
+\section{Analisis Masalah Desain Interaksi}
+Berdasarkan analisis permasalahan sebelumnya, proses penentuan titik pertemuan masih melibatkan berbagai langkah yang dilakukan secara terpisah oleh pengguna. Kondisi ini menunjukkan bahwa interaksi yang terjadi antara pengguna dengan sistem navigasi saat ini belum sepenuhnya mendukung kebutuhan pengguna dalam konteks perencanaan pertemuan secara kolaboratif. Oleh karena itu, diperlukan analisis lebih lanjut terhadap permasalahan tersebut dari perspektif desain interaksi dengan memetakan \textit{pain points} yang telah diidentifikasi terhadap \textit{Design Interaction Problems}. Analisis ini bertujuan untuk mengetahui aspek interaksi yang masih belum optimal pada aplikasi Google Maps saat ini terkait konteks perencanaan pertemuan secara kolaboratif. 
+
+\begin{table}[H]
+  \centering
+  \caption{Pemetaan Permasalahan Desain Interaksi}
+  \label{tab:desain-interaksi}
+  \begin{tabularx}{\textwidth}{| c | >{\hsize=0.9\hsize}X | >{\hsize=1.1\hsize}X |}
+    \hline
+    \textbf{Kode \textit{Pain Points}} & \textbf{Kode Permasalahan Desain Interaksi / \textit{Design Interaction Problem}} & \textbf{Penjelasan Permasalahan} \\
+    \hline
+    PP01 & DIP01 & Sistem belum menampilkan informasi lokasi secara terintegrasi sehingga pengguna harus mencari referensi lokasi dari beberapa sumber secara terpisah. \\
+    \hline
+    PP02 & DIP02 & Sistem belum mendukung perbandingan lokasi secara efisien. \\
+    \hline
+    PP03 & DIP03 & Sistem belum mendukung proses pengambilan keputusan secara kolaboratif. \\
+    \hline
+    PP04 & DIP04 & Sistem belum menampilkan informasi akses jalan menuju kandidat lokasi secara lengkap. \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+% --- Validasi Permasalahan ---
+\section{Validasi Permasalahan}
+Tahap validasi permasalahan bertujuan untuk memastikan kebenaran analisis dan observasi yang dilakukan sebelumnya. Tahap validasi permasalahan terbagi menjadi 2 yaitu validasi permasalahan dengan metode survei dan dilanjutkan dengan metode wawancara dengan beberapa responden yang terpilih untuk mewakili responden lainnya.
+ 
+\subsection{Validasi Permasalahan Metode Survei}
+Setelah melakukan observasi dan analisis awal terhadap permasalahan yang dialami pengguna dalam menentukan titik pertemuan, penelitian dilanjutkan dengan tahap validasi permasalahan melalui metode survei. Survei ini bertujuan untuk memastikan bahwa permasalahan yang teridentifikasi sebelumnya benar-benar dialami pada pengguna Google Maps secara lebih luas. Kuesioner disebarkan kepada 106 responden dengan mayoritas berada pada rentang usia produktif dengan mayoritas responden berusia 17-30 tahun. Dari keseluruhan responden tersebut, sebanyak 94\% atau sebanyak 100 responden merupakan pengguna aktif Google Maps. Hasil survei menunjukkan bahwa aktivitas merencanakan pertemuan merupakan kegiatan yang cukup sering dilakukan oleh responden. Saat ini, sebagian besar dari responden yaitu sebesar 51\% menghabiskan waktu lebih dari 20 menit untuk menentukan lokasi pertemuan. Proses yang saat ini dilakukan masih bersifat manual dengan beberapa langkah seperti mencari rekomendasi tempat melalui media sosial seperti TikTok atau Instagram, kemudian mendiskusikan pilihan lokasi tersebut melalui aplikasi pesan dalam bentuk percakapan atau \textit{voting} informal. Sebagian besar responden juga menyatakan bahwa proses tersebut masih menyulitkan dengan 90\% diantaranya mengalami kesulitan dalam menentukan titik pertemuan karena berbagai variasi alasan.
+ Berdasarkan hasil survei, ditemukan beberapa faktor utama yang menyebabkan kesulitan dalam menentukan lokasi pertemuan. Alasan yang paling banyak dipilih responden adalah pilihan lokasi pertemuan yang terlalu banyak dan menimbulkan kebingungan. Selain itu, kesulitan dalam mencari tempat yang adil bagi seluruh anggota juga menjadi dominan bersama dengan perbedaan preferensi antar anggota. Berbagai kesulitan tersebut mengakibatkan proses diskusi yang berlarut-larut dan berpotensi menyebabkan penundaan pertemuan dan pemilihan lokasi yang kurang optimal. Temuan ini memvalidasi analisis permasalahan yang dilakukan sebelumnya, khususnya pada \textit{Pain Points} dengan kode PP02 yang berkaitan dengan proses membandingkan lokasi secara manual dan PP03 yang berkaitan dengan proses diskusi atau pengambilan keputusan yang masih dilakukan secara tidak terstruktur melalui aplikasi pesan. Hasil survei juga menunjukkan bahwa sebagian besar responden merasa bahwa hingga saat ini belum terdapat aplikasi yang dapat membantu pengguna menentukan titik pertemuan secara efisien secara kolaboratif atau berkelompok.
+ 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/presentasekesulitan.png}
+    \caption{Persentase Responden Kesulitan dalam Menentukan Lokasi Pertemuan}
+    \label{fig:persentase-kesulitan}
+\end{figure}
+ 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/kesulitanlokasi.png}
+    \caption{Kesulitan dalam Menentukan Lokasi Pertemuan}
+    \label{fig:kesulitan-lokasi}
+\end{figure}
+
+\subsection{Validasi Permasalahan Metode Wawancara}
+Berdasarkan hasil wawancara dengan 5 orang responden dengan kategori usia 21-25 tahun yang terdiri dari kategori mahasiswa dan pekerja, didapatkan bahwa proses menentukan lokasi pertemuan saat ini masih dilakukan secara manual dan melibatkan beberapa tahapan dari \textit{platform} yang berbeda. Semua responden menyampaikan bahwa mereka umumnya mencari referensi tempat terlebih dahulu melalui media sosial seperti TikTok atau Instagram, kemudian berpindah ke Google Maps untuk melihat lokasi, estimasi waktu tempuh, dan akses menuju lokasi. Setelah itu proses diskusi dan pengambilan keputusan dilakukan menggunakan aplikasi pesan seperti Whatsapp. Hasil wawancara menunjukkan bahwa seluruh \textit{pain points} yang diidentifikasi sebelumnya memang benar terjadi pada pengguna. Permasalahan PP01 tervalidasi karena pengguna mengalami kesulitan dalam mencari referensi lokasi secara manual dari berbagai sumber sebelum menentukan kandidat lokasi pertemuan. Sementara itu, PP02 juga tervalidasi karena kelima responden menyatakan sangat sulit dalam membandingkan beberapa kandidat lokasi secara manual untuk melihat jarak dan estimasi waktu tempuh masing-masing anggota agar dapat menentukan pilihan terbaik terutama dalam konteks berkelompok. Para responden juga mengaku bahwa proses menentukan pilihan cenderung lama karena proses diskusi yang panjang dengan rata-rata waktu di atas 15 menit. Hal ini menjadikan PP03 sebagai pernyataan masalah yang valid dan relevan dengan para pengguna. Terdapat 3 dari 5 pengguna yang mengeluhkan mekanisme pencarian informasi terkait suasana, kapasitas, dan aksesibilitas tempat yang masih dilakukan secara manual dari \textit{platform} yang berbeda-beda. Secara umum, 5 dari 5 responden menyampaikan bahwa proses penentuan lokasi pertemuan masih kurang terasa efektif dan merasa membutuhkan suatu fitur yang mampu mengintegrasikan proses pencarian referensi, penentuan titik tengah, rekomendasi lokasi, serta fitur pengambilan suara untuk mempermudah proses penentuan rute dan lokasi pertemuan secara kolaboratif.
+ 
+% --- Perumusan Kebutuhan Sistem ---
+\section{Perumusan Kebutuhan Sistem}
+Berdasarkan hasil survei dan wawancara yang dilakukan sebelumnya, diketahui bahwa hampir seluruh pengguna, yakni sebanyak 99.1\% dari responden menyatakan bahwa mereka akan terbantu apabila tersedia fitur yang dapat secara otomatis menentukan titik pertemuan yang adil bagi seluruh anggota beserta rekomendasi tempatnya. Temuan ini menunjukkan adanya kebutuhan yang sangat tinggi terhadap \textit{platform} maupun fitur yang dapat mengintegrasikan proses pencarian, perbandingan, dan pengambilan keputusan lokasi pertemuan dalam satu sistem. 
+ 
+Secara lebih terperinci, responden mengharapkan adanya fitur penyaringan tempat berdasarkan kriteria tertentu seperti rentang harga atau \textit{budget} dan \textit{rating} tempat agar tidak perlu mencari dari beberapa sumber terpisah dan lebih sesuai dengan preferensi setiap anggota. Kemudian, pengguna juga menginginkan informasi mengenai ketersediaan tempat atau \textit{availability} agar dapat memastikan bahwa lokasi yang dipilih benar-benar dapat digunakan pada waktu yang diinginkan. Terkait dengan alur utama, pengguna menyampaikan kebutuhan akan fitur yang dapat menentukan titik pertemuan rata-rata dengan harapan sistem dapat memberikan lokasi yang paling adil bagi seluruh anggota dan menyediakan alternatif yang berada di area sekitar titik tersebut apabila lokasi utama tidak tersedia atau tidak sesuai dengan preferensi pengguna. Dalam konteks pengambilan keputusan berkelompok, responden juga mengharapkan adanya fitur \textit{voting} yang terintegrasi dalam sistem agar membantu proses koordinasi tanpa perlu berpindah-pindah aplikasi. Selain proses penentuan lokasi, beberapa responden juga menyampaikan kebutuhan terhadap informasi navigasi yang lebih kontekstual untuk membantu perjalanan menuju titik lokasi seperti informasi ganjil-genap dan estimasi waktu yang dibutuhkan rekan perjalanan untuk sampai ke titik pertemuan. Kebutuhan-kebutuhan tersebut kemudian dipetakan dalam perumusan kebutuhan sistem yang terdiri dari kebutuhan fungsional dan non-fungsional yang akan dijelaskan pada bagian berikutnya. 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/kebutuhanplatform.png}
+    \caption{Kebutuhan Terhadap \textit{Platform}}
+    \label{fig:kebutuhan-platform}
+\end{figure}
+
+\subsection{Kebutuhan Fungsional}
+Berikut merupakan kebutuhan fungsional yang harus dipenuhi oleh sistem untuk mendukung proses perencanaan rute dan navigasi secara aman serta kolaboratif.
+ 
+\begin{table}[H]
+  \centering
+  \caption{Kebutuhan Fungsional}
+  \label{tab:kebutuhan-fungsional}
+  \begin{tabularx}{\textwidth}{| c | X |}
+    \hline
+    \textbf{ID} & \textbf{Kebutuhan} \\
+    \hline
+    FR01 & Sistem mampu menyediakan fitur untuk mengundang pengguna lain ke dalam satu \textit{group} rencana perjalanan. \\
+    \hline
+    FR02 & Sistem mampu menerima \textit{input} lokasi awal dari setiap anggota kelompok sebagai dasar penentuan titik pertemuan. \\
+    \hline
+    FR03 & Sistem mampu menentukan dan menampilkan rekomendasi titik pertemuan yang paling adil bagi seluruh anggota berdasarkan lokasi masing-masing pengguna. \\
+    \hline
+    FR04 & Sistem mampu menampilkan rekomendasi tempat yang berada di sekitar titik pertemuan yang dihasilkan sistem. \\
+    \hline
+    FR05 & Sistem mampu menyediakan fitur penyaringan \textit{filter} tempat berdasarkan kriteria tertentu seperti rentang biaya dan \textit{rating}. \\
+    \hline
+    FR06 & Sistem mampu menyediakan informasi ketersediaan tempat \textit{availability} pada lokasi yang direkomendasikan. \\
+    \hline
+    FR07 & Sistem mampu menyediakan alternatif tempat lain di sekitar area titik pertemuan. \\
+    \hline
+    FR08 & Sistem mampu menyediakan fitur \textit{voting} yang memungkinkan anggota kelompok memberikan suara terhadap kandidat lokasi secara langsung dalam sistem. \\
+    \hline
+    FR09 & Sistem mampu menampilkan rekomendasi navigasi perjalanan yang disesuaikan dengan konteks perjalanan masing-masing anggota. \\
+    \hline
+  \end{tabularx}
+\end{table}
+  
+\pagebreak
+\subsection{Kebutuhan Non-Fungsional}
+Berikut merupakan kebutuhan non-fungsional yang harus dipenuhi oleh sistem untuk mendukung proses perencanaan rute dan navigasi yang aman serta kolaboratif.
+ 
+\begin{table}[H]
+  \centering
+  \caption{Kebutuhan Non-Fungsional}
+  \label{tab:kebutuhan-nonfungsional}
+  \begin{tabularx}{\textwidth}{| c | l | X |}
+    \hline
+    \textbf{ID} & \textbf{Kebutuhan} & \textbf{Deskripsi} \\
+    \hline
+    NFR01 & \textit{Usability} & Sistem harus memiliki antarmuka yang mudah dipahami oleh pengguna tanpa memerlukan pelatihan khusus. \\
+    \hline
+    NFR02 & \textit{Efficiency} & Sistem harus mampu menghasilkan rekomendasi titik dan tempat pertemuan dengan waktu respon yang cepat. \\
+    \hline
+    NFR03 & \textit{Accesibility} & Sistem harus memastikan informasi dapat diakses oleh pengguna dengan mudah melalui hierarki informasi dan kontras visual yang memadai. \\
+    \hline
+    NFR04 & \textit{Reliability} & Sistem harus mampu menjaga konsistensi informasi antar pengguna dalam satu kelompok dalam konteks kolaboratif. \\
+    \hline
+  \end{tabularx}
+\end{table}
+% --- Analisis Alternatif Solusi ---
+\section{Analisis Alternatif Solusi}
+Berdasarkan permasalahan yang telah diidentifikasi pada bagian sebelumnya, terdapat beberapa alternatif solusi yang dipertimbangkan untuk menyelesaikan tantangan dalam menentukan titik pertemuan berkelompok secara lebih efisien. Setiap alternatif dilengkapi dengan kelebihan serta kekurangannya masing-masing sebagai dasar pertimbangan untuk pendekatan yang paling tepat sasaran bagi masalah pengguna. Berikut merupakan alternatif solusi yang ditawarkan. 
+ 
+\subsection{\textit{Platform} Perencanaan Pertemuan Kolaboratif Terpisah}
+Alternatif solusi yang pertama adalah mengembangkan suatu \textit{platform} perencanaan pertemuan yang berdiri secara terpisah dari aplikasi navigasi Google Maps. Pada alternatif ini, sistem berfungsi sebagai ruang kolaborasi yang dirancang khusus untuk membantu beberapa pengguna merencanakan pertemuan secara bersama-sama dalam suatu lingkungan sistem yang terintegrasi. Dalam \textit{platform} ini, pengguna dapat membuat suatu \textit{meeting room} yang dapat diakses oleh seluruh anggota kelompok. Setiap anggota dapat mengajukan kandidat lokasi dan jadwal pertemuan, melihat informasi tempat, serta melakukan pemungutan suara untuk memilih tempat. Dengan pendekatan ini, proses koordinasi yang sebelumnya dilakukan melalui aplikasi pesan dapat dilakukan secara lebih terstruktur dalam satu sistem yang terintegrasi. Hal ini dapat menyederhanakan proses koordinasi dan membantu mengurangi potensi terjadinya miskomunikasi antar anggota kelompok. Kekurangan dari alternatif ini adalah keterbatasan dalam memberikan rekomendasi serta mempertimbangkan efisiensi lokasi pertemuan seperti perhitungan titik temu yang paling optimal secara jarak, waktu, dan biaya bagi seluruh anggota dan masih mengandalkan pertimbangan manual dari pengguna. Selain itu, karena \textit{platform} ini berdiri secara terpisah dari aplikasi navigasi Google Maps yang umum digunakan, pengguna juga jadi perlu beradaptasi ulang dengan lingkungan sistem yang baru sehingga berpotensi menimbulkan hambatan dalam proses adopsi dan penggunaan awal. 
+Untuk memahami sejauh mana alternatif solusi ini mampu menyelesaikan permasalahan yang diidentifikasi sebelumnya, dilakukan pemetaan antara alternatif solusi dengan \textit{pain points} yang dapat diselesaikan sebagai berikut. 
+ 
+\begin{table}[ht]
+  \centering
+  \caption{Evaluasi Alternatif Solusi 1 dalam Mengatasi \textit{Pain Points}}
+  \label{tab:eval-solusi1}
+  \begin{tabularx}{\textwidth}{| c | c | X |}
+    \hline
+    \textbf{Kode \textit{Pain Points}} & \textbf{Apakah Terselesaikan?} & \textbf{Penjelasan} \\
+    \hline
+    PP01 & Tidak & Sistem mengharuskan pengguna untuk tetap mencari referensi lokasi sendiri sebelum memasukkan kandidat lokasi. \\
+    \hline
+    PP02 & Tidak & Sistem tidak secara otomatis menghitung jarak tetapi kandidat lokasi bisa dikumpulkan di satu \textit{platform} yang terintegrasi. \\
+    \hline
+    PP03 & Ya & Sistem memungkinkan \textit{voting} untuk dilakukan secara langsung di \textit{platform} sehingga proses keputusan lebih terstruktur. \\
+    \hline
+    PP04 & Tidak & Sistem tidak menampilkan informasi lengkap sehingga pengguna tetap harus mencari informasi dari \textit{platform} lainnya. \\
+    \hline
+  \end{tabularx}
+\end{table}
+ 
+\subsection{Fitur Perencanaan Pertemuan Terintegrasi Berbasis AI}
+Alternatif solusi yang kedua adalah mengembangkan fitur perencanaan pertemuan berbasis \textit{Artificial Intelligence}. Pada alternatif ini, AI dapat membantu pengguna dengan menyediakan rekomendasi lokasi pertemuan yang dianggap paling sesuai bagi seluruh anggota kelompok berdasarkan hasil proses berbagai data seperti lokasi awal, estimasi waktu tempuh, dan \textit{rating} lokasi tersebut. Selain itu, AI juga dapat mempertimbangkan lebih banyak variasi preferensi yang lebih \textit{detail} seperti jenis tempat, menu makanan, kisaran harga menu, atau tingkat popularitas lokasi yang sedang diminati. Melalui alternatif ini, proses pencarian dan penentuan lokasi pertemuan dapat dilakukan secara lebih cepat karena sistem secara otomatis merekomendasikan beberapa pilihan yang paling relevan. Fitur ini dapat mengurangi waktu yang diperlukan pengguna untuk mencari referensi lokasi secara manual dari beberapa sumber lainnya. Kekurangan dari alternatif ini adalah ketergantungan sistem rekomendasi kepada kualitas data yang tersedia serta model yang digunakan untuk analisis. Selain itu, alternatif ini tidak dapat menghitung secara akurat titik temu paling adil bagi seluruh anggota kelompok karena fokus utama sistem adalah rekomendasi tempat bukan perhitungan efisiensi perjalanan secara kolektif bagi beberapa pengguna dalam satu waktu bersamaan. 
+Untuk memahami sejauh mana alternatif solusi ini mampu menyelesaikan permasalahan yang diidentifikasi sebelumnya, dilakukan pemetaan antara alternatif solusi dengan \textit{pain points} yang dapat diselesaikan sebagai berikut. 
+ 
+\begin{table}[H]
+  \centering
+  \caption{Evaluasi Alternatif Solusi 2 dalam Mengatasi \textit{Pain Points}}
+  \label{tab:eval-solusi2}
+  \begin{tabularx}{\textwidth}{| c | c | X |}
+    \hline
+    \textbf{Kode \textit{Pain Points}} & \textbf{Apakah Terselesaikan?} & \textbf{Penjelasan} \\
+    \hline
+    PP01 & Ya & Sistem mampu secara otomatis memberikan rekomendasi lokasi sehingga pengguna tidak perlu mencari referensi lokasi secara manual dari beberapa sumber lainnya. \\
+    \hline
+    PP02 & Sebagian & Sistem membantu menyaring beberapa kandidat lokasi, namun pengguna masih perlu membandingkan beberapa opsi terutama dari aspek jarak tempuh dan waktu yang dibutuhkan sebelum menentukan pilihan akhir. \\
+    \hline
+    PP03 & Tidak & Sistem tidak mendukung proses pengambilan keputusan atau diskusi terstruktur karena hanya berfokus pada rekomendasi lokasi. \\
+    \hline
+    PP04 & Ya & Sistem dapat menampilkan informasi tambahan mengenai lokasi seperti \textit{rating}, jenis tempat, dan kisaran harga sehingga pengguna tidak perlu mencari informasi dari sumber lain. \\
+    \hline
+  \end{tabularx}
+\end{table}
+ 
+\subsection{Fitur Rekomendasi Lokasi Pertemuan Berbasis Integrasi Media Sosial TikTok}
+Alternatif solusi ketiga berfokus pada penyederhanaan proses penentuan titik temu melalui integrasi langsung antara aplikasi navigasi dan \textit{platform} media sosial TikTok. Saat ini, Google Maps sudah terintegrasi dengan \textit{platform} tersebut sehingga pengguna dapat membuka lokasi yang ditandai pada suatu unggahan tertentu. Namun, proses penentuan titik pertemuan masih dilakukan secara manual yaitu dengan mencari unggahan terkait alternatif lokasi yang diinginkan, memindahkan lokasi ke Google Maps, memperhitungkan jarak masing-masing anggota, kemudian kembali berdiskusi untuk menentukan destinasi akhir. Alur penentuan titik pertemuan ini memakan waktu yang cukup panjang dan berpotensi terjadi miskomunikasi. Oleh karena itu, alternatif ini menawarkan alur yang lebih efisien dengan menyediakan rekomendasi tempat berdasarkan area atau wilayah yang diinginkan oleh pengguna, kemudian menampilkan daftar unggahan video TikTok yang berkaitan dengan lokasi tersebut. Melalui fitur ini, pengguna dapat lebih mudah menemukan referensi tempat yang menarik melalui konten visual tanpa harus melakukan pencarian secara manual di sosial media dan membandingkan satu per satu. Kelebihan dari alternatif ini adalah kemampuannya dalam memanfaatkan \textit{platform} yang sering digunakan masyarakat saat ini untuk mencari referensi tempat bertemu. Selain itu, pengguna dapat melihat video dari suatu lokasi sehingga membantu mereka memahami suasana dan kondisi tempat secara langsung. Namun, keterbatasan alternatif ini adalah tidak dapat secara otomatis menghitung titik temu yang paling adil bagi seluruh anggota kelompok. Sistem hanya dapat menampilkan rekomendasi berdasarkan wilayah yang dimasukkan oleh pengguna tanpa mempertimbangkan jarak maupun waktu tempuh masing-masing anggota. Selain itu, alternatif ini cenderung bergantung terhadap konten media sosial sehingga berpotensi menimbulkan ketidakadilan bagi lokasi yang belum dipromosikan melalui TikTok atau Instagram karena algoritma rekomendasi cenderung berpihak pada destinasi yang memiliki banyak unggahan sehingga berpotensi mengurangi visibilitas dari tempat-tempat yang sebenarnya relevan namun kurang terekspos. Selain itu, integrasi dengan \textit{platform} eksternal berpotensi menimbulkan tantangan teknis terutama terkait akses API, batasan privasi data, dan ketergantungan dengan kebijakan pihak ketiga. 
+Untuk memahami sejauh mana alternatif solusi ini mampu menyelesaikan permasalahan yang diidentifikasi sebelumnya, dilakukan pemetaan antara alternatif solusi dengan \textit{pain points} yang dapat diselesaikan sebagai berikut. 
+ 
+\begin{table}[ht]
+  \centering
+  \caption{Evaluasi Alternatif Solusi 3 dalam Mengatasi \textit{Pain Points}}
+  \label{tab:eval-solusi3}
+  \begin{tabularx}{\textwidth}{| c | c | X |}
+    \hline
+    \textbf{Kode \textit{Pain Points}} & \textbf{Apakah Terselesaikan?} & \textbf{Penjelasan} \\
+    \hline
+    PP01 & Ya & Sistem menampilkan referensi lokasi melalui unggahan di \textit{platform} TikTok sehingga pengguna tidak perlu mencari referensi satu per satu di sosial media lainnya. \\
+    \hline
+    PP02 & Sebagian & Sistem tidak menyediakan fitur perbandingan jarak untuk menentukan titik yang paling efisien dan adil tetapi lokasi dapat secara langsung diakses di Google Maps sehingga mempermudah pengecekan. \\
+    \hline
+    PP03 & Tidak & Sistem tidak mendukung proses pengambilan keputusan kelompok sehingga koordinasi antar anggota tetap dilakukan melalui pesan. \\
+    \hline
+    PP04 & Sebagian & Sistem memberikan gambaran suasana lokasi secara visual, namun informasi yang tersedia sering kali tidak lengkap dan tidak terstruktur. \\
+    \hline
+  \end{tabularx}
+\end{table}
+ 
+\subsection{Fitur Perencanaan Rute Kolaboratif Multi-Pengguna dengan Rekomendasi Titik Temu Optimal}
+Alternatif solusi yang keempat adalah dengan menyediakan fitur perencanaan rute secara kolaboratif untuk beberapa pengguna sekaligus. Fitur ini memungkinkan setiap pengguna memasukkan titik awal masing-masing dan menjadikan informasi tersebut sebagai dasar pemberian rekomendasi titik temu dan destinasi yang paling optimal berdasarkan beberapa parameter seperti jarak tempuh, estimasi waktu perjalanan, kondisi lalu lintas, biaya perjalanan, serta preferensi tertentu dari pengguna. Melalui fitur ini, diharapkan pengguna tidak perlu lagi untuk melakukan proses pencarian lokasi pertemuan secara manual dengan mencari referensi tempat berkumpul, memindahkan ke aplikasi navigasi untuk melihat jarak dan rute, dan melakukan penyesuaian secara berulang. Selain mengurangi tahap yang memakan waktu, fitur ini juga menyederhanakan proses pengambilan keputusan dengan menyediakan rekomendasi area titik temu serta daftar tempat yang relevan di area tersebut. Alternatif ini juga menawarkan fitur \textit{voting} dalam aplikasi untuk mempermudah proses diskusi dan koordinasi. Kelebihan utama dari solusi ini adalah kemampuannya untuk menyederhanakan proses perencanaan perjalanan dan penentuan titik temu secara lebih adil dan efisien. Selain itu, fitur \textit{voting} juga memungkinkan seluruh anggota berpartisipasi dalam menentukan destinasi akhir. Namun, solusi ini juga memiliki beberapa keterbatasan seperti tingkat akurasi rekomendasi yang bergantung pada data yang kompleks dan dinamis, pengembangan algoritma \textit{multi-user optimization} yang memerlukan sumber daya komputasi dan biaya pengembangan yang lebih tinggi dibandingkan fitur navigasi individual yang dimiliki Google Maps saat ini. 
+Untuk memahami sejauh mana alternatif solusi ini mampu menyelesaikan permasalahan yang diidentifikasi sebelumnya, dilakukan pemetaan antara alternatif solusi dengan \textit{pain points} yang dapat diselesaikan sebagai berikut. 
+ 
+\begin{table}[H]
+  \centering
+  \caption{Evaluasi Alternatif Solusi 4 dalam Mengatasi \textit{Pain Points}}
+  \label{tab:eval-solusi4}
+  \begin{tabularx}{\textwidth}{| c | c | X |}
+    \hline
+    \textbf{Kode \textit{Pain Points}} & \textbf{Apakah Terselesaikan?} & \textbf{Penjelasan} \\
+    \hline
+    PP01 & Ya & Sistem mampu memberikan rekomendasi titik temu serta daftar tempat yang relevan berdasarkan \textit{input} lokasi dari masing-masing pengguna sehingga pengguna tidak perlu mencari referensi dari berbagai sumber. \\
+    \hline
+    PP02 & Ya & Sistem secara otomatis mempertimbangkan jarak tempuh, estimasi waktu, serta kondisi lalu lintas dari seluruh pengguna sehingga tidak perlu dibandingkan secara manual. \\
+    \hline
+    PP03 & Ya & Sistem menyediakan fitur \textit{voting} langsung dalam aplikasi sehingga proses pengambilan keputusan dapat dilakukan secara lebih terstruktur dan terintegrasi. \\
+    \hline
+    PP04 & Ya & Sistem terintegrasi dengan informasi lokasi pada Google Maps seperti \textit{rating}, \textit{review}, serta detail tempat sehingga pengguna dapat memperoleh informasi yang cukup tanpa harus mencari dari sumber lain. \\
+    \hline
+  \end{tabularx}
+\end{table}
+ 
+% --- Analisis Penetapan Solusi dengan Decision Matrix ---
+\section{Analisis Penetapan Solusi dengan \textit{Decision Matrix}}
+Tahap ini berfokus pada penentuan solusi yang paling ideal untuk diimplementasikan dalam tugas akhir. Setiap alternatif solusi memiliki kelebihan dan kekurangannya masing-masing. Oleh karena itu, diperlukan suatu pendekatan yang terukur dan sistematis agar pengambilan keputusan dapat dilakukan secara lebih objektif. Pada tahap ini, metode penetapan solusi yang digunakan adalah \textit{Decision Matrix} dengan lima parameter penilaian yaitu \textit{impact}, \textit{pain severity}, \textit{feasibility}, \textit{cost and effort}, serta \textit{risk and complexity}. Ketiga parameter pertama menggunakan penilaian skala penilaian satu hingga lima dengan nilai yang lebih tinggi mencerminkan kualitas yang lebih baik. Untuk parameter \textit{cost and effort} dan \textit{risk and complexity}, skala bekerja secara terbalik sehingga angka lima yang mencerminkan biaya dan risiko yang paling rendah. Kelima parameter tersebut ditetapkan melalui hasil sintesis dari beberapa literatur mengenai pengambilan keputusan dalam desain sistem dan produk. Salah satu referensi yang digunakan adalah dari American Society for Quality (ASQ). Penggabungan dari kedua metode ini memungkinkan proses penilaian yang lebih efektif dan akurat terhadap setiap alternatif yang ada dengan mempertimbangkan beberapa aspek sekaligus. Berikut merupakan \textit{decision matrix} yang dihasilkan.
+
+\begin{table}[H]
+  \centering
+  \small
+  \renewcommand{\arraystretch}{1.3}
+  \caption{\textit{Decision Matrix} Alternatif Solusi}
+  \label{tab:decision-matrix}
+  \begin{tabularx}{\textwidth}{| l | *{6}{>{\centering\arraybackslash}X |}}
+    \hline
+    \textbf{Alternatif Solusi} & \textbf{\textit{Impact}} & \textbf{\textit{Pain Severity}} & \textbf{\textit{Feasibility}} & \textbf{\textit{Cost and Effort}} & \textbf{\textit{Risk and Complexity}} & \textbf{Total} \\
+    \hline
+    Alternatif 1 & 2 & 2 & 3 & 3 & 3 & 13 \\
+    \hline
+    Alternatif 2 & 4 & 4 & 2 & 2 & 2 & 14 \\
+    \hline
+    Alternatif 3 & 4 & 4 & 2 & 3 & 3 & 16 \\
+    \hline
+    Alternatif 4 & 5 & 5 & 4 & 3 & 3 & 20 \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+Berdasarkan hasil penilaian menggunakan \textit{decision matrix}, alternatif solusi pertama memperoleh total nilai 13. Solusi ini mendapat penilaian yang relatif rendah dalam aspek \textit{impact} dan \textit{pain severity}, yaitu masing-masing sebesar 2. Penilaian ini merujuk pada hasil pemetaan \textit{pain points} yang menunjukkan bahwa solusi ini hanya mampu menyelesaikan satu dari empat permasalahan utama, yaitu PP03 terkait proses \textit{voting} yang menjadi lebih terstruktur dengan bantuan solusi pertama. Di sisi lain, permasalahan utama lainnya seperti PP01 yaitu proses pencarian referensi lokasi secara manual, proses membandingkan kandidat lokasi yang rumit (PP02), serta keterbatasan informasi mengenai lokasi (PP04) belum dapat diselesaikan oleh solusi ini. Hal ini menyebabkan nilai dampak yang dihasilkan terhadap peningkatan efisiensi proses penentuan titik pertemuan dan perencanaan rute kolaboratif masih rendah. Dari sisi \textit{feasibility}, alternatif ini memperoleh nilai 3 karena cukup memungkinkan untuk diimplementasikan karena ruang lingkup pada alternatif ini hanya berfokus pada penyediaan \textit{platform} kolaboratif untuk perencanaan perjalanan tanpa memerlukan integrasi dengan data navigasi yang kompleks. Solusi ini memperoleh nilai 3 juga pada kedua aspek \textit{cost and effort} dan \textit{risk and complexity}. Meskipun alternatif ini mengharuskan pengembangan \textit{platform} baru, kompleksitas fitur yang dikembangkan relatif sederhana dan tidak memerlukan integrasi data navigasi maupun algoritma yang kompleks. Oleh karena itu, tingkat kebutuhan biaya dan upaya pengembangan masih dalam kategori moderat. Dengan demikian, alternatif ini tergolong kurang optimal untuk dijadikan sebagai solusi utama karena hanya memperbaiki aspek koordinasi dan masih terbatas dalam penyelesaian \textit{pain points} utama lainnya. 
+ 
+Alternatif solusi kedua memperoleh total nilai sebesar 14. Solusi ini mendapatkan penilaian yang lebih tinggi dibandingkan alternatif 1, yaitu nilai 4 pada aspek \textit{impact} dan \textit{pain severity}. Penilaian ini merujuk pada kemampuan solusi dalam menyelesaikan sebagian besar \textit{pain points} utama, khususnya PP01 terkait kebutuhan mencari referensi lokasi secara manual dan PP04 terkait keterbatasan informasi lokasi. Sistem rekomendasi berbasis AI membantu pengguna dalam memperoleh kandidat lokasi secara otomatis beserta informasi pendukung seperti \textit{rating}, jenis tempat, kisaran harga, menu favorit, dan lainnya. Namun, solusi ini belum sepenuhnya mampu menyelesaikan permasalahan pada PP02 karena sistem tidak dapat secara optimal membandingkan beberapa opsi terutama dari aspek jarak tempuh dan waktu yang dibutuhkan dalam rute perjalanan kolaboratif. Solusi ini juga tidak menyelesaikan PP03 terkait proses pengambilan keputusan karena kemampuan AI terbatas pada sistem rekomendasi dan tidak mendukung pengambilan keputusan secara kolaboratif. Dari sisi \textit{feasibility}, alternatif ini memperoleh nilai 2 yang menunjukkan bahwa implementasi solusi masih memungkinkan untuk dilakukan tetapi memerlukan integrasi teknologi yang lebih kompleks dibandingkan alternatif pertama karena memiliki kebutuhan pembangunan model AI serta pengolahan data yang cukup besar. Pada aspek \textit{cost and effort} dan \textit{risk and complexity}, solusi ini memperoleh nilai yang relatif rendah yaitu 2. Hal ini disebabkan dengan adanya kebutuhan yang lebih tinggi terkait dengan sumber daya dan kompleksitas dalam pengembangan model AI, mulai dari proses pengumpulan dan pengolahan data, pelatihan model, hingga pemeliharaan sistem jangka panjang. Selain itu, terdapat juga risiko yang disebabkan oleh ketergantungan akurasi hasil rekomendasi terhadap kualitas dan kelengkapan data yang digunakan. Solusi ini mampu meningkatkan efisiensi dalam proses pencarian lokasi dan penyediaan informasi, tetapi keterbatasannya dalam membantu proses pengambilan keputusan serta tingginya kompleksitas implementasi dan biaya yang dibutuhkan menjadikan alternatif kedua ini belum optimal sebagai solusi utama.
+ 
+Alternatif solusi ketiga memperoleh total nilai 16. Solusi ini mendapatkan penilaian yang relatif tinggi pada aspek \textit{impact} dan \textit{pain severity}, yaitu masing-masing sebesar 4. Penilaian ini merujuk pada kemampuannya dalam membantu pengguna menemukan referensi lokasi secara lebih mudah melalui integrasi antara media sosial dengan informasi navigasi sehingga mampu menyelesaikan permasalahan PP01. Selain itu, solusi ini juga membantu pengguna dalam memperoleh visualisasi yang lebih akurat melalui konten media sosial sehingga dapat mengurangi permasalahan PP04 terkait keterbatasan informasi meskipun tampilan informasinya belum sepenuhnya terstruktur. Solusi ini tidak menyediakan fitur perbandingan jarak untuk menentukan titik yang paling efisien tetapi umumnya lokasi dapat secara langsung diakses di Google Maps sehingga mempermudah pengecekan. Hal ini membuat solusi ini tidak sepenuhnya dapat menyelesaikan PP02. Selain itu, solusi ini juga belum mendukung pengambilan keputusan secara kolaboratif yang menjadi PP03. Hal ini menyebabkan dampak yang dihasilkan masih terbatas pada tahap eksplorasi referensi lokasi. Dari segi \textit{feasibility}, alternatif ini memperoleh nilai 3 karena secara teknis cukup memungkinkan untuk diimplementasikan. Saat ini titik lokasi di TikTok dapat diakses melalui Apple Maps dan Google Maps sehingga sistem tidak perlu membangun koneksi dari awal. Namun, masih terdapat tantangan yang akan dihadapi adalah dari sisi pengembangan fitur yang mampu mengkurasi dan menampilkan konten secara relevan berdasarkan kebutuhan pengguna. Pada aspek \textit{cost and effort}, alternatif ini memperoleh nilai 3 karena tetap memerlukan upaya integrasi sistem, pengolahan data konten,dan antarmuka yang mampu mendukung penyediaan informasi visual dari media sosial tetapi masih lebih murah daripada alternatif kedua karena tidak memerlukan pengembangan algoritma kompleks seperti AI atau optimalisasi multi-pengguna. Pada aspek \textit{risk and complexity}, alternatif ini memperoleh nilai 3 karena terdapat risiko ketergantungan terhadap \textit{platform} eksternal seperti TikTok yang memiliki kebijakan tersendiri terkait API dan kemungkinan terjadi perubahan di masa depan. Selain itu, terdapat potensi terjadi bias dalam sistem rekomendasi karena bergantung pada popularitas konten sehingga beberapa lokasi relevan lainnya dapat terabaikan. 
+
+Alternatif solusi keempat yaitu memperoleh total nilai tertinggi yaitu 20. Solusi ini mendapat nilai keseluruhan paling tinggi. Ini menunjukkan bahwa alternatif solusi keempat dinilai paling komprehensif dalam menyelesaikan permasalahan yang telah diidentifikasi sebelumnya. Dari segi \textit{impact} dan \textit{pain severity}, alternatif ini memperoleh nilai 5 karena mampu menyederhanakan keseluruhan proses penentuan titik pertemuan secara terintegrasi mulai dari pencarian referensi lokasi, perbandingan kandidat berdasarkan jarak dan waktu tempuh, hingga proses pengambilan keputusan secara kolaboratif melalui fitur \textit{voting}. Dengan pendekatan ini, solusi mampu secara langsung menyelesaikan seluruh \textit{pain points} yang telah diidentifikasi sebelumnya. Solusi ini membantu pengguna menyelesaikan PP01 yaitu dalam menemukan titik tengah untuk seluruh anggota yang sebelumnya perlu dicari secara manual, PP02 yaitu dengan membandingkan beberapa kandidat lokasi dan memberikan rekomendasi serta beberapa alternatif, PP03 terkait proses pengambilan keputusan yang tidak terstruktur dengan menghadirkan mekanisme \textit{voting} untuk multi-pengguna, dan PP04 terkait keterbatasan informasi mengenai lokasi. Hal ini menyebabkan solusi ini memiliki dampak yang paling signifikan dalam meningkatkan efisiensi dalam proses perencanaan rute kolaboratif dibandingkan alternatif lainnya. Dari segi \textit{feasibility}, alternatif ini memperoleh nilai 4 karena secara teknis memungkinkan untuk diimplementasikan karena memanfaatkan infrastruktur yang sudah ada pada Google Maps seperti data lokasi, estimasi waktu tempuh, kondisi lalu lintas, serta \textit{rating} dan \textit{review}. Fitur ini memerlukan pengembangan beberapa fitur tambahan seperti perhitungan titik temu secara optimal dan mekanisme kolaborasi multi pengguna tetapi komponen dasar yang diperlukan sudah tersedia sehingga implementasi solusi ini dinilai realistis. Pada aspek \textit{cost and effort}, alternatif ini memperoleh nilai 3 karena tingkat pengeluaran dan usaha yang dibutuhkan berada pada tingkat moderat. Meskipun memerlukan upaya pengembangan yang cukup besar juga terutama dalam perancangan algoritma optimasi multi pengguna dan integrasi fitur kolaboratif, biaya yang diperlukan masih lebih rendah daripada alternatif kedua yang berbasis AI. Kemudian pada aspek \textit{risk and complexity}, alternatif ini memperoleh nilai 3 karena risiko yang dihadapi masih bisa dikelola dengan baik meskipun melibatkan pengolahan data dari beberapa pengguna secara bersamaan. Tantangan utama terletak pada sinkronisasi data secara \textit{real-time} serta akurasi dalam perhitungan titik temu optimal tetapi hal tersebut dapat dikerjakan secara lebih mudah apabila tidak bergantung pada aplikasi atau sistem eksternal. 
+ 
+
+
+

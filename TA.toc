@@ -1,0 +1,277 @@
+\babel@toc {indonesian}{}\relax 
+\setlength {\cftbeforechapskip }{0pt}
+\renewcommand {\cftchapfont }{\normalfont }
+\renewcommand {\cftchappagefont }{\normalfont }
+\contentsline {chapter}{LEMBAR PENGESAHAN}{iii}{chapter*.2}%
+\contentsline {chapter}{PERNYATAAN ORISINALITAS}{v}{chapter*.3}%
+\contentsline {chapter}{PERNYATAAN PENGGUNAAN AI}{vii}{chapter*.4}%
+\contentsline {chapter}{ABSTRAK}{ix}{chapter*.6}%
+\contentsline {chapter}{KATA PENGANTAR}{xi}{chapter*.7}%
+\contentsline {chapter}{DAFTAR ISI}{xiii}{section*.8}%
+\contentsline {chapter}{DAFTAR GAMBAR}{xvii}{section*.9}%
+\contentsline {chapter}{DAFTAR TABEL}{xix}{section*.10}%
+\contentsline {chapter}{DAFTAR PERSAMAAN}{xxi}{chapter*.11}%
+\contentsline {chapter}{DAFTAR SINGKATAN}{xxiii}{chapter*.11}%
+\setlength {\cftbeforechapskip }{10pt}
+\renewcommand {\cftchapfont }{\bfseries }
+\renewcommand {\cftchappagefont }{\bfseries }
+\contentsline {chapter}{\numberline {I}PENDAHULUAN}{1}{chapter.1}%
+\contentsline {section}{\numberline {I.1}Latar Belakang}{1}{section.1.1}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {I.2}Rumusan Masalah}{3}{section.1.2}%
+\contentsline {section}{\numberline {I.3}Tujuan}{3}{section.1.3}%
+\contentsline {section}{\numberline {I.4}Batasan Masalah}{3}{section.1.4}%
+\contentsline {section}{\numberline {I.5}Metodologi}{4}{section.1.5}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {subsection}{\numberline {I.5.1}Eksplorasi Konteks dan Identifikasi Kebutuhan}{4}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {I.5.2}Perancangan dan Pengembangan Konsep}{5}{subsection.1.5.2}%
+\contentsline {subsection}{\numberline {I.5.3}Evaluasi dan Penyempurnaan Desain}{7}{subsection.1.5.3}%
+\contentsline {section}{\numberline {I.6}Sistematika Penulisan}{7}{section.1.6}%
+\contentsline {chapter}{\numberline {II}STUDI LITERATUR}{9}{chapter.2}%
+\contentsline {section}{\numberline {II.1}\textit {Navigation System}}{9}{section.2.1}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {II.2}\textit {In-Vehicle Information System} (IVIS)}{9}{section.2.2}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {II.3}\textit {Human-Computer Interaction} dan \textit {Map-Based Interaction}}{10}{section.2.3}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {II.4}\textit {Navigation Information Presentation}}{11}{section.2.4}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {II.5}Koordinasi Kegiatan Sosial}{18}{section.2.5}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {subsection}{\numberline {II.5.1}Tantangan dalam Proses Koordinasi Kegiatan Sosial}{18}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {II.5.2}Aplikasi Jam@}{18}{subsection.2.5.2}%
+\contentsline {section}{\numberline {II.6}\textit {User-Centered Design} (UCD)}{19}{section.2.6}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {subsection}{\numberline {II.6.1}\textit {Specify the Context of Use}}{20}{subsection.2.6.1}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {subsection}{\numberline {II.6.2}\textit {Specify User and Organization Requirements}}{21}{subsection.2.6.2}%
+\contentsline {subsection}{\numberline {II.6.3}\textit {Produce Design Solution}}{21}{subsection.2.6.3}%
+\contentsline {subsection}{\numberline {II.6.4}\textit {Evaluate Design Solution}}{22}{subsection.2.6.4}%
+\contentsline {section}{\numberline {II.7}\textit {User Interface}}{22}{section.2.7}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {II.8}\textit {User Experience}}{24}{section.2.8}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {II.9}\textit {Usability Testing}}{25}{section.2.9}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {subsection}{\numberline {II.9.1}\textit {Usefulness}}{25}{subsection.2.9.1}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {subsection}{\numberline {II.9.2}\textit {Effectiveness}}{26}{subsection.2.9.2}%
+\contentsline {subsection}{\numberline {II.9.3}\textit {Efficiency}}{26}{subsection.2.9.3}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {subsection}{\numberline {II.9.4}\textit {User-based Evaluation}}{27}{subsection.2.9.4}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {subsection}{\numberline {II.9.5}\textit {Success and Performance Rate}}{28}{subsection.2.9.5}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {chapter}{\numberline {III}ANALISIS MASALAH}{29}{chapter.3}%
+\contentsline {section}{\numberline {III.1}Analisis Masalah Pengguna}{29}{section.3.1}%
+\contentsline {subsection}{\numberline {III.1.1}Lingkup Kajian}{29}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {III.1.2}Analisis Aplikasi Navigasi \textit {(As-Is)}}{30}{subsection.3.1.2}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {subsection}{\numberline {III.1.3}\textit {User Persona}}{34}{subsection.3.1.3}%
+\contentsline {subsection}{\numberline {III.1.4}\textit {User Scenario}}{35}{subsection.3.1.4}%
+\contentsline {subsection}{\numberline {III.1.5}Analisis 5 \textit {Whys}}{36}{subsection.3.1.5}%
+\contentsline {section}{\numberline {III.2}Analisis Masalah Desain Interaksi}{38}{section.3.2}%
+\contentsline {section}{\numberline {III.3}Validasi Permasalahan}{38}{section.3.3}%
+\contentsline {subsection}{\numberline {III.3.1}Validasi Permasalahan Metode Survei}{39}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {III.3.2}Validasi Permasalahan Metode Wawancara}{40}{subsection.3.3.2}%
+\contentsline {section}{\numberline {III.4}Perumusan Kebutuhan Sistem}{41}{section.3.4}%
+\contentsline {subsection}{\numberline {III.4.1}Kebutuhan Fungsional}{42}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {III.4.2}Kebutuhan Non-Fungsional}{43}{subsection.3.4.2}%
+\contentsline {section}{\numberline {III.5}Analisis Alternatif Solusi}{43}{section.3.5}%
+\contentsline {subsection}{\numberline {III.5.1}\textit {Platform} Perencanaan Pertemuan Kolaboratif Terpisah}{43}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {III.5.2}Fitur Perencanaan Pertemuan Terintegrasi Berbasis AI}{44}{subsection.3.5.2}%
+\contentsline {subsection}{\numberline {III.5.3}Fitur Rekomendasi Lokasi Pertemuan Berbasis Integrasi Media Sosial TikTok}{46}{subsection.3.5.3}%
+\contentsline {subsection}{\numberline {III.5.4}Fitur Perencanaan Rute Kolaboratif Multi-Pengguna dengan Rekomendasi Titik Temu Optimal}{47}{subsection.3.5.4}%
+\contentsline {section}{\numberline {III.6}Analisis Penetapan Solusi dengan \textit {Decision Matrix}}{49}{section.3.6}%
+\contentsline {chapter}{\numberline {IV}PERANCANGAN}{55}{chapter.4}%
+\contentsline {section}{\numberline {IV.1}Pendekatan dan Tahapan Perancangan}{55}{section.4.1}%
+\contentsline {section}{\numberline {IV.2}Perancangan Proses Bisnis \textit {To-Be}}{55}{section.4.2}%
+\contentsline {section}{\numberline {IV.3}Perancangan Konsep Solusi (\textit {Conceptual Model})}{59}{section.4.3}%
+\contentsline {section}{\numberline {IV.4}Perancangan Tipe Interaksi}{59}{section.4.4}%
+\contentsline {section}{\numberline {IV.5}Perancangan Antarmuka}{60}{section.4.5}%
+\contentsline {subsection}{\numberline {IV.5.1}Identifikasi Layar}{60}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {IV.5.2}Identifikasi Elemen Antarmuka Layar}{62}{subsection.4.5.2}%
+\contentsline {subsection}{\numberline {IV.5.3}Diagram Navigasi Layar}{63}{subsection.4.5.3}%
+\contentsline {section}{\numberline {IV.6}Validasi \textit {Low-Fidelity Design}}{67}{section.4.6}%
+\contentsline {chapter}{\numberline {V}IMPLEMENTASI}{69}{chapter.5}%
+\contentsline {section}{\numberline {V.1}\textit {High-Fidelity Design}}{69}{section.5.1}%
+\contentsline {section}{\numberline {V.2}Elemen Visual}{69}{section.5.2}%
+\contentsline {subsection}{\numberline {V.2.1}Warna}{69}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {V.2.2}Ikon}{70}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {V.2.3}Tipografi}{71}{subsection.5.2.3}%
+\contentsline {section}{\numberline {V.3}Hasil Implementasi}{71}{section.5.3}%
+\contentsline {subsection}{\numberline {V.3.1}Pembentukan \textit {Group}}{71}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {V.3.2}Penentuan Titik Temu}{73}{subsection.5.3.2}%
+\contentsline {subsection}{\numberline {V.3.3}Ketersediaan dan Kesesuaian Preferensi Tempat}{74}{subsection.5.3.3}%
+\contentsline {subsection}{\numberline {V.3.4}Menyaring dan Memilih Tempat}{75}{subsection.5.3.4}%
+\contentsline {subsection}{\numberline {V.3.5}Hasil Pemungutan Suara}{76}{subsection.5.3.5}%
+\contentsline {subsection}{\numberline {V.3.6}Navigasi}{77}{subsection.5.3.6}%
+\contentsline {chapter}{\numberline {VI}EVALUASI}{79}{chapter.6}%
+\contentsline {section}{\numberline {VI.1}Evaluasi Desain}{79}{section.6.1}%
+\contentsline {subsection}{\numberline {VI.1.1}\textit {Usability Testing Plan}}{79}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {VI.1.2}Evaluasi Iterasi Pertama}{82}{subsection.6.1.2}%
+\contentsline {subsubsection}{\numberline {VI.1.2.1}\textit {Usability Testing Result}}{83}{subsubsection.6.1.2.1}%
+\contentsline {subsubsection}{\numberline {VI.1.2.2}Rencana Perbaikan}{87}{subsubsection.6.1.2.2}%
+\contentsline {subsubsection}{\numberline {VI.1.2.3}Hasil Perbaikan}{89}{subsubsection.6.1.2.3}%
+\contentsline {subsection}{\numberline {VI.1.3}Evaluasi Iterasi Kedua}{90}{subsection.6.1.3}%
+\contentsline {subsubsection}{\numberline {VI.1.3.1}\textit {Usability Testing Result}}{91}{subsubsection.6.1.3.1}%
+\contentsline {subsubsection}{\numberline {VI.1.3.2}Rencana Perbaikan}{94}{subsubsection.6.1.3.2}%
+\contentsline {subsubsection}{\numberline {VI.1.3.3}Hasil Perbaikan}{96}{subsubsection.6.1.3.3}%
+\contentsline {section}{\numberline {VI.2}Perbandingan Evaluasi Iterasi Pertama dan Kedua}{98}{section.6.2}%
+\contentsline {subsection}{\numberline {VI.2.1}Perbandingan \textit {Task Completion Rate} Iterasi Pertama dan Kedua}{98}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {VI.2.2}Perbandingan \textit {Time on Task} Iterasi Pertama dan Kedua}{99}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {VI.2.3}Perbandingan \textit {Number of Errors} Iterasi Pertama dan Kedua}{99}{subsection.6.2.3}%
+\contentsline {subsection}{\numberline {VI.2.4}Perbandingan Skor \textit {Single Ease Question} (SEQ) Iterasi Pertama dan Kedua}{100}{subsection.6.2.4}%
+\contentsline {subsection}{\numberline {VI.2.5}Perbandingan Skor \textit {System Usability Scale} (SUS) Iterasi Pertama dan Kedua}{100}{subsection.6.2.5}%
+\contentsline {subsection}{\numberline {VI.2.6}Perbandingan skor \textit {User Satisfaction Score} Iterasi Pertama dan Kedua}{101}{subsection.6.2.6}%
+\contentsline {subsection}{\numberline {VI.2.7}Perbandingan Efektivitas dan Efisiensi}{102}{subsection.6.2.7}%
+\contentsline {section}{\numberline {VI.3}Evaluasi Ketercapaian \textit {Usability Goals} dan UX Goals}{102}{section.6.3}%
+\contentsline {section}{\numberline {VI.4}Analisis Kelayakan Implementasi}{104}{section.6.4}%
+\contentsline {chapter}{\numberline {VII}PENUTUP}{107}{chapter.7}%
+\contentsline {section}{\numberline {VII.1}Kesimpulan}{107}{section.7.1}%
+\contentsline {section}{\numberline {VII.2}Saran}{108}{section.7.2}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {chapter}{Lampiran \numberline {A}}{115}{appendix.1.A}%
+\contentsline {section}{\numberline {A.1}Pertanyaan Survei}{115}{section.1.A.1}%
+\contentsline {section}{\numberline {A.2}Hasil Survei}{121}{section.1.A.2}%
+\contentsline {section}{\numberline {A.3}Notulensi Wawancara}{129}{section.1.A.3}%
+\contentsline {subsection}{\numberline {A.3.1}Pertanyaan Seputar Masalah Penggunaan}{129}{subsection.1.A.3.1}%
+\contentsline {subsection}{\numberline {A.3.2}Pertanyaan Seputar Masalah Desain Interaksi}{132}{subsection.1.A.3.2}%
+\contentsline {section}{\numberline {A.4}Pemetaan Layar dengan \textit {Usability Heuristics}}{135}{section.1.A.4}%
+\contentsline {section}{\numberline {A.5}\textit {low-fidelity} dan \textit {high-fidelity prototype}}{143}{section.1.A.5}%
+\contentsline {section}{\numberline {A.6}Data Usability Testing Iterasi Pertama}{153}{section.1.A.6}%
+\contentsline {subsection}{\numberline {A.6.1}Daftar \textit {Task}}{154}{subsection.1.A.6.1}%
+\contentsline {subsection}{\numberline {A.6.2}Hasil \textit {Time on Task}}{154}{subsection.1.A.6.2}%
+\contentsline {subsection}{\numberline {A.6.3}Hasil \textit {Number of Errors}}{155}{subsection.1.A.6.3}%
+\contentsline {subsection}{\numberline {A.6.4}Hasil \textit {Single Ease Question} (SEQ)}{156}{subsection.1.A.6.4}%
+\contentsline {subsection}{\numberline {A.6.5}Daftar Pertanyaan \textit {System Usability Scale} (SUS)}{157}{subsection.1.A.6.5}%
+\contentsline {subsection}{\numberline {A.6.6}Hasil \textit {System Usability Scale} (SUS)}{158}{subsection.1.A.6.6}%
+\contentsline {subsection}{\numberline {A.6.7}Daftar Pertanyaan \textit {User Satisfaction Score} (USS)}{158}{subsection.1.A.6.7}%
+\contentsline {subsection}{\numberline {A.6.8}Hasil \textit {User Satisfaction Score} (USS)}{159}{subsection.1.A.6.8}%
+\contentsline {section}{\numberline {A.7}Bukti Pengujian}{159}{section.1.A.7}%
+\contentsline {section}{\numberline {A.8}Data Usability Testing Iterasi Kedua}{165}{section.1.A.8}%
+\contentsline {subsection}{\numberline {A.8.1}Hasil \textit {Time on Task}}{165}{subsection.1.A.8.1}%
+\contentsline {subsection}{\numberline {A.8.2}Hasil \textit {Number of Errors}}{166}{subsection.1.A.8.2}%
+\contentsline {subsection}{\numberline {A.8.3}Hasil \textit {Single Ease Question} (SEQ)}{167}{subsection.1.A.8.3}%
+\contentsline {subsection}{\numberline {A.8.4}Hasil \textit {System Usability Scale} (SUS)}{169}{subsection.1.A.8.4}%
+\contentsline {subsection}{\numberline {A.8.5}Hasil \textit {User Satisfaction Score} (USS)}{169}{subsection.1.A.8.5}%
+\contentsline {section}{\numberline {A.9}Bukti Pengujian Iterasi Kedua}{169}{section.1.A.9}%
+\contentsline {section}{\numberline {A.10}Tautan Lampiran}{174}{section.1.A.10}%

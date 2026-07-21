@@ -1,0 +1,18 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[1] Config.pm:331> INFO - Logfile is 'TA.blg'
+[116] biber:342> INFO - === Tue Jul 14, 2026, 16:09:57
+[153] Biber.pm:421> INFO - Reading 'TA.bcf'
+[411] Biber.pm:1002> INFO - Found 33 citekeys in bib section 0
+[438] Biber.pm:4487> INFO - Processing section 0
+[455] Biber.pm:4678> INFO - Looking for bibtex file 'daftar-pustaka.bib' for section 0
+[460] bibtex.pm:1713> INFO - LaTeX decoding ...
+[509] bibtex.pm:1519> INFO - Found BibTeX data source 'daftar-pustaka.bib'
+[766] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
+[766] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'level = 4' with 'level = 2'
+[766] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[767] Biber.pm:4307> INFO - Sorting list 'cms/global//global/global/global' of type 'entry' with template 'cms' and locale 'indonesian'
+[767] Biber.pm:4313> INFO - No sort tailoring available for locale 'indonesian'
+[821] bbl.pm:676> INFO - Writing 'TA.bbl' with encoding 'UTF-8'
+[841] bbl.pm:779> INFO - Output to TA.bbl
+[843] Biber.pm:132> WARN - I didn't find a database entry for 'burnett2005' (section 0)
+[843] Biber.pm:134> INFO - WARNINGS: 1
